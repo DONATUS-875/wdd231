@@ -241,20 +241,6 @@
 }
 
 
-    /* FOOTER BOTTOM - DESKTOP */
-
-.footer-bottom {
-    flex-direction: row;
-    justify-content: space-between;
-    align-items: center;
-    gap: 1.5rem;
-    padding: 1.2rem 2rem;
-}
-
-.footer-bottom p {
-    font-size: 0.9rem;
-}
-
 
 /* =========================================
    DISCOVER PAGE - LARGE SCREENS
@@ -336,16 +322,6 @@
    HOME PAGE HERO IMAGE
 ========================================= */
 
-.home-hero {
-    position: relative;
-    display: flex;
-    align-items: center;
-    min-height: 480px;
-    padding: 3rem 2rem;
-    overflow: hidden;
-    background-color: #222222;
-    border-radius: 12px;
-}
 
 /* HERO IMAGE */
 .hero-image {
@@ -376,9 +352,6 @@
 
 /* HERO TEXT */
 
-.hero-content h2 {
-    color: #FFFFFF;
-}
 
 .hero-content p:not(.eyebrow) {
     color: #FFFFFF;
