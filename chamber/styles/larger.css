@@ -215,17 +215,31 @@
 }
 
 
-/* DISCOVER PAGE - LARGER SCREENS */
 
-@media screen and (min-width: 600px) {
+/* =========================================
+   DISCOVER PAGE - MEDIUM SCREENS
+   641px to 1024px
+========================================= */
+
+@media screen and (min-width: 641px) and (max-width: 1024px) {
 
     .discover-grid {
-        grid-template-columns: repeat(2, 1fr);
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        grid-template-areas:
+            "aso mosque"
+            "church millennium"
+            "jabi arts"
+            "stadium zuma"
+            "gurara .";
+        gap: 1.5rem;
     }
 
     .discover-card img {
-        height: 230px;
+        height: 220px;
     }
+
+}
+
 
     /* FOOTER BOTTOM - DESKTOP */
 
@@ -241,9 +255,13 @@
     font-size: 0.9rem;
 }
 
-}
 
-@media screen and (min-width: 900px) {
+/* =========================================
+   DISCOVER PAGE - LARGE SCREENS
+   1025px and above
+========================================= */
+
+@media screen and (min-width: 1025px) {
 
     .discover-hero {
         padding: 5rem 2rem;
@@ -254,30 +272,64 @@
     }
 
     .discover-grid {
-        grid-template-columns: repeat(3, 1fr);
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        grid-template-areas:
+            "aso mosque church"
+            "millennium jabi arts"
+            "stadium zuma gurara";
         gap: 2rem;
     }
 
-    .discover-card img {
-        height: 240px;
+}
+
+
+/* FOOTER BOTTOM - TABLET AND DESKTOP */
+
+@media screen and (min-width: 600px) {
+
+    .footer-bottom {
+        flex-direction: row;
+        justify-content: space-between;
+        align-items: center;
+        gap: 1.5rem;
+        padding: 1.2rem 2rem;
     }
 
-    .discover-card {
-        transition: transform 0.25s ease, box-shadow 0.25s ease;
-    }
-
-    .discover-card:hover {
-        transform: translateY(-5px);
-        box-shadow: 0 8px 20px rgba(0, 0, 0, 0.12);
+    .footer-bottom p {
+        font-size: 0.9rem;
     }
 
 }
+
+/* =========================================
+   DISCOVER IMAGE HOVER EFFECT
+========================================= */
+
+@media (hover: hover) and (min-width: 641px) {
+
+    .discover-card img {
+        transition: transform 0.3s ease;
+    }
+
+    .discover-card:hover img {
+        transform: scale(1.05);
+    }
+
+}
+
+
+/* RESPECT REDUCED MOTION PREFERENCES */
 
 @media (prefers-reduced-motion: reduce) {
-    .discover-card {
+
+    .discover-card img {
         transition: none;
     }
+
 }
+
+
+
 
 
 /* =========================================

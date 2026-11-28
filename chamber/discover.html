@@ -24,7 +24,7 @@
 
     <!-- JavaScript -->
     <script src="scripts/main.js" defer></script>
-    <script src="scripts/discover.js" defer></script>
+    <script type="module" src="scripts/discover.js"></script>
 </head>
 
 <body>
@@ -72,10 +72,10 @@
         <!-- NAVIGATION -->
         <nav id="primary-nav" class="navigation" aria-label="Main navigation">
             <ul>
-                <li><a href="index.html" aria-current="page">Home</a></li>
+                <li><a href="index.html">Home</a></li>
                 <li><a href="directory.html">Directory</a></li>
                 <li><a href="join.html">Join</a></li>
-                <li><a href="discover.html">Discover</a></li>
+                <li><a href="discover.html" aria-current="page">Discover</a></li>
             </ul>
         </nav>
 
@@ -106,12 +106,15 @@
         </section>
 
         <!-- VISITOR MESSAGE -->
-        <section class="visitor-section">
-            <div id="visitor-message" class="visitor-message" role="status" aria-live="polite">
-                Welcome to Abuja! Discover some of the city's most interesting places.
-            </div>
-        </section>
+        <section class="visitor-section" aria-labelledby="visitor-heading">
+    <h2 id="visitor-heading" class="visually-hidden">
+        Visitor Information
+    </h2>
 
+    <div id="visitor-message" class="visitor-message" role="status" aria-live="polite">
+        Welcome to Abuja! Discover some of the city's most interesting places.
+    </div>
+</section>
         <!-- DISCOVER PLACES -->
         <section class="discover-section" id="places-grid">
 
