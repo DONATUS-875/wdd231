@@ -1122,6 +1122,25 @@ body.dark-mode {
     line-height: 1.8;
 }
 
+/* DISCOVER CALL-TO-ACTION BUTTON */
+.discover-cta-button {
+    display: inline-block;
+    background-color: #D4A72C;
+    color: #222222;
+    padding: 0.9rem 1.5rem;
+    border-radius: 5px;
+    text-decoration: none;
+    font-weight: 700;
+}
+
+.discover-cta-button:hover,
+.discover-cta-button:focus-visible {
+    background-color: #FFFFFF;
+    color: #006B3F;
+    outline: 2px solid #D4A72C;
+    outline-offset: 3px;
+}
+
 /* =========================================
    FOOTER BOTTOM
 ========================================= */
