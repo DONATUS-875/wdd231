@@ -1,0 +1,569 @@
+
+/* ==============================
+   1. CSS RESET AND BASE STYLES
+================================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --primary-color: #16324F;
+    --secondary-color: #0F766E;
+    --background-color: #F4F7FA;
+    --accent-color: #F4B942;
+    --text-color: #263238;
+    --white: #FFFFFF;
+}
+
+body {
+    font-family: "Open Sans", sans-serif;
+    background-color: var(--background-color);
+    color: var(--text-color);
+    line-height: 1.6;
+}
+
+h1,
+h2,
+h3,
+nav {
+    font-family: "Poppins", sans-serif;
+}
+
+a {
+    color: var(--secondary-color);
+    text-decoration: none;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+}
+
+/* ==============================
+   2. HEADER AND NAVIGATION
+================================= */
+
+header {
+    background-color: var(--primary-color);
+    color: var(--white);
+    padding: 1rem 5%;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+}
+
+.logo {
+    color: var(--white);
+    font-family: "Poppins", sans-serif;
+    font-size: 1.2rem;
+    font-weight: 700;
+    flex: 1;
+}
+
+#menu-button {
+    background: none;
+    border: 1px solid var(--white);
+    color: var(--white);
+    font-size: 1.5rem;
+    padding: 0.3rem 0.7rem;
+    cursor: pointer;
+}
+
+#nav-bar {
+    display: none;
+    width: 100%;
+}
+
+#nav-bar.open {
+    display: block;
+}
+
+#nav-bar ul {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 0.8rem;
+    padding-top: 1rem;
+}
+
+#nav-bar a {
+    color: var(--white);
+    display: block;
+    padding: 0.4rem 0;
+    transition: color 0.3s ease;
+}
+
+#nav-bar a:hover,
+#nav-bar a.current {
+    color: var(--accent-color);
+}
+
+/* ==============================
+   3. MAIN CONTENT
+================================= */
+
+main {
+    width: 90%;
+    max-width: 1200px;
+    margin: 2rem auto;
+    min-height: 60vh;
+}
+
+/* ==============================
+   4. FOOTER
+================================= */
+
+footer {
+    background-color: var(--primary-color);
+    color: var(--white);
+    text-align: center;
+    padding: 2rem 1rem;
+    margin-top: 3rem;
+}
+
+footer p {
+    margin-bottom: 0.5rem;
+}
+
+footer a {
+    color: var(--accent-color);
+}
+
+/* ==============================
+   5. DESKTOP RESPONSIVE STYLES
+================================= */
+
+@media screen and (min-width: 768px) {
+    header {
+        flex-wrap: nowrap;
+    }
+
+    #menu-button {
+        display: none;
+    }
+
+    #nav-bar {
+        display: block;
+        width: auto;
+    }
+
+    #nav-bar ul {
+        flex-direction: row;
+        align-items: center;
+        gap: 2rem;
+        padding-top: 0;
+    }
+}
+
+
+/* ==============================
+   6. HOMEPAGE SECTIONS
+================================= */
+
+/* Hero Section */
+.hero {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 2rem;
+    align-items: center;
+    padding: 3rem 1.5rem;
+    background-color: var(--white);
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(22, 50, 79, 0.08);
+}
+
+.hero-tagline {
+    color: var(--secondary-color);
+    font-weight: 700;
+    letter-spacing: 2px;
+    margin-bottom: 0.8rem;
+}
+
+.hero-content h1 {
+    color: var(--primary-color);
+    font-size: 2rem;
+    line-height: 1.2;
+    margin-bottom: 1rem;
+}
+
+.hero-content > p:not(.hero-tagline) {
+    margin-bottom: 1.5rem;
+}
+
+.cta-button {
+    display: inline-block;
+    background-color: var(--secondary-color);
+    color: var(--white);
+    padding: 0.8rem 1.4rem;
+    border-radius: 6px;
+    font-weight: 700;
+    transition: background-color 0.3s ease;
+}
+
+.cta-button:hover {
+    background-color: var(--primary-color);
+}
+
+.hero-visual {
+    min-height: 200px;
+    background: linear-gradient(135deg, var(--primary-color), var(--secondary-color));
+    color: var(--white);
+    border-radius: 10px;
+    display: flex;
+    flex-wrap: wrap;
+    align-content: center;
+    justify-content: center;
+    align-items: center;
+    gap: 0.8rem;
+    padding: 2rem;
+    text-align: center;
+}
+
+.hero-visual span {
+    background-color: var(--accent-color);
+    color: var(--primary-color);
+    padding: 0.5rem 0.9rem;
+    border-radius: 5px;
+    font-weight: 700;
+}
+
+.hero-visual p {
+    flex-basis: 100%;
+    margin-top: 1rem;
+}
+
+/* About Section */
+.about-preview {
+    margin: 3rem 0;
+    padding: 2rem 1rem;
+    text-align: center;
+}
+
+.about-preview h2,
+.popular-skills h2,
+.why-learn h2 {
+    color: var(--primary-color);
+    font-size: 1.7rem;
+    margin-bottom: 1rem;
+}
+
+.about-preview p {
+    max-width: 750px;
+    margin: 0 auto 1rem;
+}
+
+.text-link {
+    display: inline-block;
+    font-weight: 700;
+    margin-top: 0.5rem;
+}
+
+/* Popular Skills Section */
+.popular-skills {
+    padding: 2rem 1rem;
+    background-color: var(--white);
+    border-radius: 12px;
+    text-align: center;
+}
+
+.section-intro {
+    margin-bottom: 2rem;
+}
+
+.skills-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+    text-align: left;
+}
+
+.skill-card {
+    padding: 1.5rem;
+    border: 1px solid #DCE3EA;
+    border-radius: 8px;
+    background-color: var(--background-color);
+}
+
+.skill-card h3 {
+    color: var(--primary-color);
+    margin-bottom: 0.7rem;
+}
+
+.skill-card p {
+    margin-bottom: 1rem;
+}
+
+.skill-card a {
+    font-weight: 700;
+}
+
+/* Why Learn Section */
+.why-learn {
+    margin-top: 3rem;
+    padding: 2rem 1rem;
+    text-align: center;
+}
+
+.benefits-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+    margin: 2rem 0;
+}
+
+.benefits-grid article {
+    background-color: var(--white);
+    padding: 1.5rem;
+    border-radius: 8px;
+}
+
+.benefits-grid h3 {
+    color: var(--secondary-color);
+    margin-bottom: 0.5rem;
+}
+
+/* Desktop Homepage Layout */
+@media screen and (min-width: 768px) {
+    .hero {
+        grid-template-columns: 1.2fr 0.8fr;
+        padding: 4rem 3rem;
+    }
+
+    .hero-content h1 {
+        font-size: 2.8rem;
+    }
+
+    .skills-grid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+    .benefits-grid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+    .about-preview,
+    .popular-skills,
+    .why-learn {
+        padding: 3rem 2rem;
+    }
+}
+
+
+/* ==============================
+   7. SKILL CARD ICONS
+================================= */
+
+.skill-icon {
+    width: 32px;
+    height: 32px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #E5F3F1;
+    color: var(--secondary-color);
+    border-radius: 6px;
+    margin-bottom: 0.8rem;
+}
+
+.skill-icon svg {
+    width: 16px;
+    height: 16px;
+}
+
+
+/* ==============================
+   8. FEATURED LEARNING PATH
+================================= */
+
+.learning-path {
+    margin-top: 3rem;
+    padding: 2rem 1rem;
+    text-align: center;
+}
+
+.learning-path h2 {
+    color: var(--primary-color);
+    font-size: 1.7rem;
+    margin-bottom: 1rem;
+}
+
+.path-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+    margin-top: 2rem;
+    text-align: left;
+}
+
+.path-card {
+    background-color: var(--white);
+    padding: 1.5rem;
+    border: 1px solid #DCE3EA;
+    border-radius: 8px;
+}
+
+.path-number {
+    display: inline-block;
+    color: var(--secondary-color);
+    font-family: "Poppins", sans-serif;
+    font-size: 1.5rem;
+    font-weight: 700;
+    margin-bottom: 0.8rem;
+}
+
+.path-card h3 {
+    color: var(--primary-color);
+    margin-bottom: 0.7rem;
+}
+
+.path-card p {
+    margin-bottom: 1rem;
+}
+
+.path-card a {
+    color: var(--secondary-color);
+    font-weight: 700;
+}
+
+/* Desktop Learning Path Layout */
+@media screen and (min-width: 768px) {
+    .path-grid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+    .learning-path {
+        padding: 3rem 2rem;
+    }
+}
+
+
+/* ==============================
+   9. LEARNING STATISTICS
+================================= */
+
+.learning-stats {
+    margin-top: 3rem;
+    padding: 2rem 1rem;
+    background-color: var(--primary-color);
+    color: var(--white);
+    border-radius: 12px;
+    text-align: center;
+}
+
+.learning-stats h2 {
+    font-size: 1.7rem;
+    margin-bottom: 2rem;
+}
+
+.stats-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+}
+
+.stat-card {
+    padding: 1rem;
+}
+
+.stat-number {
+    display: block;
+    color: var(--accent-color);
+    font-family: "Poppins", sans-serif;
+    font-size: 2rem;
+    font-weight: 700;
+    margin-bottom: 0.5rem;
+}
+
+.stat-card h3 {
+    margin-bottom: 0.5rem;
+}
+
+.stat-card p {
+    color: var(--white);
+}
+
+/* Desktop Statistics Layout */
+@media screen and (min-width: 768px) {
+    .stats-grid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+    .learning-stats {
+        padding: 3rem 2rem;
+    }
+}
+
+/* ==============================
+   FINAL CALL TO ACTION
+================================= */
+
+.cta-section {
+    background-color: var(--primary-color);
+    color: #FFFFFF;
+    text-align: center;
+    padding: 3rem 1.5rem;
+    margin: 2rem 0;
+    border-radius: 12px;
+}
+
+.cta-content {
+    max-width: 700px;
+    margin: 0 auto;
+}
+
+.cta-content h2 {
+    color: #FFFFFF;
+    margin-bottom: 1rem;
+}
+
+.cta-content p {
+    line-height: 1.7;
+    margin-bottom: 1.5rem;
+}
+
+.cta-links {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 1rem;
+}
+
+.cta-links a {
+    display: inline-block;
+    padding: 0.8rem 1.4rem;
+    border-radius: 6px;
+    font-weight: 700;
+    text-decoration: none;
+}
+
+.cta-primary {
+    background-color: var(--accent-color);
+    color: #16324F;
+}
+
+.cta-secondary {
+    border: 2px solid #FFFFFF;
+    color: #FFFFFF;
+}
+
+.cta-links a:hover,
+.cta-links a:focus {
+    transform: translateY(-2px);
+    opacity: 0.9;
+}
+
+/* ==============================
+   ACCESSIBILITY: KEYBOARD FOCUS
+================================= */
+
+a:focus-visible,
+button:focus-visible {
+    outline: 3px solid var(--accent-color);
+    outline-offset: 4px;
+}
