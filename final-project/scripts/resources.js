@@ -94,6 +94,49 @@ function filterCourses() {
 // Local Storage key for learner progress
 const PROGRESS_STORAGE_KEY = "digitalSkillsHubProgress";
 
+
+// Local Storage key for quiz results
+const QUIZ_RESULTS_STORAGE_KEY = "digitalSkillsHubQuizResults";
+
+// Retrieve saved quiz results
+function getSavedQuizResults() {
+    try {
+        return JSON.parse(
+            localStorage.getItem(QUIZ_RESULTS_STORAGE_KEY) || "{}"
+        );
+    } catch (error) {
+        console.error("Unable to retrieve saved quiz results:", error);
+        return {};
+    }
+}
+
+// Save a learner's quiz result
+function saveQuizResult(courseId, weekNumber, result) {
+    const quizResults = getSavedQuizResults();
+    const quizKey = `${courseId}-${weekNumber}`;
+
+    quizResults[quizKey] = result;
+
+    localStorage.setItem(
+        QUIZ_RESULTS_STORAGE_KEY,
+        JSON.stringify(quizResults)
+    );
+}
+
+// Remove a saved quiz result
+function removeQuizResult(courseId, weekNumber) {
+    const quizResults = getSavedQuizResults();
+    const quizKey = `${courseId}-${weekNumber}`;
+
+    delete quizResults[quizKey];
+
+    localStorage.setItem(
+        QUIZ_RESULTS_STORAGE_KEY,
+        JSON.stringify(quizResults)
+    );
+}
+
+
 // Retrieve saved learner progress
 function getSavedProgress() {
     try {
@@ -156,6 +199,20 @@ function calculateCourseProgress(course) {
     };
 }
 
+// Safely display text containing HTML tags
+function escapeHTML(text) {
+    return String(text).replace(/[&<>"']/g, character => {
+        const entities = {
+            "&": "&amp;",
+            "<": "&lt;",
+            ">": "&gt;",
+            '"': "&quot;",
+            "'": "&#39;"
+        };
+
+        return entities[character];
+    });
+}
 
 // Dynamically generate course cards
 function displayCourses(courses) {
@@ -297,7 +354,41 @@ detailButtons.forEach(button => {
 </ul>
 
 
-            <p><strong>Weekly Quiz:</strong> ${week.quiz}</p>
+            
+<p><strong>Weekly Quiz:</strong> ${week.quiz}</p>
+
+${week.quizQuestions ? `
+    <form class="weekly-quiz-form" data-week="${week.week}">
+        ${week.quizQuestions.map((question, questionIndex) => `
+            <fieldset class="quiz-question">
+                <legend>
+                    ${questionIndex + 1}. ${escapeHTML(question.question)}
+                </legend>
+
+                ${question.options.map((option, optionIndex) => `
+                    <label>
+                        <input
+                            type="radio"
+                            name="question-${selectedCourse.id}-${week.week}-${questionIndex}"
+                            value="${optionIndex}"
+                            required
+                        >
+                        ${escapeHTML(option)}
+                    </label>
+                `).join("")}
+            </fieldset>
+        `).join("")}
+
+        <button type="submit" class="submit-quiz-button">
+            Submit Quiz
+        </button>
+
+        <div class="quiz-results" aria-live="polite"></div>
+    </form>
+` : `
+    <p>Quiz questions will be available soon.</p>
+`}
+
 
             <p><strong>Assignment:</strong> ${week.assignment.title}</p>
             <p>${week.assignment.description}</p>
@@ -334,11 +425,159 @@ lessonCheckboxes.forEach(checkbox => {
     });
 });
 
+                // Handle weekly quiz submissions
+const quizForms = dialogContent.querySelectorAll(
+    ".weekly-quiz-form"
+);
+
+quizForms.forEach(form => {
+
+    // Retrieve a previously saved quiz result
+    const weekNumber = Number(form.dataset.week);
+    const savedQuizResults = getSavedQuizResults();
+    const quizKey = `${selectedCourse.id}-${weekNumber}`;
+    const savedResult = savedQuizResults[quizKey];
+
+    if (savedResult) {
+        const results = form.querySelector(".quiz-results");
+        const submitButton = form.querySelector(
+            'button[type="submit"]'
+        );
+
+        const completedDate = new Date(
+            savedResult.completedAt
+        ).toLocaleString();
+
+        submitButton.disabled = true;
+
+        results.innerHTML = `
+            <h3>Previous Quiz Result</h3>
+            <p>You scored ${savedResult.score} out of ${savedResult.totalQuestions}.</p>
+            <p>Percentage: ${savedResult.percentage}%</p>
+            <p><strong>Submitted:</strong> ${completedDate}</p>
+
+            <button type="button" class="retake-quiz-button">
+                Retake Quiz
+            </button>
+        `;
+
+        const retakeButton = results.querySelector(
+            ".retake-quiz-button"
+        );
+
+        retakeButton.addEventListener("click", () => {
+            form.reset();
+            results.innerHTML = "";
+            submitButton.disabled = false;
+
+            removeQuizResult(selectedCourse.id, weekNumber);
+        });
+    }
+
+    // Handle weekly quiz submissions
+    form.addEventListener("submit", event => {
+        event.preventDefault();
+        gradeQuiz(form, selectedCourse);
+    });
+
+});
+
+
             courseDialog.showModal();
         }
     });
 });
 }
+
+
+// Grade submitted weekly quizzes
+function gradeQuiz(form, course) {
+    const weekNumber = Number(form.dataset.week);
+
+    const selectedWeek = course.modules.find(
+        week => week.week === weekNumber
+    );
+
+    if (!selectedWeek || !selectedWeek.quizQuestions) {
+        return;
+    }
+
+    const questions = selectedWeek.quizQuestions;
+    let score = 0;
+
+    const results = form.querySelector(".quiz-results");
+    const submitButton = form.querySelector(
+        'button[type="submit"]'
+    );
+
+    let feedbackHTML = "";
+
+    questions.forEach((question, index) => {
+        const selectedAnswer = form.querySelector(
+            `input[name="question-${course.id}-${weekNumber}-${index}"]:checked`
+        );
+
+        const selectedIndex = Number(selectedAnswer.value);
+        const isCorrect = selectedIndex === question.answer;
+
+        if (isCorrect) {
+            score++;
+        }
+
+        feedbackHTML += `
+            <div class="quiz-feedback">
+                <p>
+                    <strong>Question ${index + 1}:</strong>
+                    ${isCorrect ? "Correct!" : "Incorrect."}
+                </p>
+                <p>${escapeHTML(question.explanation)}</p>
+            </div>
+        `;
+    });
+
+    const percentage = Math.round(
+        (score / questions.length) * 100
+    );
+
+
+// Save the quiz result in Local Storage
+saveQuizResult(course.id, weekNumber, {
+    score: score,
+    totalQuestions: questions.length,
+    percentage: percentage,
+    completedAt: new Date().toISOString()
+});
+
+
+    submitButton.disabled = true;
+
+    results.innerHTML = `
+        <h3>Quiz Results</h3>
+        <p>You scored ${score} out of ${questions.length}.</p>
+        <p>Percentage: ${percentage}%</p>
+
+        ${feedbackHTML}
+
+        <button type="button" class="retake-quiz-button">
+            Retake Quiz
+        </button>
+    `;
+
+    // Allow learners to retake the quiz
+    const retakeButton = results.querySelector(
+        ".retake-quiz-button"
+    );
+
+    retakeButton.addEventListener("click", () => {
+        form.reset();
+        results.innerHTML = "";
+        submitButton.disabled = false;
+
+        // Remove the previous saved quiz result
+        removeQuizResult(course.id, weekNumber);
+    });
+}
+
 
 // Listen for search and filter changes
 courseSearch.addEventListener("input", filterCourses);

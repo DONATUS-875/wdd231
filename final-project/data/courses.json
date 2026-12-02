@@ -10,6 +10,7 @@
     "estimatedHours": 20,
     "description": "Learn how to structure web pages with HTML and style them with CSS.",
     "modules": [
+        
         {
             "week": 1,
             "title": "Introduction to HTML",
@@ -21,6 +22,63 @@
                 {"day": 5, "title": "Images and Lists in HTML", "estimatedMinutes": 60}
             ],
             "quiz": "HTML Fundamentals Quiz",
+            "quizQuestions": [
+                {
+                    "question": "What does HTML stand for?",
+                    "options": [
+                        "HyperText Markup Language",
+                        "HighText Machine Language",
+                        "HyperTool Multi Language",
+                        "Home Text Management Language"
+                    ],
+                    "answer": 0,
+                    "explanation": "HTML stands for HyperText Markup Language. It is used to structure content on webpages."
+                },
+                {
+                    "question": "Which declaration tells the browser that a document uses HTML5?",
+                    "options": [
+                        "<html>",
+                        "<head>",
+                        "<!DOCTYPE html>",
+                        "<body>"
+                    ],
+                    "answer": 2,
+                    "explanation": "The <!DOCTYPE html> declaration identifies the document as an HTML5 document."
+                },
+                {
+                    "question": "Which HTML element contains the main visible content of a webpage?",
+                    "options": [
+                        "<head>",
+                        "<body>",
+                        "<title>",
+                        "<meta>"
+                    ],
+                    "answer": 1,
+                    "explanation": "The <body> element contains the content displayed in the browser window."
+                },
+                {
+                    "question": "Which HTML element creates a hyperlink?",
+                    "options": [
+                        "<img>",
+                        "<p>",
+                        "<link>",
+                        "<a>"
+                    ],
+                    "answer": 3,
+                    "explanation": "The <a> element creates hyperlinks. Its href attribute specifies the destination."
+                },
+                {
+                    "question": "Which HTML element displays an image?",
+                    "options": [
+                        "<image>",
+                        "<picture>",
+                        "<img>",
+                        "<src>"
+                    ],
+                    "answer": 2,
+                    "explanation": "The <img> element embeds an image. The src attribute specifies the image file."
+                }
+            ],
             "assignment": {
                 "title": "Build Your First HTML Page",
                 "description": "Create a simple webpage using headings, paragraphs, links, images and lists."

@@ -642,7 +642,8 @@ button:focus-visible {
    RESOURCES PAGE INTRODUCTION
 ================================= */
 
-.resources-intro {
+.resources-intro,
+.about-hero {
     background-color: var(--primary-color);
     color: var(--white);
     text-align: center;
@@ -650,13 +651,15 @@ button:focus-visible {
     margin-bottom: 2.5rem;
 }
 
-.resources-intro h1 {
+.resources-intro h1,
+.about-hero h1 {
     color: var(--white);
     font-size: clamp(1.8rem, 4vw, 2.5rem);
     margin-bottom: 1rem;
 }
 
-.resources-intro p {
+.resources-intro p,
+.about-hero p {
     max-width: 750px;
     margin: 0 auto;
     line-height: 1.8;
@@ -819,7 +822,16 @@ button:focus-visible {
         grid-template-columns: 2fr 1fr 1fr;
         align-items: end;
     }
+
+    .learning-approach .approach-grid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+        .why-choose-us .benefits-grid {
+        grid-template-columns: repeat(3, 1fr);
+    }
 }
+
 
 .view-course-button {
     margin-top: auto;
@@ -999,4 +1011,302 @@ button:focus-visible {
     color: #263238;
     font-size: 0.85rem;
     margin: 0;
+}
+
+
+/* ==============================
+   WEEKLY QUIZ STYLING
+================================= */
+
+.weekly-quiz-form {
+    margin: 1.5rem 0;
+    padding: 1.2rem;
+    background-color: #F4F7FA;
+    border-radius: 10px;
+}
+
+
+.quiz-question {
+    margin-bottom: 1.2rem;
+    padding: 1rem 0;
+    border: none;
+    border-bottom: 1px solid #D5DEE8;
+    border-radius: 0;
+    background-color: transparent;
+}
+
+
+.quiz-question legend {
+    padding: 0 0.4rem;
+    color: var(--primary-color);
+    font-family: "Poppins", sans-serif;
+    font-weight: 600;
+}
+
+.quiz-question label {
+    display: flex;
+    align-items: flex-start;
+    gap: 0.6rem;
+    margin: 0.8rem 0;
+    line-height: 1.6;
+    cursor: pointer;
+}
+
+.quiz-question input[type="radio"] {
+    margin-top: 0.35rem;
+    accent-color: var(--secondary-color);
+    flex-shrink: 0;
+}
+
+.submit-quiz-button {
+    display: block;
+    width: 100%;
+    padding: 0.85rem 1.2rem;
+    border: none;
+    border-radius: 6px;
+    background-color: var(--primary-color);
+    color: #FFFFFF;
+    font-family: "Open Sans", sans-serif;
+    font-weight: 700;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.submit-quiz-button:hover {
+    background-color: var(--secondary-color);
+}
+
+.quiz-results {
+    margin-top: 1.5rem;
+    padding: 1.2rem;
+    background-color: #FFFFFF;
+    border-left: 5px solid var(--secondary-color);
+    border-radius: 8px;
+}
+
+.quiz-results h3 {
+    color: var(--primary-color);
+    margin-bottom: 1rem;
+}
+
+.quiz-feedback {
+    margin-top: 1rem;
+    padding: 0.8rem;
+    border-bottom: 1px solid #D5DEE8;
+}
+
+.quiz-feedback:last-child {
+    border-bottom: none;
+}
+
+
+/* ==============================
+   RETAKE QUIZ BUTTON
+================================= */
+
+.retake-quiz-button {
+    display: inline-block;
+    margin-top: 1rem;
+    padding: 0.7rem 1.2rem;
+    border: 2px solid var(--secondary-color);
+    border-radius: 6px;
+    background-color: var(--secondary-color);
+    color: #FFFFFF;
+    font-family: "Open Sans", sans-serif;
+    font-weight: 700;
+    cursor: pointer;
+    transition: background-color 0.3s ease, transform 0.3s ease;
+}
+
+.retake-quiz-button:hover,
+.retake-quiz-button:focus-visible {
+    background-color: var(--primary-color);
+    border-color: var(--primary-color);
+    transform: translateY(-2px);
+}
+
+
+/* ==============================
+   ABOUT PAGE CONTENT SECTIONS
+================================= */
+
+
+.about-content,
+.mission-section,
+.vision-section {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 2rem 5%;
+}
+
+.about-text,
+.mission-content,
+.vision-content {
+    max-width: 720px;
+    margin: 0 auto;
+    text-align: left;
+}
+
+.about-content h2,
+.mission-section h2,
+.vision-section h2 {
+    color: var(--primary-color);
+    font-family: "Poppins", sans-serif;
+    font-size: 1.7rem;
+    margin-bottom: 1.25rem;
+    text-align: center;
+}
+
+.about-content p,
+.mission-section p,
+.vision-section p {
+    color: var(--text-color);
+    line-height: 1.8;
+    margin-bottom: 1rem;
+    text-align: left;
+}
+
+
+/* ==============================
+   ABOUT - LEARNING APPROACH
+================================= */
+
+.learning-approach {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 3rem 5%;
+}
+
+.learning-approach h2 {
+    color: var(--primary-color);
+    font-family: "Poppins", sans-serif;
+    font-size: 1.7rem;
+    text-align: center;
+    margin-bottom: 1rem;
+}
+
+.approach-intro {
+    max-width: 700px;
+    margin: 0 auto 2rem;
+    color: var(--text-color);
+    line-height: 1.8;
+    text-align: center;
+}
+
+.approach-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+}
+
+.approach-card {
+    background-color: var(--white);
+    padding: 1.8rem;
+    border: 1px solid #dbe3ea;
+    border-radius: 10px;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.06);
+}
+
+.approach-card h3 {
+    color: var(--primary-color);
+    font-family: "Poppins", sans-serif;
+    font-size: 1.15rem;
+    margin-bottom: 0.8rem;
+}
+
+.approach-card p {
+    color: var(--text-color);
+    line-height: 1.7;
+}
+
+/* ==============================
+   ABOUT - WHY CHOOSE US
+================================= */
+
+.why-choose-us {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 3rem 5%;
+}
+
+.why-choose-us h2 {
+    color: var(--primary-color);
+    font-family: "Poppins", sans-serif;
+    font-size: 1.7rem;
+    text-align: center;
+    margin-bottom: 1rem;
+}
+
+.why-intro {
+    max-width: 700px;
+    margin: 0 auto 2rem;
+    color: var(--text-color);
+    line-height: 1.8;
+    text-align: center;
+}
+
+.benefits-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+}
+
+.benefit-card {
+    background-color: var(--white);
+    padding: 1.8rem;
+    border: 1px solid #dbe3ea;
+    border-radius: 10px;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.06);
+}
+
+.benefit-card h3 {
+    color: var(--primary-color);
+    font-family: "Poppins", sans-serif;
+    font-size: 1.15rem;
+    margin-bottom: 0.8rem;
+}
+
+.benefit-card p {
+    color: var(--text-color);
+    line-height: 1.7;
+}
+
+/* ==============================
+   ABOUT - CALL TO ACTION
+================================= */
+
+.about-cta {
+    background-color: var(--primary-color);
+    color: var(--white);
+    text-align: center;
+    padding: 3.5rem 1.5rem;
+    margin-top: 2rem;
+}
+
+.about-cta h2 {
+    color: var(--white);
+    font-family: "Poppins", sans-serif;
+    font-size: clamp(1.6rem, 4vw, 2.2rem);
+    margin-bottom: 1rem;
+}
+
+.about-cta p {
+    max-width: 700px;
+    margin: 0 auto 1.8rem;
+    line-height: 1.8;
+}
+
+.about-cta .cta-button {
+    display: inline-block;
+    background-color: var(--accent-color);
+    color: var(--primary-color);
+    padding: 0.9rem 1.8rem;
+    border-radius: 6px;
+    font-weight: 700;
+    text-decoration: none;
+    transition: background-color 0.3s ease;
+}
+
+.about-cta .cta-button:hover {
+    background-color: var(--white);
 }
