@@ -1,0 +1,2973 @@
+
+[
+    
+{
+    "id": 1,
+    "title": "HTML and CSS Fundamentals",
+    "category": "Web Development",
+    "level": "Beginner",
+    "duration": "4 weeks",
+    "estimatedHours": 20,
+    "description": "Learn how to structure web pages with HTML and style them with CSS.",
+    "modules": [
+        {
+            "week": 1,
+            "title": "Introduction to HTML",
+            "lessons": [
+                {"day": 1, "title": "Introduction to Web Development", "estimatedMinutes": 60},
+                {"day": 2, "title": "HTML Document Structure", "estimatedMinutes": 60},
+                {"day": 3, "title": "HTML Elements and Tags", "estimatedMinutes": 60},
+                {"day": 4, "title": "Headings, Paragraphs and Links", "estimatedMinutes": 60},
+                {"day": 5, "title": "Images and Lists in HTML", "estimatedMinutes": 60}
+            ],
+            "quiz": "HTML Fundamentals Quiz",
+            "assignment": {
+                "title": "Build Your First HTML Page",
+                "description": "Create a simple webpage using headings, paragraphs, links, images and lists."
+            }
+        },
+        {
+            "week": 2,
+            "title": "Working with CSS",
+            "lessons": [
+                {"day": 1, "title": "Introduction to CSS", "estimatedMinutes": 60},
+                {"day": 2, "title": "CSS Selectors and Properties", "estimatedMinutes": 60},
+                {"day": 3, "title": "Colors, Fonts and Text Styling", "estimatedMinutes": 60},
+                {"day": 4, "title": "CSS Box Model", "estimatedMinutes": 60},
+                {"day": 5, "title": "Margins, Padding and Borders", "estimatedMinutes": 60}
+            ],
+            "quiz": "CSS Fundamentals Quiz",
+            "assignment": {
+                "title": "Style Your HTML Page",
+                "description": "Apply CSS colors, typography, spacing and borders to your first webpage."
+            }
+        },
+        {
+            "week": 3,
+            "title": "Page Layout and Responsive Design",
+            "lessons": [
+                {"day": 1, "title": "Introduction to CSS Flexbox", "estimatedMinutes": 60},
+                {"day": 2, "title": "Introduction to CSS Grid", "estimatedMinutes": 60},
+                {"day": 3, "title": "Responsive Web Design", "estimatedMinutes": 60},
+                {"day": 4, "title": "Media Queries", "estimatedMinutes": 60},
+                {"day": 5, "title": "Mobile-Friendly Layouts", "estimatedMinutes": 60}
+            ],
+            "quiz": "CSS Layout and Responsive Design Quiz",
+            "assignment": {
+                "title": "Create a Responsive Webpage",
+                "description": "Build a webpage that adapts to mobile, tablet and desktop screen sizes."
+            }
+        },
+        {
+            "week": 4,
+            "title": "Building a Complete Webpage",
+            "lessons": [
+                {"day": 1, "title": "Semantic HTML Elements", "estimatedMinutes": 60},
+                {"day": 2, "title": "HTML Forms and Inputs", "estimatedMinutes": 60},
+                {"day": 3, "title": "CSS Transitions and Hover Effects", "estimatedMinutes": 60},
+                {"day": 4, "title": "HTML and CSS Best Practices", "estimatedMinutes": 60},
+                {"day": 5, "title": "Final Website Project and Review", "estimatedMinutes": 60}
+            ],
+            "quiz": "HTML and CSS Final Quiz",
+            "assignment": {
+                "title": "Build a Complete Website",
+                "description": "Create a complete responsive website using the HTML and CSS skills learned throughout the course."
+            }
+        }
+    ]
+},
+
+    
+{
+    "id": 2,
+    "title": "Responsive Web Design",
+    "category": "Web Development",
+    "level": "Intermediate",
+    "duration": "5 weeks",
+    "estimatedHours": 30,
+    "description": "Build websites that adapt to mobile phones, tablets, and desktop screens.",
+    "modules": [
+        {
+            "week": 1,
+            "title": "Responsive Design Fundamentals",
+            "lessons": [
+                {
+                    "day": 1,
+                    "title": "Principles of Responsive Web Design",
+                    "estimatedMinutes": 72
+                },
+                {
+                    "day": 2,
+                    "title": "Viewport and Mobile-First Design",
+                    "estimatedMinutes": 72
+                },
+                {
+                    "day": 3,
+                    "title": "Flexible Widths and Relative Units",
+                    "estimatedMinutes": 72
+                },
+                {
+                    "day": 4,
+                    "title": "Responsive Images and Media",
+                    "estimatedMinutes": 72
+                },
+                {
+                    "day": 5,
+                    "title": "Planning Responsive Page Layouts",
+                    "estimatedMinutes": 72
+                }
+            ],
+            "quiz": "Responsive Design Fundamentals Quiz",
+            "assignment": {
+                "title": "Plan a Responsive Website",
+                "description": "Create a simple layout plan showing how a webpage will adapt to mobile, tablet, and desktop screens."
+            }
+        },
+        {
+            "week": 2,
+            "title": "CSS Flexbox for Responsive Layouts",
+            "lessons": [
+                {
+                    "day": 1,
+                    "title": "Introduction to CSS Flexbox",
+                    "estimatedMinutes": 72
+                },
+                {
+                    "day": 2,
+                    "title": "Flex Containers and Flex Items",
+                    "estimatedMinutes": 72
+                },
+                {
+                    "day": 3,
+                    "title": "Flex Direction, Wrapping and Alignment",
+                    "estimatedMinutes": 72
+                },
+                {
+                    "day": 4,
+                    "title": "Building Navigation with Flexbox",
+                    "estimatedMinutes": 72
+                },
+                {
+                    "day": 5,
+                    "title": "Creating Responsive Card Layouts",
+                    "estimatedMinutes": 72
+                }
+            ],
+            "quiz": "CSS Flexbox Quiz",
+            "assignment": {
+                "title": "Build a Responsive Flexbox Layout",
+                "description": "Create a responsive webpage using Flexbox for navigation, content sections, and card layouts."
+            }
+        },
+        {
+            "week": 3,
+            "title": "CSS Grid for Responsive Layouts",
+            "lessons": [
+                {
+                    "day": 1,
+                    "title": "Introduction to CSS Grid",
+                    "estimatedMinutes": 72
+                },
+                {
+                    "day": 2,
+                    "title": "Grid Columns, Rows and Gaps",
+                    "estimatedMinutes": 72
+                },
+                {
+                    "day": 3,
+                    "title": "Grid Template Areas",
+                    "estimatedMinutes": 72
+                },
+                {
+                    "day": 4,
+                    "title": "Responsive Grid with Auto-Fit and Minmax",
+                    "estimatedMinutes": 72
+                },
+                {
+                    "day": 5,
+                    "title": "Combining Flexbox and Grid",
+                    "estimatedMinutes": 72
+                }
+            ],
+            "quiz": "CSS Grid and Layout Quiz",
+            "assignment": {
+                "title": "Create a Responsive Grid Layout",
+                "description": "Build a webpage using CSS Grid that rearranges its content appropriately across different screen sizes."
+            }
+        },
+        {
+            "week": 4,
+            "title": "Media Queries and Breakpoints",
+            "lessons": [
+                {
+                    "day": 1,
+                    "title": "Understanding CSS Media Queries",
+                    "estimatedMinutes": 72
+                },
+                {
+                    "day": 2,
+                    "title": "Choosing Responsive Breakpoints",
+                    "estimatedMinutes": 72
+                },
+                {
+                    "day": 3,
+                    "title": "Responsive Typography and Spacing",
+                    "estimatedMinutes": 72
+                },
+                {
+                    "day": 4,
+                    "title": "Responsive Navigation Menus",
+                    "estimatedMinutes": 72
+                },
+                {
+                    "day": 5,
+                    "title": "Testing Layouts on Different Devices",
+                    "estimatedMinutes": 72
+                }
+            ],
+            "quiz": "Media Queries and Breakpoints Quiz",
+            "assignment": {
+                "title": "Make a Website Mobile-Friendly",
+                "description": "Use media queries and suitable breakpoints to improve an existing webpage on mobile, tablet, and desktop."
+            }
+        },
+        {
+            "week": 5,
+            "title": "Responsive Website Project",
+            "lessons": [
+                {
+                    "day": 1,
+                    "title": "Planning a Complete Responsive Website",
+                    "estimatedMinutes": 72
+                },
+                {
+                    "day": 2,
+                    "title": "Building the Website Structure",
+                    "estimatedMinutes": 72
+                },
+                {
+                    "day": 3,
+                    "title": "Implementing Responsive Layouts",
+                    "estimatedMinutes": 72
+                },
+                {
+                    "day": 4,
+                    "title": "Testing Accessibility and Responsiveness",
+                    "estimatedMinutes": 72
+                },
+                {
+                    "day": 5,
+                    "title": "Final Project Review and Improvements",
+                    "estimatedMinutes": 72
+                }
+            ],
+            "quiz": "Responsive Web Design Final Quiz",
+            "assignment": {
+                "title": "Build a Complete Responsive Website",
+                "description": "Create and test a complete responsive website that works well on mobile phones, tablets, and desktop screens."
+            }
+        }
+    ]
+},
+
+    
+{
+    "id": 3,
+    "title": "JavaScript Programming",
+    "category": "Web Development",
+    "level": "Intermediate",
+    "duration": "8 weeks",
+    "estimatedHours": 48,
+    "description": "Understand JavaScript variables, functions, arrays, objects, events, and DOM manipulation.",
+    "modules": [
+        {
+            "week": 1,
+            "title": "JavaScript Fundamentals",
+            "lessons": [
+                {"day": 1, "title": "Introduction to JavaScript", "estimatedMinutes": 72},
+                {"day": 2, "title": "Adding JavaScript to HTML", "estimatedMinutes": 72},
+                {"day": 3, "title": "Variables and Constants", "estimatedMinutes": 72},
+                {"day": 4, "title": "Data Types and Type Conversion", "estimatedMinutes": 72},
+                {"day": 5, "title": "Operators and Expressions", "estimatedMinutes": 72}
+            ],
+            "quiz": "JavaScript Fundamentals Quiz",
+            "assignment": {
+                "title": "Create Your First JavaScript Program",
+                "description": "Build a simple webpage that uses variables, data types, and operators to display useful information."
+            }
+        },
+        {
+            "week": 2,
+            "title": "Conditions and Loops",
+            "lessons": [
+                {"day": 1, "title": "Comparison and Logical Operators", "estimatedMinutes": 72},
+                {"day": 2, "title": "Conditional Statements with If and Else", "estimatedMinutes": 72},
+                {"day": 3, "title": "Switch Statements", "estimatedMinutes": 72},
+                {"day": 4, "title": "For and While Loops", "estimatedMinutes": 72},
+                {"day": 5, "title": "Loop Control and Practical Exercises", "estimatedMinutes": 72}
+            ],
+            "quiz": "JavaScript Conditions and Loops Quiz",
+            "assignment": {
+                "title": "Build a Number Guessing Program",
+                "description": "Create a number guessing game using conditional statements, loops, and user input."
+            }
+        },
+        {
+            "week": 3,
+            "title": "Functions and Scope",
+            "lessons": [
+                {"day": 1, "title": "Understanding JavaScript Functions", "estimatedMinutes": 72},
+                {"day": 2, "title": "Function Parameters and Return Values", "estimatedMinutes": 72},
+                {"day": 3, "title": "Function Expressions and Arrow Functions", "estimatedMinutes": 72},
+                {"day": 4, "title": "Variable Scope and Block Scope", "estimatedMinutes": 72},
+                {"day": 5, "title": "Callback Functions", "estimatedMinutes": 72}
+            ],
+            "quiz": "JavaScript Functions Quiz",
+            "assignment": {
+                "title": "Build a Reusable Calculator",
+                "description": "Create a calculator that uses reusable functions to perform arithmetic operations."
+            }
+        },
+        {
+            "week": 4,
+            "title": "Arrays and Array Methods",
+            "lessons": [
+                {"day": 1, "title": "Creating and Accessing Arrays", "estimatedMinutes": 72},
+                {"day": 2, "title": "Adding, Removing and Updating Array Items", "estimatedMinutes": 72},
+                {"day": 3, "title": "Using forEach and map", "estimatedMinutes": 72},
+                {"day": 4, "title": "Using filter and reduce", "estimatedMinutes": 72},
+                {"day": 5, "title": "Sorting and Searching Arrays", "estimatedMinutes": 72}
+            ],
+            "quiz": "JavaScript Arrays and Methods Quiz",
+            "assignment": {
+                "title": "Create a Course List Manager",
+                "description": "Build a small application that stores course names in an array and displays filtered and updated results."
+            }
+        },
+        {
+            "week": 5,
+            "title": "Objects and Modern JavaScript",
+            "lessons": [
+                {"day": 1, "title": "Introduction to JavaScript Objects", "estimatedMinutes": 72},
+                {"day": 2, "title": "Object Properties and Methods", "estimatedMinutes": 72},
+                {"day": 3, "title": "Nested Objects and Object Arrays", "estimatedMinutes": 72},
+                {"day": 4, "title": "Template Literals and Destructuring", "estimatedMinutes": 72},
+                {"day": 5, "title": "Spread and Rest Syntax", "estimatedMinutes": 72}
+            ],
+            "quiz": "JavaScript Objects and Modern Syntax Quiz",
+            "assignment": {
+                "title": "Build a Student Records Manager",
+                "description": "Create a small application that stores and displays student information using objects and arrays."
+            }
+        },
+        {
+            "week": 6,
+            "title": "DOM Manipulation",
+            "lessons": [
+                {"day": 1, "title": "Introduction to the Document Object Model", "estimatedMinutes": 72},
+                {"day": 2, "title": "Selecting HTML Elements", "estimatedMinutes": 72},
+                {"day": 3, "title": "Changing Text, HTML and Element Attributes", "estimatedMinutes": 72},
+                {"day": 4, "title": "Creating and Removing HTML Elements", "estimatedMinutes": 72},
+                {"day": 5, "title": "Changing CSS Styles with JavaScript", "estimatedMinutes": 72}
+            ],
+            "quiz": "DOM Manipulation Quiz",
+            "assignment": {
+                "title": "Build an Interactive Task List",
+                "description": "Create a task list that allows users to add, display, update, and remove tasks using DOM manipulation."
+            }
+        },
+        {
+            "week": 7,
+            "title": "Events and Browser Storage",
+            "lessons": [
+                {"day": 1, "title": "Introduction to JavaScript Events", "estimatedMinutes": 72},
+                {"day": 2, "title": "Handling Click, Input and Change Events", "estimatedMinutes": 72},
+                {"day": 3, "title": "Working with Forms and Form Validation", "estimatedMinutes": 72},
+                {"day": 4, "title": "Introduction to Local Storage", "estimatedMinutes": 72},
+                {"day": 5, "title": "Saving and Retrieving Browser Data", "estimatedMinutes": 72}
+            ],
+            "quiz": "JavaScript Events and Local Storage Quiz",
+            "assignment": {
+                "title": "Build a Persistent Notes Application",
+                "description": "Create a notes application that responds to user events and saves notes in browser Local Storage."
+            }
+        },
+        {
+            "week": 8,
+            "title": "Asynchronous JavaScript and Final Project",
+            "lessons": [
+                {"day": 1, "title": "Introduction to JSON", "estimatedMinutes": 72},
+                {"day": 2, "title": "Promises and Asynchronous JavaScript", "estimatedMinutes": 72},
+                {"day": 3, "title": "Async and Await with Try and Catch", "estimatedMinutes": 72},
+                {"day": 4, "title": "Fetching Data from JSON Files", "estimatedMinutes": 72},
+                {"day": 5, "title": "JavaScript Modules and Final Project Review", "estimatedMinutes": 72}
+            ],
+            "quiz": "JavaScript Programming Final Quiz",
+            "assignment": {
+                "title": "Build a Complete Interactive Web Application",
+                "description": "Create a frontend application that uses JavaScript modules, DOM manipulation, events, Local Storage, and Fetch API to display dynamic data."
+            }
+        }
+    ]
+},
+
+    
+{
+    "id": 4,
+    "title": "Frontend Web Development Projects",
+    "category": "Web Development",
+    "level": "Advanced",
+    "duration": "10 weeks",
+    "estimatedHours": 60,
+    "description": "Apply HTML, CSS, and JavaScript to build interactive and accessible web applications.",
+    "modules": [
+        {
+            "week": 1,
+            "title": "Project Planning and Frontend Architecture",
+            "lessons": [
+                {"day": 1, "title": "Introduction to Frontend Project Development", "estimatedMinutes": 72},
+                {"day": 2, "title": "Understanding Project Requirements", "estimatedMinutes": 72},
+                {"day": 3, "title": "Planning Website Structure and Navigation", "estimatedMinutes": 72},
+                {"day": 4, "title": "Organizing Files and Project Folders", "estimatedMinutes": 72},
+                {"day": 5, "title": "Creating a Reusable Project Structure", "estimatedMinutes": 72}
+            ],
+            "quiz": "Frontend Project Planning Quiz",
+            "assignment": {
+                "title": "Plan a Frontend Website Project",
+                "description": "Create a project proposal that identifies the website purpose, target audience, page structure, features, and development requirements."
+            }
+        },
+        {
+            "week": 2,
+            "title": "Advanced HTML and Semantic Structure",
+            "lessons": [
+                {"day": 1, "title": "Advanced Semantic HTML Elements", "estimatedMinutes": 72},
+                {"day": 2, "title": "Building Accessible Page Structures", "estimatedMinutes": 72},
+                {"day": 3, "title": "Advanced HTML Forms and Validation", "estimatedMinutes": 72},
+                {"day": 4, "title": "Accessible Tables, Lists and Navigation", "estimatedMinutes": 72},
+                {"day": 5, "title": "Structuring Multi-Page Websites", "estimatedMinutes": 72}
+            ],
+            "quiz": "Advanced HTML and Accessibility Quiz",
+            "assignment": {
+                "title": "Build a Semantic Multi-Page Website",
+                "description": "Develop a multi-page website using semantic HTML, accessible navigation, and a properly structured contact form."
+            }
+        },
+        {
+            "week": 3,
+            "title": "Advanced CSS Layout and Design",
+            "lessons": [
+                {"day": 1, "title": "Advanced CSS Selectors and Specificity", "estimatedMinutes": 72},
+                {"day": 2, "title": "Advanced Flexbox Layout Techniques", "estimatedMinutes": 72},
+                {"day": 3, "title": "Advanced CSS Grid Layouts", "estimatedMinutes": 72},
+                {"day": 4, "title": "CSS Custom Properties and Reusable Styles", "estimatedMinutes": 72},
+                {"day": 5, "title": "Creating Consistent Design Systems", "estimatedMinutes": 72}
+            ],
+            "quiz": "Advanced CSS Layout and Design Quiz",
+            "assignment": {
+                "title": "Create a Responsive Design System",
+                "description": "Build a reusable collection of CSS colors, typography, spacing, buttons, cards, and responsive layouts for a website."
+            }
+        },
+        {
+            "week": 4,
+            "title": "Responsive Design and User Experience",
+            "lessons": [
+                {"day": 1, "title": "Mobile-First Development Strategies", "estimatedMinutes": 72},
+                {"day": 2, "title": "Advanced Media Queries and Breakpoints", "estimatedMinutes": 72},
+                {"day": 3, "title": "Responsive Images and Media", "estimatedMinutes": 72},
+                {"day": 4, "title": "Accessible Navigation and Interaction", "estimatedMinutes": 72},
+                {"day": 5, "title": "Testing Layouts Across Screen Sizes", "estimatedMinutes": 72}
+            ],
+            "quiz": "Responsive Design and User Experience Quiz",
+            "assignment": {
+                "title": "Develop a Fully Responsive Website",
+                "description": "Create a responsive website that works across mobile, tablet, and desktop screen sizes without horizontal scrolling."
+            }
+        },
+        {
+            "week": 5,
+            "title": "Advanced JavaScript Application Development",
+            "lessons": [
+                {"day": 1, "title": "Planning JavaScript Application Logic", "estimatedMinutes": 72},
+                {"day": 2, "title": "Working with Complex Arrays and Objects", "estimatedMinutes": 72},
+                {"day": 3, "title": "Reusable Functions and Modular Code", "estimatedMinutes": 72},
+                {"day": 4, "title": "Event Delegation and Dynamic Interactions", "estimatedMinutes": 72},
+                {"day": 5, "title": "Managing Application State in the Browser", "estimatedMinutes": 72}
+            ],
+            "quiz": "Advanced JavaScript Application Quiz",
+            "assignment": {
+                "title": "Build an Interactive Frontend Application",
+                "description": "Develop an application that uses reusable functions, arrays, objects, event handling, and dynamic page updates."
+            }
+        },
+        {
+            "week": 6,
+            "title": "DOM Manipulation and Interactive Components",
+            "lessons": [
+                {"day": 1, "title": "Advanced DOM Selection and Traversal", "estimatedMinutes": 72},
+                {"day": 2, "title": "Creating Dynamic Content with JavaScript", "estimatedMinutes": 72},
+                {"day": 3, "title": "Building Accessible Modal Dialogs", "estimatedMinutes": 72},
+                {"day": 4, "title": "Creating Search and Filter Components", "estimatedMinutes": 72},
+                {"day": 5, "title": "Managing Interactive User Interfaces", "estimatedMinutes": 72}
+            ],
+            "quiz": "DOM and Interactive Components Quiz",
+            "assignment": {
+                "title": "Build an Interactive Product Catalogue",
+                "description": "Create a dynamic catalogue with searchable items, category filters, detail dialogs, and responsive cards."
+            }
+        },
+        {
+            "week": 7,
+            "title": "Working with JSON and Fetch API",
+            "lessons": [
+                {"day": 1, "title": "Understanding JSON Data Structures", "estimatedMinutes": 72},
+                {"day": 2, "title": "Loading Local JSON Data with Fetch", "estimatedMinutes": 72},
+                {"day": 3, "title": "Handling Asynchronous Requests", "estimatedMinutes": 72},
+                {"day": 4, "title": "Error Handling with Try and Catch", "estimatedMinutes": 72},
+                {"day": 5, "title": "Displaying Retrieved Data Dynamically", "estimatedMinutes": 72}
+            ],
+            "quiz": "JSON and Fetch API Quiz",
+            "assignment": {
+                "title": "Build a Data-Driven Webpage",
+                "description": "Create a webpage that fetches JSON data and dynamically displays records with search and filtering features."
+            }
+        },
+        {
+            "week": 8,
+            "title": "Browser Storage and Form Processing",
+            "lessons": [
+                {"day": 1, "title": "Understanding Local Storage and Session Storage", "estimatedMinutes": 72},
+                {"day": 2, "title": "Saving and Retrieving Application Data", "estimatedMinutes": 72},
+                {"day": 3, "title": "Building Accessible Registration Forms", "estimatedMinutes": 72},
+                {"day": 4, "title": "Processing Form Data with JavaScript", "estimatedMinutes": 72},
+                {"day": 5, "title": "Creating Persistent User Preferences", "estimatedMinutes": 72}
+            ],
+            "quiz": "Browser Storage and Form Processing Quiz",
+            "assignment": {
+                "title": "Build a Registration and Progress Tracker",
+                "description": "Create a frontend registration form and a progress tracker that saves demonstration data using Local Storage."
+            }
+        },
+        {
+            "week": 9,
+            "title": "Performance, Accessibility and Quality Assurance",
+            "lessons": [
+                {"day": 1, "title": "Frontend Performance Optimization", "estimatedMinutes": 72},
+                {"day": 2, "title": "Image Optimization and Efficient Loading", "estimatedMinutes": 72},
+                {"day": 3, "title": "Accessibility Testing and Color Contrast", "estimatedMinutes": 72},
+                {"day": 4, "title": "HTML, CSS and JavaScript Validation", "estimatedMinutes": 72},
+                {"day": 5, "title": "Testing with Browser Developer Tools", "estimatedMinutes": 72}
+            ],
+            "quiz": "Frontend Performance and Quality Assurance Quiz",
+            "assignment": {
+                "title": "Audit and Improve a Website",
+                "description": "Evaluate a website for performance, accessibility, responsiveness, and code quality, then implement improvements."
+            }
+        },
+        {
+            "week": 10,
+            "title": "Final Frontend Development Project",
+            "lessons": [
+                {"day": 1, "title": "Planning the Final Application", "estimatedMinutes": 72},
+                {"day": 2, "title": "Building the HTML and CSS Structure", "estimatedMinutes": 72},
+                {"day": 3, "title": "Implementing JavaScript Functionality", "estimatedMinutes": 72},
+                {"day": 4, "title": "Testing and Refining the Application", "estimatedMinutes": 72},
+                {"day": 5, "title": "Final Review and Project Presentation", "estimatedMinutes": 72}
+            ],
+            "quiz": "Frontend Web Development Final Quiz",
+            "assignment": {
+                "title": "Develop and Present a Complete Web Application",
+                "description": "Build a polished, responsive, accessible frontend application using HTML, CSS, JavaScript, JSON, Fetch API, and Local Storage."
+            }
+        }
+    ]
+},
+
+    
+{
+    "id": 5,
+    "title": "Introduction to Computers",
+    "category": "Computer Literacy",
+    "level": "Beginner",
+    "duration": "2 weeks",
+    "estimatedHours": 10,
+    "description": "Understand computer hardware, software, operating systems, and basic computer operations.",
+    "modules": [
+        {
+            "week": 1,
+            "title": "Computer Fundamentals and Hardware",
+            "lessons": [
+                {"day": 1, "title": "Introduction to Computers and Their Uses", "estimatedMinutes": 60},
+                {"day": 2, "title": "Types of Computers and Computing Devices", "estimatedMinutes": 60},
+                {"day": 3, "title": "Understanding Computer Hardware", "estimatedMinutes": 60},
+                {"day": 4, "title": "Input, Output and Storage Devices", "estimatedMinutes": 60},
+                {"day": 5, "title": "Computer Components and Their Functions", "estimatedMinutes": 60}
+            ],
+            "quiz": "Computer Fundamentals and Hardware Quiz",
+            "assignment": {
+                "title": "Identify Computer Hardware Components",
+                "description": "Identify common computer hardware components and explain the functions of input, output, processing, and storage devices."
+            }
+        },
+        {
+            "week": 2,
+            "title": "Software, Operating Systems and Basic Operations",
+            "lessons": [
+                {"day": 1, "title": "Understanding Computer Software", "estimatedMinutes": 60},
+                {"day": 2, "title": "Introduction to Operating Systems", "estimatedMinutes": 60},
+                {"day": 3, "title": "Navigating the Desktop and Managing Files", "estimatedMinutes": 60},
+                {"day": 4, "title": "Using Folders, Applications and Basic Settings", "estimatedMinutes": 60},
+                {"day": 5, "title": "Basic Computer Maintenance and Safe Usage", "estimatedMinutes": 60}
+            ],
+            "quiz": "Software and Operating Systems Quiz",
+            "assignment": {
+                "title": "Complete a Basic Computer Operations Exercise",
+                "description": "Demonstrate basic computer operations by organizing files into folders, opening applications, managing desktop settings, and identifying safe computer practices."
+            }
+        }
+    ]
+},
+
+    
+{
+    "id": 6,
+    "title": "File Management and Digital Organization",
+    "category": "Computer Literacy",
+    "level": "Beginner",
+    "duration": "2 weeks",
+    "estimatedHours": 8,
+    "description": "Learn to organize files, manage folders, use storage devices, and maintain digital documents.",
+    "modules": [
+        {
+            "week": 1,
+            "title": "Understanding Files, Folders and Storage",
+            "lessons": [
+                {"day": 1, "title": "Introduction to Digital Files and File Management", "estimatedMinutes": 48},
+                {"day": 2, "title": "Understanding File Names and Extensions", "estimatedMinutes": 48},
+                {"day": 3, "title": "Creating and Organizing Folders", "estimatedMinutes": 48},
+                {"day": 4, "title": "Copying, Moving, Renaming and Deleting Files", "estimatedMinutes": 48},
+                {"day": 5, "title": "Understanding Storage Devices and File Locations", "estimatedMinutes": 48}
+            ],
+            "quiz": "Files, Folders and Storage Quiz",
+            "assignment": {
+                "title": "Create an Organized Folder Structure",
+                "description": "Create a practical folder structure for personal documents, schoolwork, images, and projects. Organize sample files into the appropriate folders."
+            }
+        },
+        {
+            "week": 2,
+            "title": "Digital Organization and Document Management",
+            "lessons": [
+                {"day": 1, "title": "Managing Downloads and Desktop Files", "estimatedMinutes": 48},
+                {"day": 2, "title": "Searching for and Sorting Digital Files", "estimatedMinutes": 48},
+                {"day": 3, "title": "Using USB Drives and Cloud Storage", "estimatedMinutes": 48},
+                {"day": 4, "title": "Backing Up and Protecting Important Documents", "estimatedMinutes": 48},
+                {"day": 5, "title": "Maintaining an Organized Digital Workspace", "estimatedMinutes": 48}
+            ],
+            "quiz": "Digital Organization and Document Management Quiz",
+            "assignment": {
+                "title": "Complete a Digital Organization Project",
+                "description": "Organize a collection of digital documents, images, and downloads. Demonstrate file searching, storage management, and a simple backup plan."
+            }
+        }
+    ]
+},
+
+    
+{
+    "id": 7,
+    "title": "Operating Systems and Computer Maintenance",
+    "category": "Computer Literacy",
+    "level": "Intermediate",
+    "duration": "4 weeks",
+    "estimatedHours": 20,
+    "description": "Explore operating system features, software installation, troubleshooting, and basic maintenance.",
+    "modules": [
+        {
+            "week": 1,
+            "title": "Operating System Fundamentals",
+            "lessons": [
+                {"day": 1, "title": "Introduction to Operating Systems", "estimatedMinutes": 60},
+                {"day": 2, "title": "Types of Operating Systems", "estimatedMinutes": 60},
+                {"day": 3, "title": "Understanding the Desktop and User Interface", "estimatedMinutes": 60},
+                {"day": 4, "title": "Managing Users and System Settings", "estimatedMinutes": 60},
+                {"day": 5, "title": "Understanding Files, Processes and System Resources", "estimatedMinutes": 60}
+            ],
+            "quiz": "Operating System Fundamentals Quiz",
+            "assignment": {
+                "title": "Explore an Operating System",
+                "description": "Identify the main features of an operating system and document how to access system settings, manage files, and view basic system information."
+            }
+        },
+        {
+            "week": 2,
+            "title": "Software Installation and System Management",
+            "lessons": [
+                {"day": 1, "title": "Understanding Application Software", "estimatedMinutes": 60},
+                {"day": 2, "title": "Installing and Uninstalling Software Safely", "estimatedMinutes": 60},
+                {"day": 3, "title": "Managing Software Updates", "estimatedMinutes": 60},
+                {"day": 4, "title": "Managing Storage and Disk Space", "estimatedMinutes": 60},
+                {"day": 5, "title": "Using Built-in System Utilities", "estimatedMinutes": 60}
+            ],
+            "quiz": "Software Installation and System Management Quiz",
+            "assignment": {
+                "title": "Complete a Software Management Exercise",
+                "description": "Prepare a software management checklist covering safe installation, software updates, uninstalling unused applications, and checking available storage."
+            }
+        },
+        {
+            "week": 3,
+            "title": "Computer Troubleshooting and Problem Solving",
+            "lessons": [
+                {"day": 1, "title": "Introduction to Computer Troubleshooting", "estimatedMinutes": 60},
+                {"day": 2, "title": "Diagnosing Common Operating System Problems", "estimatedMinutes": 60},
+                {"day": 3, "title": "Troubleshooting Startup and Performance Issues", "estimatedMinutes": 60},
+                {"day": 4, "title": "Resolving Application and Connectivity Problems", "estimatedMinutes": 60},
+                {"day": 5, "title": "Using Help Tools and System Diagnostics", "estimatedMinutes": 60}
+            ],
+            "quiz": "Computer Troubleshooting Quiz",
+            "assignment": {
+                "title": "Prepare a Computer Troubleshooting Guide",
+                "description": "Document solutions to common computer problems, including slow performance, application errors, startup issues, and connectivity failures."
+            }
+        },
+        {
+            "week": 4,
+            "title": "Computer Maintenance and Security",
+            "lessons": [
+                {"day": 1, "title": "Understanding Preventive Computer Maintenance", "estimatedMinutes": 60},
+                {"day": 2, "title": "Cleaning and Caring for Computer Hardware", "estimatedMinutes": 60},
+                {"day": 3, "title": "Antivirus Software and System Protection", "estimatedMinutes": 60},
+                {"day": 4, "title": "Creating Backups and Recovery Options", "estimatedMinutes": 60},
+                {"day": 5, "title": "Developing a Computer Maintenance Schedule", "estimatedMinutes": 60}
+            ],
+            "quiz": "Computer Maintenance and Security Quiz",
+            "assignment": {
+                "title": "Create a Computer Maintenance Plan",
+                "description": "Develop a practical maintenance schedule covering software updates, security checks, backups, storage management, and safe hardware care."
+            }
+        }
+    ]
+},
+
+    
+{
+    "id": 8,
+    "title": "Graphic Design Fundamentals",
+    "category": "Graphic Design",
+    "level": "Beginner",
+    "duration": "4 weeks",
+    "estimatedHours": 20,
+    "description": "Learn design principles, color theory, typography, composition, and visual communication.",
+    "modules": [
+        {
+            "week": 1,
+            "title": "Introduction to Graphic Design",
+            "lessons": [
+                {"day": 1, "title": "Understanding Graphic Design and Visual Communication", "estimatedMinutes": 60},
+                {"day": 2, "title": "Elements of Design: Line, Shape and Form", "estimatedMinutes": 60},
+                {"day": 3, "title": "Principles of Design: Balance and Contrast", "estimatedMinutes": 60},
+                {"day": 4, "title": "Visual Hierarchy and Emphasis", "estimatedMinutes": 60},
+                {"day": 5, "title": "Understanding Alignment, Repetition and Proximity", "estimatedMinutes": 60}
+            ],
+            "quiz": "Introduction to Graphic Design Quiz",
+            "assignment": {
+                "title": "Create a Basic Design Composition",
+                "description": "Create a simple visual composition that demonstrates balance, contrast, alignment, repetition, and visual hierarchy."
+            }
+        },
+        {
+            "week": 2,
+            "title": "Color Theory and Typography",
+            "lessons": [
+                {"day": 1, "title": "Introduction to Color Theory", "estimatedMinutes": 60},
+                {"day": 2, "title": "Understanding Color Wheels and Color Relationships", "estimatedMinutes": 60},
+                {"day": 3, "title": "Creating Effective Color Palettes", "estimatedMinutes": 60},
+                {"day": 4, "title": "Introduction to Typography and Font Families", "estimatedMinutes": 60},
+                {"day": 5, "title": "Font Pairing, Readability and Text Hierarchy", "estimatedMinutes": 60}
+            ],
+            "quiz": "Color Theory and Typography Quiz",
+            "assignment": {
+                "title": "Design a Color and Typography Style Guide",
+                "description": "Create a simple style guide containing a coordinated color palette, complementary font choices, and examples of heading and body text."
+            }
+        },
+        {
+            "week": 3,
+            "title": "Layout, Composition and Design Tools",
+            "lessons": [
+                {"day": 1, "title": "Understanding Layout and Composition", "estimatedMinutes": 60},
+                {"day": 2, "title": "Using Grids and Spacing in Design", "estimatedMinutes": 60},
+                {"day": 3, "title": "Working with Images, Icons and Illustrations", "estimatedMinutes": 60},
+                {"day": 4, "title": "Introduction to Graphic Design Software", "estimatedMinutes": 60},
+                {"day": 5, "title": "Creating and Editing Basic Visual Assets", "estimatedMinutes": 60}
+            ],
+            "quiz": "Layout, Composition and Design Tools Quiz",
+            "assignment": {
+                "title": "Design a Promotional Flyer",
+                "description": "Create a promotional flyer using a clear layout, appropriate images, readable typography, and a consistent color scheme."
+            }
+        },
+        {
+            "week": 4,
+            "title": "Practical Graphic Design Projects",
+            "lessons": [
+                {"day": 1, "title": "Designing Logos and Simple Brand Elements", "estimatedMinutes": 60},
+                {"day": 2, "title": "Creating Social Media Graphics", "estimatedMinutes": 60},
+                {"day": 3, "title": "Preparing Designs for Digital and Print Use", "estimatedMinutes": 60},
+                {"day": 4, "title": "Reviewing and Improving Design Work", "estimatedMinutes": 60},
+                {"day": 5, "title": "Presenting a Graphic Design Portfolio", "estimatedMinutes": 60}
+            ],
+            "quiz": "Graphic Design Fundamentals Final Quiz",
+            "assignment": {
+                "title": "Create a Mini Graphic Design Portfolio",
+                "description": "Produce a small portfolio containing a logo concept, a social media graphic, and a promotional design that demonstrates the principles learned in the course."
+            }
+        }
+    ]
+},
+
+    
+{
+    "id": 9,
+    "title": "Canva Design and Visual Content",
+    "category": "Graphic Design",
+    "level": "Beginner",
+    "duration": "3 weeks",
+    "estimatedHours": 15,
+    "description": "Create presentations, posters, flyers, and social media graphics using Canva.",
+    "modules": [
+        {
+            "week": 1,
+            "title": "Getting Started with Canva",
+            "lessons": [
+                {"day": 1, "title": "Introduction to Canva and Its Design Features", "estimatedMinutes": 60},
+                {"day": 2, "title": "Creating a Canva Account and Exploring the Workspace", "estimatedMinutes": 60},
+                {"day": 3, "title": "Understanding Templates, Elements and Design Tools", "estimatedMinutes": 60},
+                {"day": 4, "title": "Working with Text, Fonts and Colors", "estimatedMinutes": 60},
+                {"day": 5, "title": "Adding and Editing Images, Shapes and Icons", "estimatedMinutes": 60}
+            ],
+            "quiz": "Canva Basics and Design Tools Quiz",
+            "assignment": {
+                "title": "Create Your First Canva Design",
+                "description": "Use Canva to create a simple design that combines text, images, shapes, and colors using an appropriate template."
+            }
+        },
+        {
+            "week": 2,
+            "title": "Creating Digital Visual Content",
+            "lessons": [
+                {"day": 1, "title": "Designing Posters and Promotional Flyers", "estimatedMinutes": 60},
+                {"day": 2, "title": "Creating Social Media Graphics", "estimatedMinutes": 60},
+                {"day": 3, "title": "Designing Presentations with Canva", "estimatedMinutes": 60},
+                {"day": 4, "title": "Working with Image Cropping and Background Removal", "estimatedMinutes": 60},
+                {"day": 5, "title": "Using Brand Colors, Logos and Consistent Styles", "estimatedMinutes": 60}
+            ],
+            "quiz": "Canva Visual Content Creation Quiz",
+            "assignment": {
+                "title": "Design a Social Media Content Set",
+                "description": "Create three coordinated social media graphics for a fictional business using consistent colors, typography, and branding."
+            }
+        },
+        {
+            "week": 3,
+            "title": "Advanced Design Workflows and Exporting",
+            "lessons": [
+                {"day": 1, "title": "Designing Professional Business Materials", "estimatedMinutes": 60},
+                {"day": 2, "title": "Creating Multi-Page Documents and Presentations", "estimatedMinutes": 60},
+                {"day": 3, "title": "Exporting Designs in PNG, JPG and PDF Formats", "estimatedMinutes": 60},
+                {"day": 4, "title": "Reviewing Design Quality and Improving Layouts", "estimatedMinutes": 60},
+                {"day": 5, "title": "Organizing and Presenting a Canva Design Portfolio", "estimatedMinutes": 60}
+            ],
+            "quiz": "Canva Design and Visual Content Final Quiz",
+            "assignment": {
+                "title": "Create a Canva Visual Content Portfolio",
+                "description": "Produce a mini portfolio containing a promotional flyer, a short presentation, and social media graphics. Export the finished designs in suitable formats."
+            }
+        }
+    ]
+},
+
+    
+{
+    "id": 10,
+    "title": "Advanced Digital Illustration",
+    "category": "Graphic Design",
+    "level": "Advanced",
+    "duration": "7 weeks",
+    "estimatedHours": 42,
+    "description": "Develop advanced illustration techniques, vector artwork, and professional visual compositions.",
+    "modules": [
+        {
+            "week": 1,
+            "title": "Digital Illustration Fundamentals",
+            "lessons": [
+                {"day": 1, "title": "Introduction to Professional Digital Illustration", "estimatedMinutes": 72},
+                {"day": 2, "title": "Understanding Raster and Vector Graphics", "estimatedMinutes": 72},
+                {"day": 3, "title": "Exploring Digital Illustration Software", "estimatedMinutes": 72},
+                {"day": 4, "title": "Understanding Canvas Size, Resolution and File Formats", "estimatedMinutes": 72},
+                {"day": 5, "title": "Setting Up a Professional Illustration Workspace", "estimatedMinutes": 72}
+            ],
+            "quiz": "Digital Illustration Fundamentals Quiz",
+            "assignment": {
+                "title": "Create a Digital Illustration Workspace",
+                "description": "Set up an illustration project with suitable canvas dimensions, resolution, layers, and file formats. Produce a basic digital drawing."
+            }
+        },
+        {
+            "week": 2,
+            "title": "Drawing Techniques and Digital Tools",
+            "lessons": [
+                {"day": 1, "title": "Using Digital Brushes and Drawing Tools", "estimatedMinutes": 72},
+                {"day": 2, "title": "Understanding Layers and Layer Management", "estimatedMinutes": 72},
+                {"day": 3, "title": "Sketching and Refining Digital Artwork", "estimatedMinutes": 72},
+                {"day": 4, "title": "Working with Shapes, Lines and Curves", "estimatedMinutes": 72},
+                {"day": 5, "title": "Using Selection, Transform and Editing Tools", "estimatedMinutes": 72}
+            ],
+            "quiz": "Digital Drawing Techniques Quiz",
+            "assignment": {
+                "title": "Create a Refined Digital Sketch",
+                "description": "Develop an original digital sketch using layers, brushes, shapes, and editing tools. Submit both the working file and final image."
+            }
+        },
+        {
+            "week": 3,
+            "title": "Vector Illustration and Shape Construction",
+            "lessons": [
+                {"day": 1, "title": "Introduction to Vector Illustration", "estimatedMinutes": 72},
+                {"day": 2, "title": "Creating and Editing Vector Shapes", "estimatedMinutes": 72},
+                {"day": 3, "title": "Working with Paths and Anchor Points", "estimatedMinutes": 72},
+                {"day": 4, "title": "Using the Pen Tool and Bezier Curves", "estimatedMinutes": 72},
+                {"day": 5, "title": "Combining Shapes to Create Complex Artwork", "estimatedMinutes": 72}
+            ],
+            "quiz": "Vector Illustration and Shape Construction Quiz",
+            "assignment": {
+                "title": "Create an Original Vector Illustration",
+                "description": "Design an original vector illustration using paths, anchor points, curves, and combined shapes."
+            }
+        },
+        {
+            "week": 4,
+            "title": "Color, Lighting and Visual Effects",
+            "lessons": [
+                {"day": 1, "title": "Advanced Color Theory for Illustration", "estimatedMinutes": 72},
+                {"day": 2, "title": "Creating Color Palettes and Gradients", "estimatedMinutes": 72},
+                {"day": 3, "title": "Understanding Light, Shadow and Depth", "estimatedMinutes": 72},
+                {"day": 4, "title": "Using Blending Modes and Transparency", "estimatedMinutes": 72},
+                {"day": 5, "title": "Applying Texture and Visual Effects", "estimatedMinutes": 72}
+            ],
+            "quiz": "Color, Lighting and Visual Effects Quiz",
+            "assignment": {
+                "title": "Produce a Colored Illustration",
+                "description": "Create a detailed illustration using a coordinated color palette, gradients, shadows, highlights, and suitable visual effects."
+            }
+        },
+        {
+            "week": 5,
+            "title": "Character and Concept Illustration",
+            "lessons": [
+                {"day": 1, "title": "Introduction to Character Design", "estimatedMinutes": 72},
+                {"day": 2, "title": "Understanding Proportion and Anatomy", "estimatedMinutes": 72},
+                {"day": 3, "title": "Developing Character Expressions and Poses", "estimatedMinutes": 72},
+                {"day": 4, "title": "Creating Concept Art and Visual Ideas", "estimatedMinutes": 72},
+                {"day": 5, "title": "Refining and Presenting Character Artwork", "estimatedMinutes": 72}
+            ],
+            "quiz": "Character and Concept Illustration Quiz",
+            "assignment": {
+                "title": "Design an Original Character",
+                "description": "Create an original character illustration showing suitable proportions, expressions, colors, and a short concept description."
+            }
+        },
+        {
+            "week": 6,
+            "title": "Professional Illustration Projects",
+            "lessons": [
+                {"day": 1, "title": "Creating Editorial and Promotional Illustrations", "estimatedMinutes": 72},
+                {"day": 2, "title": "Designing Icons and Visual Assets", "estimatedMinutes": 72},
+                {"day": 3, "title": "Developing Consistent Illustration Styles", "estimatedMinutes": 72},
+                {"day": 4, "title": "Preparing Artwork for Digital and Print Use", "estimatedMinutes": 72},
+                {"day": 5, "title": "Reviewing and Refining Professional Artwork", "estimatedMinutes": 72}
+            ],
+            "quiz": "Professional Illustration Projects Quiz",
+            "assignment": {
+                "title": "Create a Professional Illustration Set",
+                "description": "Produce a coordinated collection of illustrations or icons for a fictional brand, publication, or digital product."
+            }
+        },
+        {
+            "week": 7,
+            "title": "Portfolio Development and Final Project",
+            "lessons": [
+                {"day": 1, "title": "Planning a Digital Illustration Portfolio", "estimatedMinutes": 72},
+                {"day": 2, "title": "Selecting and Organizing Portfolio Artwork", "estimatedMinutes": 72},
+                {"day": 3, "title": "Exporting and Optimizing Final Illustration Files", "estimatedMinutes": 72},
+                {"day": 4, "title": "Presenting and Explaining Creative Work", "estimatedMinutes": 72},
+                {"day": 5, "title": "Final Portfolio Review and Improvement", "estimatedMinutes": 72}
+            ],
+            "quiz": "Advanced Digital Illustration Final Quiz",
+            "assignment": {
+                "title": "Build an Advanced Digital Illustration Portfolio",
+                "description": "Present a portfolio containing original vector artwork, a character illustration, and a professional visual composition. Include a brief explanation of the techniques and tools used."
+            }
+        }
+    ]
+},
+
+    
+{
+    "id": 11,
+    "title": "Microsoft Word and Document Creation",
+    "category": "Digital Productivity",
+    "level": "Beginner",
+    "duration": "2 weeks",
+    "estimatedHours": 10,
+    "description": "Create, format, edit, and organize professional documents using word processing tools.",
+    "modules": [
+        {
+            "week": 1,
+            "title": "Getting Started with Microsoft Word",
+            "lessons": [
+                {"day": 1, "title": "Introduction to Microsoft Word and Word Processing", "estimatedMinutes": 60},
+                {"day": 2, "title": "Exploring the Word Interface and Document Workspace", "estimatedMinutes": 60},
+                {"day": 3, "title": "Creating, Opening and Saving Documents", "estimatedMinutes": 60},
+                {"day": 4, "title": "Formatting Text, Fonts and Paragraphs", "estimatedMinutes": 60},
+                {"day": 5, "title": "Using Headings, Lists and Text Alignment", "estimatedMinutes": 60}
+            ],
+            "quiz": "Microsoft Word Fundamentals Quiz",
+            "assignment": {
+                "title": "Create and Format a Professional Document",
+                "description": "Create a document containing a title, headings, paragraphs, and lists. Apply appropriate fonts, spacing, alignment, and formatting."
+            }
+        },
+        {
+            "week": 2,
+            "title": "Document Layout and Professional Formatting",
+            "lessons": [
+                {"day": 1, "title": "Working with Page Margins, Orientation and Size", "estimatedMinutes": 60},
+                {"day": 2, "title": "Inserting Tables, Images and Shapes", "estimatedMinutes": 60},
+                {"day": 3, "title": "Using Headers, Footers and Page Numbers", "estimatedMinutes": 60},
+                {"day": 4, "title": "Proofreading, Editing and Document Review", "estimatedMinutes": 60},
+                {"day": 5, "title": "Printing and Exporting Documents as PDF", "estimatedMinutes": 60}
+            ],
+            "quiz": "Professional Document Creation Quiz",
+            "assignment": {
+                "title": "Prepare a Professional Report",
+                "description": "Create a well-formatted report containing headings, paragraphs, a table, an image, page numbers, and a consistent layout. Save the final document in Word and PDF formats."
+            }
+        }
+    ]
+},
+
+    
+{
+    "id": 12,
+    "title": "Microsoft Excel and Spreadsheets",
+    "category": "Digital Productivity",
+    "level": "Intermediate",
+    "duration": "5 weeks",
+    "estimatedHours": 30,
+    "description": "Work with spreadsheet formulas, functions, tables, charts, and data organization.",
+    "modules": [
+        {
+            "week": 1,
+            "title": "Spreadsheet Fundamentals",
+            "lessons": [
+                {"day": 1, "title": "Introduction to Microsoft Excel and Spreadsheets", "estimatedMinutes": 72},
+                {"day": 2, "title": "Understanding Workbooks, Worksheets and Cells", "estimatedMinutes": 72},
+                {"day": 3, "title": "Entering and Editing Spreadsheet Data", "estimatedMinutes": 72},
+                {"day": 4, "title": "Formatting Cells, Rows and Columns", "estimatedMinutes": 72},
+                {"day": 5, "title": "Managing Worksheets and Workbook Files", "estimatedMinutes": 72}
+            ],
+            "quiz": "Spreadsheet Fundamentals Quiz",
+            "assignment": {
+                "title": "Create a Personal Expense Spreadsheet",
+                "description": "Build a spreadsheet that records daily expenses using organized columns, appropriate cell formatting, and clear worksheet headings."
+            }
+        },
+        {
+            "week": 2,
+            "title": "Formulas and Essential Functions",
+            "lessons": [
+                {"day": 1, "title": "Understanding Spreadsheet Formulas", "estimatedMinutes": 72},
+                {"day": 2, "title": "Using Addition, Subtraction, Multiplication and Division", "estimatedMinutes": 72},
+                {"day": 3, "title": "Working with SUM and AVERAGE Functions", "estimatedMinutes": 72},
+                {"day": 4, "title": "Using MIN, MAX and COUNT Functions", "estimatedMinutes": 72},
+                {"day": 5, "title": "Understanding Relative and Absolute Cell References", "estimatedMinutes": 72}
+            ],
+            "quiz": "Excel Formulas and Functions Quiz",
+            "assignment": {
+                "title": "Build a Student Results Spreadsheet",
+                "description": "Create a spreadsheet that records student scores and uses formulas and functions to calculate totals, averages, highest scores, and lowest scores."
+            }
+        },
+        {
+            "week": 3,
+            "title": "Data Organization and Spreadsheet Tables",
+            "lessons": [
+                {"day": 1, "title": "Organizing Data into Structured Tables", "estimatedMinutes": 72},
+                {"day": 2, "title": "Sorting Spreadsheet Data", "estimatedMinutes": 72},
+                {"day": 3, "title": "Filtering Records and Finding Information", "estimatedMinutes": 72},
+                {"day": 4, "title": "Using Conditional Formatting", "estimatedMinutes": 72},
+                {"day": 5, "title": "Data Validation and Drop-Down Lists", "estimatedMinutes": 72}
+            ],
+            "quiz": "Spreadsheet Data Organization Quiz",
+            "assignment": {
+                "title": "Create an Inventory Management Spreadsheet",
+                "description": "Build an inventory spreadsheet with product names, categories, quantities, and prices. Apply sorting, filtering, and conditional formatting."
+            }
+        },
+        {
+            "week": 4,
+            "title": "Charts and Data Visualization",
+            "lessons": [
+                {"day": 1, "title": "Introduction to Spreadsheet Charts", "estimatedMinutes": 72},
+                {"day": 2, "title": "Creating Column, Bar and Line Charts", "estimatedMinutes": 72},
+                {"day": 3, "title": "Creating Pie Charts and Comparing Data", "estimatedMinutes": 72},
+                {"day": 4, "title": "Formatting Chart Titles, Labels and Legends", "estimatedMinutes": 72},
+                {"day": 5, "title": "Choosing Appropriate Charts for Different Data", "estimatedMinutes": 72}
+            ],
+            "quiz": "Excel Charts and Data Visualization Quiz",
+            "assignment": {
+                "title": "Create a Business Performance Dashboard",
+                "description": "Use spreadsheet data to create at least three charts that communicate sales, expenses, or performance trends."
+            }
+        },
+        {
+            "week": 5,
+            "title": "Practical Spreadsheet Projects",
+            "lessons": [
+                {"day": 1, "title": "Introduction to Logical Functions such as IF", "estimatedMinutes": 72},
+                {"day": 2, "title": "Combining Functions in Spreadsheet Formulas", "estimatedMinutes": 72},
+                {"day": 3, "title": "Using Spreadsheet Templates and Print Settings", "estimatedMinutes": 72},
+                {"day": 4, "title": "Reviewing, Protecting and Sharing Workbooks", "estimatedMinutes": 72},
+                {"day": 5, "title": "Completing and Presenting a Spreadsheet Project", "estimatedMinutes": 72}
+            ],
+            "quiz": "Microsoft Excel and Spreadsheets Final Quiz",
+            "assignment": {
+                "title": "Develop a Complete Spreadsheet Solution",
+                "description": "Create a practical spreadsheet solution that combines formulas, functions, organized tables, filters, and charts to solve a simple business or personal data-management problem."
+            }
+        }
+    ]
+},
+
+    
+{
+    "id": 13,
+    "title": "Digital Collaboration and Project Management",
+    "category": "Digital Productivity",
+    "level": "Intermediate",
+    "duration": "4 weeks",
+    "estimatedHours": 20,
+    "description": "Use digital collaboration tools to manage tasks, coordinate teams, and organize projects.",
+    "modules": [
+        {
+            "week": 1,
+            "title": "Introduction to Digital Collaboration",
+            "lessons": [
+                {"day": 1, "title": "Understanding Digital Collaboration and Remote Work", "estimatedMinutes": 60},
+                {"day": 2, "title": "Exploring Online Communication Tools", "estimatedMinutes": 60},
+                {"day": 3, "title": "Using Email and Professional Messaging Platforms", "estimatedMinutes": 60},
+                {"day": 4, "title": "Collaborating with Shared Documents and Files", "estimatedMinutes": 60},
+                {"day": 5, "title": "Digital Communication and Online Meeting Etiquette", "estimatedMinutes": 60}
+            ],
+            "quiz": "Digital Collaboration Fundamentals Quiz",
+            "assignment": {
+                "title": "Create a Digital Collaboration Plan",
+                "description": "Prepare a plan for a small remote team that identifies communication channels, shared document tools, meeting arrangements, and collaboration guidelines."
+            }
+        },
+        {
+            "week": 2,
+            "title": "Task Management and Project Planning",
+            "lessons": [
+                {"day": 1, "title": "Introduction to Project Management Fundamentals", "estimatedMinutes": 60},
+                {"day": 2, "title": "Setting Project Goals and Defining Tasks", "estimatedMinutes": 60},
+                {"day": 3, "title": "Creating Project Timelines and Milestones", "estimatedMinutes": 60},
+                {"day": 4, "title": "Using Digital Task Management Tools", "estimatedMinutes": 60},
+                {"day": 5, "title": "Prioritizing Tasks and Managing Deadlines", "estimatedMinutes": 60}
+            ],
+            "quiz": "Task Management and Project Planning Quiz",
+            "assignment": {
+                "title": "Develop a Project Task Board",
+                "description": "Create a digital task board for a sample project with tasks, priorities, deadlines, and progress stages."
+            }
+        },
+        {
+            "week": 3,
+            "title": "Team Coordination and Productivity",
+            "lessons": [
+                {"day": 1, "title": "Assigning Roles and Responsibilities", "estimatedMinutes": 60},
+                {"day": 2, "title": "Coordinating Team Activities and Workflows", "estimatedMinutes": 60},
+                {"day": 3, "title": "Managing Meetings and Team Updates", "estimatedMinutes": 60},
+                {"day": 4, "title": "Tracking Project Progress and Team Performance", "estimatedMinutes": 60},
+                {"day": 5, "title": "Solving Common Digital Collaboration Challenges", "estimatedMinutes": 60}
+            ],
+            "quiz": "Team Coordination and Productivity Quiz",
+            "assignment": {
+                "title": "Organize a Collaborative Team Project",
+                "description": "Design a sample team project with assigned responsibilities, shared resources, communication arrangements, and a progress-tracking process."
+            }
+        },
+        {
+            "week": 4,
+            "title": "Project Monitoring and Completion",
+            "lessons": [
+                {"day": 1, "title": "Monitoring Tasks and Project Milestones", "estimatedMinutes": 60},
+                {"day": 2, "title": "Managing Changes and Project Risks", "estimatedMinutes": 60},
+                {"day": 3, "title": "Preparing Project Reports and Documentation", "estimatedMinutes": 60},
+                {"day": 4, "title": "Reviewing Project Results and Team Feedback", "estimatedMinutes": 60},
+                {"day": 5, "title": "Presenting and Completing a Digital Project", "estimatedMinutes": 60}
+            ],
+            "quiz": "Digital Project Management Final Quiz",
+            "assignment": {
+                "title": "Plan and Present a Complete Digital Project",
+                "description": "Prepare a complete project plan containing objectives, tasks, assigned roles, milestones, deadlines, progress updates, and a final project summary."
+            }
+        }
+    ]
+},
+
+    
+{
+    "id": 14,
+    "title": "Cybersecurity Awareness",
+    "category": "Cybersecurity",
+    "level": "Beginner",
+    "duration": "3 weeks",
+    "estimatedHours": 15,
+    "description": "Understand online threats, phishing, password security, and safe digital practices.",
+    "modules": [
+        {
+            "week": 1,
+            "title": "Introduction to Cybersecurity and Online Threats",
+            "lessons": [
+                {"day": 1, "title": "Understanding Cybersecurity and Digital Safety", "estimatedMinutes": 60},
+                {"day": 2, "title": "Common Online Threats and Cyberattacks", "estimatedMinutes": 60},
+                {"day": 3, "title": "Understanding Malware, Viruses and Ransomware", "estimatedMinutes": 60},
+                {"day": 4, "title": "Recognizing Phishing Emails and Online Scams", "estimatedMinutes": 60},
+                {"day": 5, "title": "Identifying Suspicious Websites and Downloads", "estimatedMinutes": 60}
+            ],
+            "quiz": "Cybersecurity and Online Threats Quiz",
+            "assignment": {
+                "title": "Identify Common Online Threats",
+                "description": "Examine sample cybersecurity scenarios and identify possible phishing attempts, suspicious links, malicious downloads, and common online scams."
+            }
+        },
+        {
+            "week": 2,
+            "title": "Password Security and Personal Data Protection",
+            "lessons": [
+                {"day": 1, "title": "Creating Strong and Unique Passwords", "estimatedMinutes": 60},
+                {"day": 2, "title": "Understanding Multi-Factor Authentication", "estimatedMinutes": 60},
+                {"day": 3, "title": "Protecting Personal and Sensitive Information", "estimatedMinutes": 60},
+                {"day": 4, "title": "Understanding Privacy Settings on Digital Platforms", "estimatedMinutes": 60},
+                {"day": 5, "title": "Recognizing Social Engineering and Identity Theft", "estimatedMinutes": 60}
+            ],
+            "quiz": "Password Security and Data Protection Quiz",
+            "assignment": {
+                "title": "Develop a Personal Digital Security Plan",
+                "description": "Create a practical security checklist covering strong passwords, multi-factor authentication, account privacy, and protection of personal information."
+            }
+        },
+        {
+            "week": 3,
+            "title": "Safe Internet Practices and Cybersecurity Habits",
+            "lessons": [
+                {"day": 1, "title": "Safe Browsing and Secure Website Connections", "estimatedMinutes": 60},
+                {"day": 2, "title": "Using Public Wi-Fi Safely", "estimatedMinutes": 60},
+                {"day": 3, "title": "Keeping Devices and Software Updated", "estimatedMinutes": 60},
+                {"day": 4, "title": "Backing Up Important Data and Recovering Accounts", "estimatedMinutes": 60},
+                {"day": 5, "title": "Responding to Security Incidents and Reporting Scams", "estimatedMinutes": 60}
+            ],
+            "quiz": "Cybersecurity Awareness Final Quiz",
+            "assignment": {
+                "title": "Create a Cybersecurity Awareness Guide",
+                "description": "Prepare a beginner-friendly guide explaining safe browsing, secure Wi-Fi use, software updates, data backups, and how to report suspicious online activity."
+            }
+        }
+    ]
+},
+
+    
+{
+    "id": 15,
+    "title": "Network Security Fundamentals",
+    "category": "Cybersecurity",
+    "level": "Advanced",
+    "duration": "8 weeks",
+    "estimatedHours": 48,
+    "description": "Study network protection, access control, security monitoring, and fundamental defense strategies.",
+    "modules": [
+        {
+            "week": 1,
+            "title": "Network Security Principles and Architecture",
+            "lessons": [
+                {"day": 1, "title": "Introduction to Network Security", "estimatedMinutes": 72},
+                {"day": 2, "title": "Understanding Network Architecture and Components", "estimatedMinutes": 72},
+                {"day": 3, "title": "Common Network Threats and Attack Methods", "estimatedMinutes": 72},
+                {"day": 4, "title": "Network Security Policies and Risk Assessment", "estimatedMinutes": 72},
+                {"day": 5, "title": "Security Principles: Confidentiality, Integrity and Availability", "estimatedMinutes": 72}
+            ],
+            "quiz": "Network Security Principles Quiz",
+            "assignment": {
+                "title": "Analyze a Network Security Scenario",
+                "description": "Examine a sample organizational network and identify security risks, vulnerable components, and appropriate protection measures."
+            }
+        },
+        {
+            "week": 2,
+            "title": "Network Protocols and Secure Communication",
+            "lessons": [
+                {"day": 1, "title": "Understanding TCP/IP and Network Communication", "estimatedMinutes": 72},
+                {"day": 2, "title": "DNS, HTTP, HTTPS and Secure Web Traffic", "estimatedMinutes": 72},
+                {"day": 3, "title": "Encryption and Secure Communication Principles", "estimatedMinutes": 72},
+                {"day": 4, "title": "Understanding TLS and Digital Certificates", "estimatedMinutes": 72},
+                {"day": 5, "title": "Secure Network Protocol Configuration Concepts", "estimatedMinutes": 72}
+            ],
+            "quiz": "Network Protocols and Secure Communication Quiz",
+            "assignment": {
+                "title": "Compare Network Communication Protocols",
+                "description": "Prepare a comparison of common network protocols, explaining their purposes, security characteristics, and appropriate use cases."
+            }
+        },
+        {
+            "week": 3,
+            "title": "Firewalls and Network Access Control",
+            "lessons": [
+                {"day": 1, "title": "Firewall Concepts and Security Functions", "estimatedMinutes": 72},
+                {"day": 2, "title": "Types of Firewalls and Their Applications", "estimatedMinutes": 72},
+                {"day": 3, "title": "Firewall Rules and Traffic Filtering", "estimatedMinutes": 72},
+                {"day": 4, "title": "Network Segmentation and Access Control", "estimatedMinutes": 72},
+                {"day": 5, "title": "Virtual Private Networks and Secure Remote Access", "estimatedMinutes": 72}
+            ],
+            "quiz": "Firewalls and Network Access Control Quiz",
+            "assignment": {
+                "title": "Design a Basic Network Access Policy",
+                "description": "Create a sample firewall and access-control policy for an organization, specifying permitted traffic, restricted services, and secure remote access requirements."
+            }
+        },
+        {
+            "week": 4,
+            "title": "Authentication and Identity Management",
+            "lessons": [
+                {"day": 1, "title": "Network Authentication Fundamentals", "estimatedMinutes": 72},
+                {"day": 2, "title": "User Accounts, Roles and Permissions", "estimatedMinutes": 72},
+                {"day": 3, "title": "Role-Based and Least-Privilege Access Control", "estimatedMinutes": 72},
+                {"day": 4, "title": "Multi-Factor Authentication and Identity Protection", "estimatedMinutes": 72},
+                {"day": 5, "title": "Managing Network Access and User Sessions", "estimatedMinutes": 72}
+            ],
+            "quiz": "Authentication and Identity Management Quiz",
+            "assignment": {
+                "title": "Develop an Access Control Plan",
+                "description": "Design a role-based access plan for a sample organization, defining user roles, permissions, authentication requirements, and account management procedures."
+            }
+        },
+        {
+            "week": 5,
+            "title": "Intrusion Detection and Threat Prevention",
+            "lessons": [
+                {"day": 1, "title": "Introduction to Intrusion Detection Systems", "estimatedMinutes": 72},
+                {"day": 2, "title": "Intrusion Prevention Systems and Their Functions", "estimatedMinutes": 72},
+                {"day": 3, "title": "Understanding Network Traffic Anomalies", "estimatedMinutes": 72},
+                {"day": 4, "title": "Threat Intelligence and Security Indicators", "estimatedMinutes": 72},
+                {"day": 5, "title": "Network Threat Prevention Strategies", "estimatedMinutes": 72}
+            ],
+            "quiz": "Intrusion Detection and Threat Prevention Quiz",
+            "assignment": {
+                "title": "Evaluate a Network Threat Detection Scenario",
+                "description": "Review a simulated network security alert and recommend suitable detection, investigation, and prevention measures."
+            }
+        },
+        {
+            "week": 6,
+            "title": "Network Monitoring and Security Logging",
+            "lessons": [
+                {"day": 1, "title": "Network Monitoring Fundamentals", "estimatedMinutes": 72},
+                {"day": 2, "title": "Understanding System and Network Logs", "estimatedMinutes": 72},
+                {"day": 3, "title": "Monitoring Network Traffic and Performance", "estimatedMinutes": 72},
+                {"day": 4, "title": "Security Information and Event Management Concepts", "estimatedMinutes": 72},
+                {"day": 5, "title": "Identifying Suspicious Activities Through Monitoring", "estimatedMinutes": 72}
+            ],
+            "quiz": "Network Monitoring and Security Logging Quiz",
+            "assignment": {
+                "title": "Prepare a Network Monitoring Report",
+                "description": "Analyze a sample set of network events and produce a report identifying unusual activity, possible security incidents, and recommended monitoring improvements."
+            }
+        },
+        {
+            "week": 7,
+            "title": "Vulnerability Management and Incident Response",
+            "lessons": [
+                {"day": 1, "title": "Understanding Network Vulnerabilities", "estimatedMinutes": 72},
+                {"day": 2, "title": "Vulnerability Assessment and Risk Prioritization", "estimatedMinutes": 72},
+                {"day": 3, "title": "Network Security Testing and Ethical Boundaries", "estimatedMinutes": 72},
+                {"day": 4, "title": "Incident Response Planning and Procedures", "estimatedMinutes": 72},
+                {"day": 5, "title": "Network Recovery and Post-Incident Review", "estimatedMinutes": 72}
+            ],
+            "quiz": "Vulnerability Management and Incident Response Quiz",
+            "assignment": {
+                "title": "Create a Network Incident Response Plan",
+                "description": "Develop a response plan for a simulated network security incident, covering identification, containment, recovery, communication, and lessons learned."
+            }
+        },
+        {
+            "week": 8,
+            "title": "Network Defense Strategy and Final Project",
+            "lessons": [
+                {"day": 1, "title": "Network Defense in Depth", "estimatedMinutes": 72},
+                {"day": 2, "title": "Secure Network Design and Configuration Reviews", "estimatedMinutes": 72},
+                {"day": 3, "title": "Network Security Standards and Best Practices", "estimatedMinutes": 72},
+                {"day": 4, "title": "Building a Comprehensive Network Defense Strategy", "estimatedMinutes": 72},
+                {"day": 5, "title": "Final Network Security Project and Review", "estimatedMinutes": 72}
+            ],
+            "quiz": "Network Security Fundamentals Final Quiz",
+            "assignment": {
+                "title": "Design a Network Security Strategy",
+                "description": "Prepare a comprehensive security proposal for a sample organization, incorporating network segmentation, firewall policies, access control, monitoring, vulnerability management, and incident response."
+            }
+        }
+    ]
+},
+
+    
+{
+    "id": 16,
+    "title": "Introduction to Data Analysis",
+    "category": "Data Analysis",
+    "level": "Beginner",
+    "duration": "4 weeks",
+    "estimatedHours": 20,
+    "description": "Learn how to collect, organize, interpret, and communicate information from datasets.",
+    "modules": [
+        {
+            "week": 1,
+            "title": "Introduction to Data Analysis and Data Collection",
+            "lessons": [
+                {"day": 1, "title": "Understanding Data and Data Analysis", "estimatedMinutes": 60},
+                {"day": 2, "title": "Types of Data: Qualitative and Quantitative", "estimatedMinutes": 60},
+                {"day": 3, "title": "Identifying Data Sources and Information Needs", "estimatedMinutes": 60},
+                {"day": 4, "title": "Methods of Collecting Data", "estimatedMinutes": 60},
+                {"day": 5, "title": "Understanding Data Quality and Accuracy", "estimatedMinutes": 60}
+            ],
+            "quiz": "Data Analysis Fundamentals Quiz",
+            "assignment": {
+                "title": "Collect a Small Dataset",
+                "description": "Choose a simple topic, collect at least ten relevant data entries, and identify the data types and sources used."
+            }
+        },
+        {
+            "week": 2,
+            "title": "Data Organization and Preparation",
+            "lessons": [
+                {"day": 1, "title": "Introduction to Data Tables and Spreadsheets", "estimatedMinutes": 60},
+                {"day": 2, "title": "Organizing Data into Rows and Columns", "estimatedMinutes": 60},
+                {"day": 3, "title": "Sorting and Filtering Dataset Information", "estimatedMinutes": 60},
+                {"day": 4, "title": "Identifying Missing Values and Data Errors", "estimatedMinutes": 60},
+                {"day": 5, "title": "Basic Data Cleaning and Preparation", "estimatedMinutes": 60}
+            ],
+            "quiz": "Data Organization and Preparation Quiz",
+            "assignment": {
+                "title": "Organize and Clean a Dataset",
+                "description": "Use a spreadsheet to organize a small dataset, correct simple errors, identify missing information, and prepare the data for analysis."
+            }
+        },
+        {
+            "week": 3,
+            "title": "Basic Data Analysis and Interpretation",
+            "lessons": [
+                {"day": 1, "title": "Understanding Data Summaries and Frequencies", "estimatedMinutes": 60},
+                {"day": 2, "title": "Calculating Mean, Median and Mode", "estimatedMinutes": 60},
+                {"day": 3, "title": "Understanding Minimum, Maximum and Range", "estimatedMinutes": 60},
+                {"day": 4, "title": "Recognizing Patterns and Trends in Data", "estimatedMinutes": 60},
+                {"day": 5, "title": "Drawing Conclusions from Data", "estimatedMinutes": 60}
+            ],
+            "quiz": "Basic Data Analysis and Interpretation Quiz",
+            "assignment": {
+                "title": "Analyze a Dataset",
+                "description": "Calculate basic statistical summaries for a sample dataset, identify patterns, and write a short explanation of what the results reveal."
+            }
+        },
+        {
+            "week": 4,
+            "title": "Data Visualization and Communication",
+            "lessons": [
+                {"day": 1, "title": "Introduction to Data Visualization", "estimatedMinutes": 60},
+                {"day": 2, "title": "Creating Bar Charts and Column Charts", "estimatedMinutes": 60},
+                {"day": 3, "title": "Creating Line Graphs and Pie Charts", "estimatedMinutes": 60},
+                {"day": 4, "title": "Presenting Data Findings Clearly", "estimatedMinutes": 60},
+                {"day": 5, "title": "Final Data Analysis Project and Review", "estimatedMinutes": 60}
+            ],
+            "quiz": "Introduction to Data Analysis Final Quiz",
+            "assignment": {
+                "title": "Create a Data Analysis Report",
+                "description": "Use your collected or prepared dataset to create at least two charts, explain important findings, and present your conclusions in a short report."
+            }
+        }
+    ]
+},
+
+    
+{
+    "id": 17,
+    "title": "Data Visualization and Reporting",
+    "category": "Data Analysis",
+    "level": "Intermediate",
+    "duration": "6 weeks",
+    "estimatedHours": 36,
+    "description": "Present data through meaningful charts, dashboards, and visual reports.",
+    "modules": [
+        {
+            "week": 1,
+            "title": "Data Visualization Principles and Techniques",
+            "lessons": [
+                {"day": 1, "title": "Introduction to Data Visualization", "estimatedMinutes": 72},
+                {"day": 2, "title": "Understanding Data Types and Visual Representations", "estimatedMinutes": 72},
+                {"day": 3, "title": "Choosing the Right Chart for Different Datasets", "estimatedMinutes": 72},
+                {"day": 4, "title": "Principles of Clear and Effective Data Design", "estimatedMinutes": 72},
+                {"day": 5, "title": "Avoiding Misleading Charts and Visual Distortion", "estimatedMinutes": 72}
+            ],
+            "quiz": "Data Visualization Principles Quiz",
+            "assignment": {
+                "title": "Select Appropriate Data Visualizations",
+                "description": "Examine different datasets and choose suitable chart types for presenting their information. Explain why each visualization is appropriate."
+            }
+        },
+        {
+            "week": 2,
+            "title": "Working with Charts and Graphs",
+            "lessons": [
+                {"day": 1, "title": "Creating and Formatting Bar Charts", "estimatedMinutes": 72},
+                {"day": 2, "title": "Building Line Charts for Trends Over Time", "estimatedMinutes": 72},
+                {"day": 3, "title": "Using Pie Charts and Donut Charts Effectively", "estimatedMinutes": 72},
+                {"day": 4, "title": "Creating Scatter Plots and Comparing Variables", "estimatedMinutes": 72},
+                {"day": 5, "title": "Customizing Chart Labels, Legends and Titles", "estimatedMinutes": 72}
+            ],
+            "quiz": "Charts and Graphs Quiz",
+            "assignment": {
+                "title": "Create a Collection of Data Charts",
+                "description": "Use a sample dataset to create at least four different charts. Add meaningful titles, labels, legends, and explanations."
+            }
+        },
+        {
+            "week": 3,
+            "title": "Advanced Spreadsheet Visualization",
+            "lessons": [
+                {"day": 1, "title": "Preparing Datasets for Visual Reporting", "estimatedMinutes": 72},
+                {"day": 2, "title": "Using Conditional Formatting to Highlight Data", "estimatedMinutes": 72},
+                {"day": 3, "title": "Creating Pivot Tables for Data Summaries", "estimatedMinutes": 72},
+                {"day": 4, "title": "Building Charts from Pivot Table Data", "estimatedMinutes": 72},
+                {"day": 5, "title": "Combining Multiple Visualizations in One Report", "estimatedMinutes": 72}
+            ],
+            "quiz": "Advanced Spreadsheet Visualization Quiz",
+            "assignment": {
+                "title": "Develop a Spreadsheet Data Report",
+                "description": "Prepare a spreadsheet report containing organized data, summary tables, conditional formatting, and multiple visualizations."
+            }
+        },
+        {
+            "week": 4,
+            "title": "Dashboard Design and Development",
+            "lessons": [
+                {"day": 1, "title": "Introduction to Data Dashboards", "estimatedMinutes": 72},
+                {"day": 2, "title": "Identifying Key Performance Indicators", "estimatedMinutes": 72},
+                {"day": 3, "title": "Designing Dashboard Layouts and Visual Hierarchy", "estimatedMinutes": 72},
+                {"day": 4, "title": "Combining Charts, Tables and Summary Metrics", "estimatedMinutes": 72},
+                {"day": 5, "title": "Creating Interactive Dashboard Elements", "estimatedMinutes": 72}
+            ],
+            "quiz": "Dashboard Design and Development Quiz",
+            "assignment": {
+                "title": "Design a Data Dashboard",
+                "description": "Create a dashboard for a sample business or project. Include key performance indicators, charts, summary metrics, and a clear visual layout."
+            }
+        },
+        {
+            "week": 5,
+            "title": "Data Reporting and Storytelling",
+            "lessons": [
+                {"day": 1, "title": "Understanding the Purpose of Data Reports", "estimatedMinutes": 72},
+                {"day": 2, "title": "Organizing Findings into a Clear Report", "estimatedMinutes": 72},
+                {"day": 3, "title": "Using Visuals to Communicate Data Insights", "estimatedMinutes": 72},
+                {"day": 4, "title": "Writing Evidence-Based Conclusions and Recommendations", "estimatedMinutes": 72},
+                {"day": 5, "title": "Presenting Data Stories to Different Audiences", "estimatedMinutes": 72}
+            ],
+            "quiz": "Data Reporting and Storytelling Quiz",
+            "assignment": {
+                "title": "Prepare a Visual Data Report",
+                "description": "Create a report that combines charts, written explanations, key findings, and practical recommendations for a defined audience."
+            }
+        },
+        {
+            "week": 6,
+            "title": "Dashboard Evaluation and Final Reporting Project",
+            "lessons": [
+                {"day": 1, "title": "Reviewing Data Accuracy and Visualization Quality", "estimatedMinutes": 72},
+                {"day": 2, "title": "Improving Dashboard Usability and Accessibility", "estimatedMinutes": 72},
+                {"day": 3, "title": "Updating Visual Reports with New Data", "estimatedMinutes": 72},
+                {"day": 4, "title": "Presenting and Explaining Dashboard Insights", "estimatedMinutes": 72},
+                {"day": 5, "title": "Final Data Visualization Project and Review", "estimatedMinutes": 72}
+            ],
+            "quiz": "Data Visualization and Reporting Final Quiz",
+            "assignment": {
+                "title": "Build a Complete Data Dashboard and Report",
+                "description": "Develop a complete dashboard using a sample dataset, include meaningful visualizations, and submit a report explaining the findings and recommendations."
+            }
+        }
+    ]
+},
+
+    
+{
+    "id": 18,
+    "title": "Python for Data Analysis",
+    "category": "Data Analysis",
+    "level": "Advanced",
+    "duration": "9 weeks",
+    "estimatedHours": 54,
+    "description": "Use Python programming techniques and data libraries to analyze and transform datasets.",
+    "modules": [
+        {
+            "week": 1,
+            "title": "Python Programming Foundations for Data Analysis",
+            "lessons": [
+                {"day": 1, "title": "Introduction to Python and Data Analysis", "estimatedMinutes": 72},
+                {"day": 2, "title": "Python Variables, Data Types and Operators", "estimatedMinutes": 72},
+                {"day": 3, "title": "Conditional Statements and Loops", "estimatedMinutes": 72},
+                {"day": 4, "title": "Functions, Parameters and Return Values", "estimatedMinutes": 72},
+                {"day": 5, "title": "Lists, Tuples, Dictionaries and Sets", "estimatedMinutes": 72}
+            ],
+            "quiz": "Python Programming Foundations Quiz",
+            "assignment": {
+                "title": "Build a Python Data Collection Program",
+                "description": "Write a Python program that collects, stores, and displays a small collection of structured data using appropriate variables and data structures."
+            }
+        },
+        {
+            "week": 2,
+            "title": "Python Data Handling and File Operations",
+            "lessons": [
+                {"day": 1, "title": "Working with Strings and Numeric Data", "estimatedMinutes": 72},
+                {"day": 2, "title": "Reading and Writing Text Files with Python", "estimatedMinutes": 72},
+                {"day": 3, "title": "Understanding CSV Data Files", "estimatedMinutes": 72},
+                {"day": 4, "title": "Importing and Exporting Structured Data", "estimatedMinutes": 72},
+                {"day": 5, "title": "Handling Missing Values and Data Type Conversions", "estimatedMinutes": 72}
+            ],
+            "quiz": "Python Data Handling and File Operations Quiz",
+            "assignment": {
+                "title": "Process a CSV Dataset with Python",
+                "description": "Write a Python program that reads a CSV file, examines its contents, handles simple data errors, and saves a cleaned version."
+            }
+        },
+        {
+            "week": 3,
+            "title": "NumPy and Numerical Computing",
+            "lessons": [
+                {"day": 1, "title": "Introduction to NumPy and Numerical Analysis", "estimatedMinutes": 72},
+                {"day": 2, "title": "Creating and Understanding NumPy Arrays", "estimatedMinutes": 72},
+                {"day": 3, "title": "Array Indexing, Slicing and Reshaping", "estimatedMinutes": 72},
+                {"day": 4, "title": "Performing Mathematical Operations on Arrays", "estimatedMinutes": 72},
+                {"day": 5, "title": "Calculating Statistical Measures with NumPy", "estimatedMinutes": 72}
+            ],
+            "quiz": "NumPy and Numerical Computing Quiz",
+            "assignment": {
+                "title": "Analyze Numerical Data with NumPy",
+                "description": "Use NumPy arrays to organize numerical information and calculate totals, averages, minimums, maximums, and other basic statistical measures."
+            }
+        },
+        {
+            "week": 4,
+            "title": "Pandas and DataFrame Fundamentals",
+            "lessons": [
+                {"day": 1, "title": "Introduction to Pandas and DataFrames", "estimatedMinutes": 72},
+                {"day": 2, "title": "Creating Series and DataFrames", "estimatedMinutes": 72},
+                {"day": 3, "title": "Importing CSV and Excel Datasets with Pandas", "estimatedMinutes": 72},
+                {"day": 4, "title": "Selecting, Filtering and Sorting Data", "estimatedMinutes": 72},
+                {"day": 5, "title": "Exploring Dataset Structure and Summary Information", "estimatedMinutes": 72}
+            ],
+            "quiz": "Pandas and DataFrame Fundamentals Quiz",
+            "assignment": {
+                "title": "Explore a Dataset Using Pandas",
+                "description": "Load a dataset into a Pandas DataFrame, inspect its structure, select relevant columns, filter records, and summarize important information."
+            }
+        },
+        {
+            "week": 5,
+            "title": "Data Cleaning and Transformation with Pandas",
+            "lessons": [
+                {"day": 1, "title": "Identifying Missing and Duplicate Records", "estimatedMinutes": 72},
+                {"day": 2, "title": "Handling Missing Values and Data Errors", "estimatedMinutes": 72},
+                {"day": 3, "title": "Renaming Columns and Transforming Data", "estimatedMinutes": 72},
+                {"day": 4, "title": "Grouping and Aggregating Dataset Information", "estimatedMinutes": 72},
+                {"day": 5, "title": "Combining Datasets with Merge and Concatenation", "estimatedMinutes": 72}
+            ],
+            "quiz": "Data Cleaning and Transformation Quiz",
+            "assignment": {
+                "title": "Clean and Transform a Realistic Dataset",
+                "description": "Use Pandas to identify and correct data quality problems, remove duplicates, handle missing values, and produce a well-organized dataset."
+            }
+        },
+        {
+            "week": 6,
+            "title": "Statistical Analysis with Python",
+            "lessons": [
+                {"day": 1, "title": "Introduction to Descriptive Statistics", "estimatedMinutes": 72},
+                {"day": 2, "title": "Calculating Mean, Median, Mode and Standard Deviation", "estimatedMinutes": 72},
+                {"day": 3, "title": "Understanding Correlation and Relationships", "estimatedMinutes": 72},
+                {"day": 4, "title": "Analyzing Distributions and Outliers", "estimatedMinutes": 72},
+                {"day": 5, "title": "Interpreting Statistical Results", "estimatedMinutes": 72}
+            ],
+            "quiz": "Statistical Analysis with Python Quiz",
+            "assignment": {
+                "title": "Perform Statistical Analysis on a Dataset",
+                "description": "Use Python and Pandas to calculate descriptive statistics, examine data distributions, identify possible outliers, and explain the findings."
+            }
+        },
+        {
+            "week": 7,
+            "title": "Data Visualization with Python",
+            "lessons": [
+                {"day": 1, "title": "Introduction to Matplotlib and Data Visualization", "estimatedMinutes": 72},
+                {"day": 2, "title": "Creating Line, Bar and Scatter Plots", "estimatedMinutes": 72},
+                {"day": 3, "title": "Customizing Chart Titles, Labels and Legends", "estimatedMinutes": 72},
+                {"day": 4, "title": "Creating Statistical Visualizations with Seaborn", "estimatedMinutes": 72},
+                {"day": 5, "title": "Choosing Effective Visualizations for Data Insights", "estimatedMinutes": 72}
+            ],
+            "quiz": "Python Data Visualization Quiz",
+            "assignment": {
+                "title": "Create a Python Data Visualization Report",
+                "description": "Use Matplotlib or Seaborn to create at least four meaningful charts from a dataset and explain the patterns and insights they reveal."
+            }
+        },
+        {
+            "week": 8,
+            "title": "Advanced Data Analysis Techniques",
+            "lessons": [
+                {"day": 1, "title": "Working with Date and Time Data", "estimatedMinutes": 72},
+                {"day": 2, "title": "Analyzing Time Series Data", "estimatedMinutes": 72},
+                {"day": 3, "title": "Applying Grouping and Advanced Aggregation", "estimatedMinutes": 72},
+                {"day": 4, "title": "Introduction to Exploratory Data Analysis", "estimatedMinutes": 72},
+                {"day": 5, "title": "Building Reusable Data Analysis Workflows", "estimatedMinutes": 72}
+            ],
+            "quiz": "Advanced Python Data Analysis Quiz",
+            "assignment": {
+                "title": "Conduct an Exploratory Data Analysis",
+                "description": "Use Python libraries to investigate a dataset, identify important variables and relationships, and summarize the most useful findings."
+            }
+        },
+        {
+            "week": 9,
+            "title": "Final Python Data Analysis Project",
+            "lessons": [
+                {"day": 1, "title": "Selecting and Understanding a Final Project Dataset", "estimatedMinutes": 72},
+                {"day": 2, "title": "Cleaning and Preparing Project Data", "estimatedMinutes": 72},
+                {"day": 3, "title": "Performing Analysis and Creating Visualizations", "estimatedMinutes": 72},
+                {"day": 4, "title": "Interpreting Results and Preparing a Data Report", "estimatedMinutes": 72},
+                {"day": 5, "title": "Presenting the Final Python Data Analysis Project", "estimatedMinutes": 72}
+            ],
+            "quiz": "Python for Data Analysis Final Quiz",
+            "assignment": {
+                "title": "Complete an End-to-End Python Data Analysis Project",
+                "description": "Choose a suitable dataset and use Python, NumPy, Pandas, and visualization libraries to clean, analyze, visualize, and report meaningful findings."
+            }
+        }
+    ]
+},
+
+    
+{
+    "id": 19,
+    "title": "Digital Marketing Fundamentals",
+    "category": "Digital Marketing",
+    "level": "Beginner",
+    "duration": "4 weeks",
+    "estimatedHours": 20,
+    "description": "Explore online marketing strategies, audience targeting, content promotion, and digital campaigns.",
+    "modules": [
+        {
+            "week": 1,
+            "title": "Introduction to Digital Marketing",
+            "lessons": [
+                {"day": 1, "title": "Understanding Digital Marketing and Its Importance", "estimatedMinutes": 60},
+                {"day": 2, "title": "Traditional Marketing vs. Digital Marketing", "estimatedMinutes": 60},
+                {"day": 3, "title": "Exploring Digital Marketing Channels", "estimatedMinutes": 60},
+                {"day": 4, "title": "Understanding Customer Journeys and Online Behavior", "estimatedMinutes": 60},
+                {"day": 5, "title": "Setting Digital Marketing Goals and Objectives", "estimatedMinutes": 60}
+            ],
+            "quiz": "Digital Marketing Fundamentals Quiz",
+            "assignment": {
+                "title": "Develop a Basic Digital Marketing Plan",
+                "description": "Choose a small business or personal brand and identify its marketing goals, target audience, and suitable digital marketing channels."
+            }
+        },
+        {
+            "week": 2,
+            "title": "Audience Research and Content Marketing",
+            "lessons": [
+                {"day": 1, "title": "Identifying and Understanding Target Audiences", "estimatedMinutes": 60},
+                {"day": 2, "title": "Creating Customer Personas", "estimatedMinutes": 60},
+                {"day": 3, "title": "Introduction to Content Marketing", "estimatedMinutes": 60},
+                {"day": 4, "title": "Planning Useful and Engaging Digital Content", "estimatedMinutes": 60},
+                {"day": 5, "title": "Creating a Simple Content Calendar", "estimatedMinutes": 60}
+            ],
+            "quiz": "Audience Research and Content Marketing Quiz",
+            "assignment": {
+                "title": "Create a Target Audience and Content Plan",
+                "description": "Develop a customer persona for a chosen brand and prepare a one-week content calendar with suitable topics and formats."
+            }
+        },
+        {
+            "week": 3,
+            "title": "Social Media and Search Engine Marketing",
+            "lessons": [
+                {"day": 1, "title": "Introduction to Social Media Marketing", "estimatedMinutes": 60},
+                {"day": 2, "title": "Choosing the Right Social Media Platforms", "estimatedMinutes": 60},
+                {"day": 3, "title": "Social Media Engagement and Community Building", "estimatedMinutes": 60},
+                {"day": 4, "title": "Introduction to Search Engine Optimization", "estimatedMinutes": 60},
+                {"day": 5, "title": "Understanding Keywords and Search Visibility", "estimatedMinutes": 60}
+            ],
+            "quiz": "Social Media and Search Engine Marketing Quiz",
+            "assignment": {
+                "title": "Prepare a Social Media Promotion Strategy",
+                "description": "Choose suitable social media platforms for a brand, propose engaging content ideas, and identify basic SEO improvements for its website or online presence."
+            }
+        },
+        {
+            "week": 4,
+            "title": "Digital Campaign Planning and Performance",
+            "lessons": [
+                {"day": 1, "title": "Introduction to Email Marketing", "estimatedMinutes": 60},
+                {"day": 2, "title": "Understanding Digital Advertising and Campaign Budgets", "estimatedMinutes": 60},
+                {"day": 3, "title": "Introduction to Digital Marketing Analytics", "estimatedMinutes": 60},
+                {"day": 4, "title": "Measuring Engagement, Reach and Conversion Rates", "estimatedMinutes": 60},
+                {"day": 5, "title": "Planning and Evaluating a Digital Marketing Campaign", "estimatedMinutes": 60}
+            ],
+            "quiz": "Digital Marketing Fundamentals Final Quiz",
+            "assignment": {
+                "title": "Create a Complete Digital Marketing Campaign",
+                "description": "Prepare a beginner-friendly campaign proposal containing marketing goals, target audience, content ideas, selected platforms, a basic budget, and performance indicators."
+            }
+        }
+    ]
+},
+
+    
+{
+    "id": 20,
+    "title": "Search Engine Optimization",
+    "category": "Digital Marketing",
+    "level": "Intermediate",
+    "duration": "5 weeks",
+    "estimatedHours": 25,
+    "description": "Learn keyword research, on-page optimization, technical SEO, and search visibility.",
+    "modules": [
+        {
+            "week": 1,
+            "title": "SEO Fundamentals and Search Engine Operations",
+            "lessons": [
+                {"day": 1, "title": "Introduction to Search Engine Optimization", "estimatedMinutes": 60},
+                {"day": 2, "title": "Understanding How Search Engines Work", "estimatedMinutes": 60},
+                {"day": 3, "title": "Crawling, Indexing and Search Ranking", "estimatedMinutes": 60},
+                {"day": 4, "title": "Understanding Search Intent and User Behavior", "estimatedMinutes": 60},
+                {"day": 5, "title": "Exploring Important SEO Ranking Factors", "estimatedMinutes": 60}
+            ],
+            "quiz": "SEO Fundamentals Quiz",
+            "assignment": {
+                "title": "Conduct a Basic Website SEO Review",
+                "description": "Select a website and review its search visibility, content relevance, page titles, headings, and basic SEO structure. Record areas that could be improved."
+            }
+        },
+        {
+            "week": 2,
+            "title": "Keyword Research and Content Optimization",
+            "lessons": [
+                {"day": 1, "title": "Introduction to Keyword Research", "estimatedMinutes": 60},
+                {"day": 2, "title": "Identifying Primary and Secondary Keywords", "estimatedMinutes": 60},
+                {"day": 3, "title": "Understanding Long-Tail Keywords and Search Intent", "estimatedMinutes": 60},
+                {"day": 4, "title": "Analyzing Keyword Competition and Relevance", "estimatedMinutes": 60},
+                {"day": 5, "title": "Creating SEO-Friendly Content", "estimatedMinutes": 60}
+            ],
+            "quiz": "Keyword Research and Content Optimization Quiz",
+            "assignment": {
+                "title": "Prepare a Keyword Research Report",
+                "description": "Choose a website topic, identify relevant keywords, group them by search intent, and prepare an outline for an SEO-friendly article."
+            }
+        },
+        {
+            "week": 3,
+            "title": "On-Page SEO Techniques",
+            "lessons": [
+                {"day": 1, "title": "Writing Effective SEO Page Titles and Meta Descriptions", "estimatedMinutes": 60},
+                {"day": 2, "title": "Optimizing Headings, URLs and Page Structure", "estimatedMinutes": 60},
+                {"day": 3, "title": "Internal Linking and Content Organization", "estimatedMinutes": 60},
+                {"day": 4, "title": "Image Optimization and Descriptive Alt Text", "estimatedMinutes": 60},
+                {"day": 5, "title": "Content Readability and On-Page SEO Audits", "estimatedMinutes": 60}
+            ],
+            "quiz": "On-Page SEO Techniques Quiz",
+            "assignment": {
+                "title": "Optimize a Webpage for Search Engines",
+                "description": "Improve a sample webpage by writing an appropriate title and meta description, organizing headings, adding relevant internal links, and optimizing images."
+            }
+        },
+        {
+            "week": 4,
+            "title": "Technical SEO and Website Performance",
+            "lessons": [
+                {"day": 1, "title": "Introduction to Technical SEO", "estimatedMinutes": 60},
+                {"day": 2, "title": "Understanding XML Sitemaps and Robots.txt", "estimatedMinutes": 60},
+                {"day": 3, "title": "Mobile-Friendly Design and Responsive SEO", "estimatedMinutes": 60},
+                {"day": 4, "title": "Website Speed, Performance and Core Web Vitals", "estimatedMinutes": 60},
+                {"day": 5, "title": "HTTPS, Canonical URLs and Technical SEO Issues", "estimatedMinutes": 60}
+            ],
+            "quiz": "Technical SEO Quiz",
+            "assignment": {
+                "title": "Prepare a Technical SEO Checklist",
+                "description": "Evaluate a sample website for mobile usability, loading performance, HTTPS, crawlability, indexing, and other important technical SEO considerations."
+            }
+        },
+        {
+            "week": 5,
+            "title": "SEO Analytics, Evaluation and Final Project",
+            "lessons": [
+                {"day": 1, "title": "Introduction to SEO Analytics and Performance Tracking", "estimatedMinutes": 60},
+                {"day": 2, "title": "Understanding Search Impressions, Clicks and Rankings", "estimatedMinutes": 60},
+                {"day": 3, "title": "Evaluating Organic Traffic and User Engagement", "estimatedMinutes": 60},
+                {"day": 4, "title": "Identifying SEO Opportunities and Improvement Areas", "estimatedMinutes": 60},
+                {"day": 5, "title": "Final SEO Strategy and Website Optimization Review", "estimatedMinutes": 60}
+            ],
+            "quiz": "Search Engine Optimization Final Quiz",
+            "assignment": {
+                "title": "Develop a Complete SEO Improvement Strategy",
+                "description": "Prepare an SEO proposal for a sample website covering keyword research, content improvements, on-page optimization, technical SEO, and performance measurement."
+            }
+        }
+    ]
+},
+
+    
+{
+    "id": 21,
+    "title": "Introduction to Artificial Intelligence",
+    "category": "Artificial Intelligence",
+    "level": "Beginner",
+    "duration": "3 weeks",
+    "estimatedHours": 15,
+    "description": "Discover AI concepts, everyday applications, machine learning basics, and responsible AI use.",
+    "modules": [
+        {
+            "week": 1,
+            "title": "Understanding Artificial Intelligence",
+            "lessons": [
+                {"day": 1, "title": "What Is Artificial Intelligence?", "estimatedMinutes": 60},
+                {"day": 2, "title": "The History and Development of AI", "estimatedMinutes": 60},
+                {"day": 3, "title": "Types and Categories of Artificial Intelligence", "estimatedMinutes": 60},
+                {"day": 4, "title": "Everyday Applications of AI in Modern Life", "estimatedMinutes": 60},
+                {"day": 5, "title": "Benefits, Limitations and Challenges of AI", "estimatedMinutes": 60}
+            ],
+            "quiz": "Introduction to Artificial Intelligence Quiz",
+            "assignment": {
+                "title": "Explore AI in Everyday Life",
+                "description": "Identify at least five everyday applications of artificial intelligence and explain how each application helps people, businesses, or organizations."
+            }
+        },
+        {
+            "week": 2,
+            "title": "Machine Learning and Generative AI Fundamentals",
+            "lessons": [
+                {"day": 1, "title": "Understanding Machine Learning", "estimatedMinutes": 60},
+                {"day": 2, "title": "Introduction to Supervised and Unsupervised Learning", "estimatedMinutes": 60},
+                {"day": 3, "title": "Understanding Data and Training AI Models", "estimatedMinutes": 60},
+                {"day": 4, "title": "Introduction to Generative AI and Large Language Models", "estimatedMinutes": 60},
+                {"day": 5, "title": "Exploring AI Tools for Learning and Productivity", "estimatedMinutes": 60}
+            ],
+            "quiz": "Machine Learning and Generative AI Quiz",
+            "assignment": {
+                "title": "Explore and Evaluate an AI Tool",
+                "description": "Choose an accessible AI tool, test it with suitable tasks, and write a short report explaining its capabilities, limitations, and possible practical uses."
+            }
+        },
+        {
+            "week": 3,
+            "title": "Responsible AI and Practical Applications",
+            "lessons": [
+                {"day": 1, "title": "Understanding Responsible and Ethical AI", "estimatedMinutes": 60},
+                {"day": 2, "title": "AI Bias, Fairness and Transparency", "estimatedMinutes": 60},
+                {"day": 3, "title": "Privacy, Security and Responsible Data Use", "estimatedMinutes": 60},
+                {"day": 4, "title": "Human Oversight and Evaluating AI-Generated Information", "estimatedMinutes": 60},
+                {"day": 5, "title": "The Future of AI and Final Course Review", "estimatedMinutes": 60}
+            ],
+            "quiz": "Artificial Intelligence Fundamentals Final Quiz",
+            "assignment": {
+                "title": "Develop a Responsible AI Use Guide",
+                "description": "Create a beginner-friendly guide explaining appropriate AI use, fact-checking AI-generated information, protecting personal data, and recognizing possible bias."
+            }
+        }
+    ]
+},
+
+    
+{
+    "id": 22,
+    "title": "Practical AI Tools and Automation",
+    "category": "Artificial Intelligence",
+    "level": "Intermediate",
+    "duration": "5 weeks",
+    "estimatedHours": 30,
+    "description": "Use AI-powered tools for research, productivity, content creation, and workflow automation.",
+    "modules": [
+        {
+            "week": 1,
+            "title": "AI Tools for Research and Information Gathering",
+            "lessons": [
+                {"day": 1, "title": "Exploring Modern AI-Powered Productivity Tools", "estimatedMinutes": 72},
+                {"day": 2, "title": "Using AI Assistants for Research and Information Discovery", "estimatedMinutes": 72},
+                {"day": 3, "title": "Writing Effective Prompts for Better Results", "estimatedMinutes": 72},
+                {"day": 4, "title": "Summarizing Documents and Extracting Key Information", "estimatedMinutes": 72},
+                {"day": 5, "title": "Fact-Checking and Evaluating AI-Generated Information", "estimatedMinutes": 72}
+            ],
+            "quiz": "AI Research and Information Gathering Quiz",
+            "assignment": {
+                "title": "Complete an AI-Assisted Research Task",
+                "description": "Choose a research topic, use an AI assistant to gather and summarize information, verify important claims with reliable sources, and prepare a short research report."
+            }
+        },
+        {
+            "week": 2,
+            "title": "AI for Writing and Content Creation",
+            "lessons": [
+                {"day": 1, "title": "Using AI Tools for Brainstorming and Idea Development", "estimatedMinutes": 72},
+                {"day": 2, "title": "Generating and Improving Written Content", "estimatedMinutes": 72},
+                {"day": 3, "title": "Creating Social Media Content with AI Assistance", "estimatedMinutes": 72},
+                {"day": 4, "title": "Exploring AI Image and Presentation Tools", "estimatedMinutes": 72},
+                {"day": 5, "title": "Editing, Reviewing and Improving AI-Generated Content", "estimatedMinutes": 72}
+            ],
+            "quiz": "AI Writing and Content Creation Quiz",
+            "assignment": {
+                "title": "Develop an AI-Assisted Content Package",
+                "description": "Create a small content package containing a written article, three social media posts, and a visual or presentation concept. Review and improve all AI-generated material before submission."
+            }
+        },
+        {
+            "week": 3,
+            "title": "AI for Productivity and Document Management",
+            "lessons": [
+                {"day": 1, "title": "Using AI to Organize Tasks and Daily Activities", "estimatedMinutes": 72},
+                {"day": 2, "title": "AI-Assisted Document Summarization and Management", "estimatedMinutes": 72},
+                {"day": 3, "title": "Creating Reports, Outlines and Presentations with AI", "estimatedMinutes": 72},
+                {"day": 4, "title": "Using AI for Spreadsheet Analysis and Data Organization", "estimatedMinutes": 72},
+                {"day": 5, "title": "Improving Personal and Team Productivity with AI", "estimatedMinutes": 72}
+            ],
+            "quiz": "AI Productivity and Document Management Quiz",
+            "assignment": {
+                "title": "Design an AI-Assisted Productivity Workflow",
+                "description": "Create a practical workflow showing how AI tools can help organize tasks, summarize documents, prepare reports, and improve everyday productivity."
+            }
+        },
+        {
+            "week": 4,
+            "title": "Workflow Automation and Digital Integration",
+            "lessons": [
+                {"day": 1, "title": "Introduction to Workflow Automation", "estimatedMinutes": 72},
+                {"day": 2, "title": "Understanding Triggers, Actions and Automated Tasks", "estimatedMinutes": 72},
+                {"day": 3, "title": "Exploring No-Code Automation Platforms", "estimatedMinutes": 72},
+                {"day": 4, "title": "Connecting Digital Tools and Automating Repetitive Activities", "estimatedMinutes": 72},
+                {"day": 5, "title": "Testing, Monitoring and Improving Automated Workflows", "estimatedMinutes": 72}
+            ],
+            "quiz": "Workflow Automation and Digital Integration Quiz",
+            "assignment": {
+                "title": "Create a Simple Workflow Automation Plan",
+                "description": "Identify a repetitive digital task and design an automation workflow describing its trigger, actions, tools, expected outcome, and possible failure points."
+            }
+        },
+        {
+            "week": 5,
+            "title": "Responsible AI Use and Practical Automation Project",
+            "lessons": [
+                {"day": 1, "title": "Protecting Privacy and Sensitive Information When Using AI", "estimatedMinutes": 72},
+                {"day": 2, "title": "Understanding AI Limitations, Bias and Human Oversight", "estimatedMinutes": 72},
+                {"day": 3, "title": "Evaluating AI Tools for Different Business and Learning Needs", "estimatedMinutes": 72},
+                {"day": 4, "title": "Planning an Integrated AI-Assisted Workflow", "estimatedMinutes": 72},
+                {"day": 5, "title": "Final AI Tools and Automation Project Review", "estimatedMinutes": 72}
+            ],
+            "quiz": "Practical AI Tools and Automation Final Quiz",
+            "assignment": {
+                "title": "Build a Complete AI-Assisted Workflow",
+                "description": "Design and demonstrate a practical workflow combining AI research, content creation, productivity tools, and automation concepts. Explain how you will verify results and protect sensitive information."
+            }
+        }
+    ]
+},
+
+    
+{
+    "id": 23,
+    "title": "Mobile App Development Fundamentals",
+    "category": "Mobile App Development",
+    "level": "Beginner",
+    "duration": "6 weeks",
+    "estimatedHours": 30,
+    "description": "Explore mobile application concepts, interface design, development tools, and app structure.",
+    "modules": [
+        {
+            "week": 1,
+            "title": "Introduction to Mobile Application Development",
+            "lessons": [
+                {"day": 1, "title": "Understanding Mobile Applications and Their Uses", "estimatedMinutes": 60},
+                {"day": 2, "title": "Types of Mobile Applications and Platforms", "estimatedMinutes": 60},
+                {"day": 3, "title": "Introduction to Android and iOS Development", "estimatedMinutes": 60},
+                {"day": 4, "title": "Understanding Mobile App Development Processes", "estimatedMinutes": 60},
+                {"day": 5, "title": "Exploring Mobile App Development Tools", "estimatedMinutes": 60}
+            ],
+            "quiz": "Mobile App Development Fundamentals Quiz",
+            "assignment": {
+                "title": "Analyze a Mobile Application",
+                "description": "Choose an existing mobile application and describe its purpose, target users, platform, main features, and the problem it helps solve."
+            }
+        },
+        {
+            "week": 2,
+            "title": "Mobile User Interface and User Experience Design",
+            "lessons": [
+                {"day": 1, "title": "Introduction to Mobile UI and UX Design", "estimatedMinutes": 60},
+                {"day": 2, "title": "Understanding Mobile Navigation and Screen Layouts", "estimatedMinutes": 60},
+                {"day": 3, "title": "Mobile Typography, Colors and Visual Elements", "estimatedMinutes": 60},
+                {"day": 4, "title": "Designing Forms, Buttons and Interactive Components", "estimatedMinutes": 60},
+                {"day": 5, "title": "Accessibility and Responsive Mobile Interfaces", "estimatedMinutes": 60}
+            ],
+            "quiz": "Mobile UI and UX Design Quiz",
+            "assignment": {
+                "title": "Design a Mobile Application Interface",
+                "description": "Create simple wireframes for a mobile application showing its main screen, navigation, buttons, forms, and important interface elements."
+            }
+        },
+        {
+            "week": 3,
+            "title": "Mobile Development Environments and App Structure",
+            "lessons": [
+                {"day": 1, "title": "Setting Up a Mobile Development Environment", "estimatedMinutes": 60},
+                {"day": 2, "title": "Introduction to Android Studio and Development Tools", "estimatedMinutes": 60},
+                {"day": 3, "title": "Understanding Project Files and Application Structure", "estimatedMinutes": 60},
+                {"day": 4, "title": "Exploring Mobile App Components and Resources", "estimatedMinutes": 60},
+                {"day": 5, "title": "Using Emulators and Testing Mobile Interfaces", "estimatedMinutes": 60}
+            ],
+            "quiz": "Mobile Development Environments Quiz",
+            "assignment": {
+                "title": "Explore a Mobile Development Project",
+                "description": "Examine a beginner-friendly mobile project structure and identify its main files, resources, interface components, and development tools."
+            }
+        },
+        {
+            "week": 4,
+            "title": "Mobile Programming and Application Interaction",
+            "lessons": [
+                {"day": 1, "title": "Introduction to Programming for Mobile Applications", "estimatedMinutes": 60},
+                {"day": 2, "title": "Understanding Variables, Data Types and Functions", "estimatedMinutes": 60},
+                {"day": 3, "title": "Working with Events and User Interactions", "estimatedMinutes": 60},
+                {"day": 4, "title": "Managing Screen Navigation and Application States", "estimatedMinutes": 60},
+                {"day": 5, "title": "Understanding Input Validation and Error Handling", "estimatedMinutes": 60}
+            ],
+            "quiz": "Mobile Programming and Interaction Quiz",
+            "assignment": {
+                "title": "Plan an Interactive Mobile App",
+                "description": "Design a simple application interaction flow showing how users enter information, navigate between screens, and receive feedback from the application."
+            }
+        },
+        {
+            "week": 5,
+            "title": "Mobile Data Handling and Device Features",
+            "lessons": [
+                {"day": 1, "title": "Introduction to Data Storage in Mobile Applications", "estimatedMinutes": 60},
+                {"day": 2, "title": "Working with Local Data and Application Preferences", "estimatedMinutes": 60},
+                {"day": 3, "title": "Understanding APIs and Remote Data Concepts", "estimatedMinutes": 60},
+                {"day": 4, "title": "Exploring Mobile Device Features and Permissions", "estimatedMinutes": 60},
+                {"day": 5, "title": "Understanding Mobile Application Security and Privacy", "estimatedMinutes": 60}
+            ],
+            "quiz": "Mobile Data Handling and Device Features Quiz",
+            "assignment": {
+                "title": "Design a Mobile App Data Plan",
+                "description": "Prepare a simple data plan explaining what information a proposed mobile app stores, how it retrieves information, and what permissions or privacy protections it needs."
+            }
+        },
+        {
+            "week": 6,
+            "title": "Mobile App Testing and Final Project",
+            "lessons": [
+                {"day": 1, "title": "Introduction to Mobile Application Testing", "estimatedMinutes": 60},
+                {"day": 2, "title": "Testing Mobile Layouts and Screen Compatibility", "estimatedMinutes": 60},
+                {"day": 3, "title": "Identifying and Fixing Common Application Errors", "estimatedMinutes": 60},
+                {"day": 4, "title": "Improving Mobile App Usability and Performance", "estimatedMinutes": 60},
+                {"day": 5, "title": "Final Mobile Application Design Project and Review", "estimatedMinutes": 60}
+            ],
+            "quiz": "Mobile App Development Fundamentals Final Quiz",
+            "assignment": {
+                "title": "Create a Mobile Application Prototype",
+                "description": "Develop a beginner-friendly mobile application prototype containing a home screen, navigation, interactive interface elements, and a short explanation of its intended functionality."
+            }
+        }
+    ]
+},
+
+    
+{
+    "id": 24,
+    "title": "Building Interactive Mobile Applications",
+    "category": "Mobile App Development",
+    "level": "Advanced",
+    "duration": "10 weeks",
+    "estimatedHours": 60,
+    "description": "Develop interactive mobile applications using programming, user interfaces, and application data.",
+    "modules": [
+        {
+            "week": 1,
+            "title": "Advanced Mobile Development Architecture",
+            "lessons": [
+                {"day": 1, "title": "Reviewing Mobile Application Architecture", "estimatedMinutes": 72},
+                {"day": 2, "title": "Understanding Application Components and Lifecycle", "estimatedMinutes": 72},
+                {"day": 3, "title": "Exploring Modular Application Design", "estimatedMinutes": 72},
+                {"day": 4, "title": "Understanding Model-View-ViewModel Architecture", "estimatedMinutes": 72},
+                {"day": 5, "title": "Planning Scalable Mobile Application Projects", "estimatedMinutes": 72}
+            ],
+            "quiz": "Advanced Mobile Development Architecture Quiz",
+            "assignment": {
+                "title": "Design a Mobile Application Architecture",
+                "description": "Create an architecture plan for a proposed mobile application, identifying its components, responsibilities, data flow, and navigation structure."
+            }
+        },
+        {
+            "week": 2,
+            "title": "Advanced Mobile User Interface Development",
+            "lessons": [
+                {"day": 1, "title": "Building Reusable Mobile UI Components", "estimatedMinutes": 72},
+                {"day": 2, "title": "Creating Dynamic and Responsive Screen Layouts", "estimatedMinutes": 72},
+                {"day": 3, "title": "Implementing Advanced Navigation Patterns", "estimatedMinutes": 72},
+                {"day": 4, "title": "Managing Forms, Inputs and Interactive Controls", "estimatedMinutes": 72},
+                {"day": 5, "title": "Improving Mobile Accessibility and User Experience", "estimatedMinutes": 72}
+            ],
+            "quiz": "Advanced Mobile User Interface Development Quiz",
+            "assignment": {
+                "title": "Build an Interactive Mobile Interface",
+                "description": "Create a mobile interface prototype with reusable components, multiple screens, navigation, input controls, and accessible interaction patterns."
+            }
+        },
+        {
+            "week": 3,
+            "title": "Advanced Programming and Application Logic",
+            "lessons": [
+                {"day": 1, "title": "Advanced Programming Concepts for Mobile Applications", "estimatedMinutes": 72},
+                {"day": 2, "title": "Working with Classes, Objects and Application Models", "estimatedMinutes": 72},
+                {"day": 3, "title": "Managing Application State and Data Flow", "estimatedMinutes": 72},
+                {"day": 4, "title": "Handling Events and Asynchronous Operations", "estimatedMinutes": 72},
+                {"day": 5, "title": "Implementing Error Handling and Input Validation", "estimatedMinutes": 72}
+            ],
+            "quiz": "Advanced Mobile Programming Quiz",
+            "assignment": {
+                "title": "Develop an Interactive Application Feature",
+                "description": "Design or implement a mobile application feature using structured programming, state management, event handling, and appropriate error handling."
+            }
+        },
+        {
+            "week": 4,
+            "title": "Data Management and Local Storage",
+            "lessons": [
+                {"day": 1, "title": "Advanced Data Management in Mobile Applications", "estimatedMinutes": 72},
+                {"day": 2, "title": "Working with Local Databases and Structured Storage", "estimatedMinutes": 72},
+                {"day": 3, "title": "Creating, Reading, Updating and Deleting Records", "estimatedMinutes": 72},
+                {"day": 4, "title": "Managing Application Preferences and Cached Data", "estimatedMinutes": 72},
+                {"day": 5, "title": "Data Validation, Integrity and Migration Concepts", "estimatedMinutes": 72}
+            ],
+            "quiz": "Mobile Data Management Quiz",
+            "assignment": {
+                "title": "Design a Mobile Data Management Feature",
+                "description": "Plan or develop a feature that stores, retrieves, updates, and deletes application records while maintaining data consistency."
+            }
+        },
+        {
+            "week": 5,
+            "title": "API Integration and Remote Data",
+            "lessons": [
+                {"day": 1, "title": "Understanding REST APIs in Mobile Applications", "estimatedMinutes": 72},
+                {"day": 2, "title": "Making HTTP Requests and Processing JSON Responses", "estimatedMinutes": 72},
+                {"day": 3, "title": "Handling Asynchronous API Operations", "estimatedMinutes": 72},
+                {"day": 4, "title": "Managing API Errors, Loading States and Network Failures", "estimatedMinutes": 72},
+                {"day": 5, "title": "Integrating Remote Data into Mobile Interfaces", "estimatedMinutes": 72}
+            ],
+            "quiz": "Mobile API Integration Quiz",
+            "assignment": {
+                "title": "Design an API-Powered Mobile Feature",
+                "description": "Prepare a mobile application feature plan showing how the app requests remote data, processes JSON responses, displays results, and handles network errors."
+            }
+        },
+        {
+            "week": 6,
+            "title": "Authentication, Security and Permissions",
+            "lessons": [
+                {"day": 1, "title": "Understanding Mobile Authentication Concepts", "estimatedMinutes": 72},
+                {"day": 2, "title": "Managing User Sessions and Access Permissions", "estimatedMinutes": 72},
+                {"day": 3, "title": "Secure Data Storage and Sensitive Information", "estimatedMinutes": 72},
+                {"day": 4, "title": "Understanding Mobile Platform Permissions", "estimatedMinutes": 72},
+                {"day": 5, "title": "Protecting Applications Against Common Security Risks", "estimatedMinutes": 72}
+            ],
+            "quiz": "Mobile Authentication and Security Quiz",
+            "assignment": {
+                "title": "Prepare a Mobile Application Security Plan",
+                "description": "Identify security risks in a proposed mobile application and recommend suitable authentication, permissions, data protection, and privacy practices."
+            }
+        },
+        {
+            "week": 7,
+            "title": "Device Features and Background Operations",
+            "lessons": [
+                {"day": 1, "title": "Accessing Mobile Camera and Media Features", "estimatedMinutes": 72},
+                {"day": 2, "title": "Understanding Location Services and Device Sensors", "estimatedMinutes": 72},
+                {"day": 3, "title": "Working with Notifications and User Alerts", "estimatedMinutes": 72},
+                {"day": 4, "title": "Understanding Background Tasks and Application Services", "estimatedMinutes": 72},
+                {"day": 5, "title": "Managing Device Permissions and Resource Usage", "estimatedMinutes": 72}
+            ],
+            "quiz": "Mobile Device Features Quiz",
+            "assignment": {
+                "title": "Design a Device-Integrated Application Feature",
+                "description": "Propose a mobile feature that uses a device capability such as the camera, location services, notifications, or sensors. Explain its permissions and expected user experience."
+            }
+        },
+        {
+            "week": 8,
+            "title": "Mobile Testing and Performance Optimization",
+            "lessons": [
+                {"day": 1, "title": "Advanced Mobile Application Testing Strategies", "estimatedMinutes": 72},
+                {"day": 2, "title": "Unit Testing and Component Testing Concepts", "estimatedMinutes": 72},
+                {"day": 3, "title": "Debugging Application Errors and Crashes", "estimatedMinutes": 72},
+                {"day": 4, "title": "Optimizing Application Speed and Resource Consumption", "estimatedMinutes": 72},
+                {"day": 5, "title": "Testing Across Devices and Screen Sizes", "estimatedMinutes": 72}
+            ],
+            "quiz": "Mobile Testing and Performance Optimization Quiz",
+            "assignment": {
+                "title": "Prepare a Mobile Application Testing Report",
+                "description": "Create a test plan covering interface behavior, navigation, data handling, error conditions, device compatibility, and performance improvements."
+            }
+        },
+        {
+            "week": 9,
+            "title": "Application Deployment and Maintenance",
+            "lessons": [
+                {"day": 1, "title": "Understanding Mobile Application Build Processes", "estimatedMinutes": 72},
+                {"day": 2, "title": "Preparing Applications for Release", "estimatedMinutes": 72},
+                {"day": 3, "title": "Understanding Application Signing and Versioning", "estimatedMinutes": 72},
+                {"day": 4, "title": "Exploring Mobile App Store Submission Requirements", "estimatedMinutes": 72},
+                {"day": 5, "title": "Application Updates, Maintenance and User Feedback", "estimatedMinutes": 72}
+            ],
+            "quiz": "Mobile Application Deployment Quiz",
+            "assignment": {
+                "title": "Prepare a Mobile Application Release Plan",
+                "description": "Create a release checklist covering application builds, testing, versioning, signing, store submission considerations, and ongoing maintenance."
+            }
+        },
+        {
+            "week": 10,
+            "title": "Final Interactive Mobile Application Project",
+            "lessons": [
+                {"day": 1, "title": "Planning the Final Mobile Application Project", "estimatedMinutes": 72},
+                {"day": 2, "title": "Developing the Application Interface and Navigation", "estimatedMinutes": 72},
+                {"day": 3, "title": "Integrating Application Logic and Data Features", "estimatedMinutes": 72},
+                {"day": 4, "title": "Testing, Debugging and Improving the Application", "estimatedMinutes": 72},
+                {"day": 5, "title": "Presenting the Final Mobile Application Project", "estimatedMinutes": 72}
+            ],
+            "quiz": "Building Interactive Mobile Applications Final Quiz",
+            "assignment": {
+                "title": "Build and Present an Interactive Mobile Application",
+                "description": "Develop or prototype an interactive mobile application that demonstrates structured navigation, reusable interface components, application logic, data handling, and appropriate testing."
+            }
+        }
+    ]
+},
+
+    
+{
+    "id": 25,
+    "title": "Database Design Fundamentals",
+    "category": "Database Management",
+    "level": "Beginner",
+    "duration": "4 weeks",
+    "estimatedHours": 20,
+    "description": "Understand database concepts, tables, records, relationships, and data organization.",
+    "modules": [
+        {
+            "week": 1,
+            "title": "Introduction to Database Concepts",
+            "lessons": [
+                {"day": 1, "title": "Understanding Databases and Their Purpose", "estimatedMinutes": 60},
+                {"day": 2, "title": "Exploring Database Types and Applications", "estimatedMinutes": 60},
+                {"day": 3, "title": "Understanding Tables, Records and Fields", "estimatedMinutes": 60},
+                {"day": 4, "title": "Introduction to Database Management Systems", "estimatedMinutes": 60},
+                {"day": 5, "title": "Exploring Real-World Database Applications", "estimatedMinutes": 60}
+            ],
+            "quiz": "Introduction to Database Concepts Quiz",
+            "assignment": {
+                "title": "Identify Database Components",
+                "description": "Choose a familiar application, such as a school or library system, and identify the information it stores, its possible tables, records, and fields."
+            }
+        },
+        {
+            "week": 2,
+            "title": "Tables, Fields and Data Types",
+            "lessons": [
+                {"day": 1, "title": "Designing Tables for Organized Data", "estimatedMinutes": 60},
+                {"day": 2, "title": "Understanding Rows, Columns and Records", "estimatedMinutes": 60},
+                {"day": 3, "title": "Working with Common Database Data Types", "estimatedMinutes": 60},
+                {"day": 4, "title": "Choosing Primary Keys for Database Tables", "estimatedMinutes": 60},
+                {"day": 5, "title": "Applying Field Constraints and Validation Rules", "estimatedMinutes": 60}
+            ],
+            "quiz": "Database Tables and Data Types Quiz",
+            "assignment": {
+                "title": "Create a Student Information Table",
+                "description": "Design a student information table with suitable fields, data types, and a primary key. Provide sample records that demonstrate how the table stores information."
+            }
+        },
+        {
+            "week": 3,
+            "title": "Database Relationships and Organization",
+            "lessons": [
+                {"day": 1, "title": "Understanding Relationships Between Tables", "estimatedMinutes": 60},
+                {"day": 2, "title": "Exploring One-to-One Relationships", "estimatedMinutes": 60},
+                {"day": 3, "title": "Exploring One-to-Many Relationships", "estimatedMinutes": 60},
+                {"day": 4, "title": "Understanding Many-to-Many Relationships", "estimatedMinutes": 60},
+                {"day": 5, "title": "Using Foreign Keys to Connect Tables", "estimatedMinutes": 60}
+            ],
+            "quiz": "Database Relationships Quiz",
+            "assignment": {
+                "title": "Design a Related Database Structure",
+                "description": "Design a simple school database with Students, Courses, and Enrolments tables. Identify primary keys, foreign keys, and the relationships between the tables."
+            }
+        },
+        {
+            "week": 4,
+            "title": "Database Design and Normalization",
+            "lessons": [
+                {"day": 1, "title": "Planning a Database Before Implementation", "estimatedMinutes": 60},
+                {"day": 2, "title": "Understanding Entity Relationship Diagrams", "estimatedMinutes": 60},
+                {"day": 3, "title": "Introduction to Database Normalization", "estimatedMinutes": 60},
+                {"day": 4, "title": "Reducing Duplicate Data and Improving Consistency", "estimatedMinutes": 60},
+                {"day": 5, "title": "Reviewing and Improving a Database Design", "estimatedMinutes": 60}
+            ],
+            "quiz": "Database Design and Normalization Quiz",
+            "assignment": {
+                "title": "Design a Complete Basic Database",
+                "description": "Create a database design for a small library or school system. Include an entity relationship diagram, table structures, primary keys, foreign keys, and appropriate relationships."
+            }
+        }
+    ]
+},
+
+    
+{
+    "id": 26,
+    "title": "SQL and Database Queries",
+    "category": "Database Management",
+    "level": "Intermediate",
+    "duration": "6 weeks",
+    "estimatedHours": 36,
+    "description": "Learn SQL commands, queries, filtering, joins, and database management techniques.",
+    "modules": [
+        {
+            "week": 1,
+            "title": "Introduction to SQL and Database Operations",
+            "lessons": [
+                {"day": 1, "title": "Understanding SQL and Relational Databases", "estimatedMinutes": 72},
+                {"day": 2, "title": "Setting Up a Database and SQL Environment", "estimatedMinutes": 72},
+                {"day": 3, "title": "Understanding SQL Syntax and Commands", "estimatedMinutes": 72},
+                {"day": 4, "title": "Creating Databases and Tables with SQL", "estimatedMinutes": 72},
+                {"day": 5, "title": "Exploring Database Structure and Schema", "estimatedMinutes": 72}
+            ],
+            "quiz": "Introduction to SQL Quiz",
+            "assignment": {
+                "title": "Create a Database Using SQL",
+                "description": "Write SQL statements to create a sample database and at least two related tables with appropriate column names and data types."
+            }
+        },
+        {
+            "week": 2,
+            "title": "Retrieving and Filtering Database Records",
+            "lessons": [
+                {"day": 1, "title": "Retrieving Records with SELECT Statements", "estimatedMinutes": 72},
+                {"day": 2, "title": "Filtering Records with WHERE Conditions", "estimatedMinutes": 72},
+                {"day": 3, "title": "Using Comparison and Logical Operators", "estimatedMinutes": 72},
+                {"day": 4, "title": "Sorting Results with ORDER BY", "estimatedMinutes": 72},
+                {"day": 5, "title": "Limiting Results and Removing Duplicates", "estimatedMinutes": 72}
+            ],
+            "quiz": "SQL Data Retrieval and Filtering Quiz",
+            "assignment": {
+                "title": "Write SQL Data Retrieval Queries",
+                "description": "Write SELECT queries that retrieve records from a sample database, apply multiple filtering conditions, sort results, and remove duplicate values."
+            }
+        },
+        {
+            "week": 3,
+            "title": "SQL Functions and Data Aggregation",
+            "lessons": [
+                {"day": 1, "title": "Using COUNT, SUM, AVG, MIN and MAX", "estimatedMinutes": 72},
+                {"day": 2, "title": "Grouping Records with GROUP BY", "estimatedMinutes": 72},
+                {"day": 3, "title": "Filtering Groups with HAVING", "estimatedMinutes": 72},
+                {"day": 4, "title": "Working with String and Numeric Functions", "estimatedMinutes": 72},
+                {"day": 5, "title": "Using Date and Time Functions in SQL", "estimatedMinutes": 72}
+            ],
+            "quiz": "SQL Functions and Aggregation Quiz",
+            "assignment": {
+                "title": "Analyze Database Records with SQL Functions",
+                "description": "Use aggregate functions, GROUP BY, and HAVING to summarize information from a sample sales, student, or inventory database."
+            }
+        },
+        {
+            "week": 4,
+            "title": "Joining Tables and Combining Data",
+            "lessons": [
+                {"day": 1, "title": "Understanding Relationships in SQL Queries", "estimatedMinutes": 72},
+                {"day": 2, "title": "Combining Records with INNER JOIN", "estimatedMinutes": 72},
+                {"day": 3, "title": "Using LEFT JOIN and RIGHT JOIN", "estimatedMinutes": 72},
+                {"day": 4, "title": "Exploring FULL OUTER JOIN and CROSS JOIN", "estimatedMinutes": 72},
+                {"day": 5, "title": "Joining Multiple Tables in Practical Queries", "estimatedMinutes": 72}
+            ],
+            "quiz": "SQL Joins and Relationships Quiz",
+            "assignment": {
+                "title": "Retrieve Data from Related Tables",
+                "description": "Write SQL queries that combine information from at least three related tables using appropriate joins. Explain the results returned by each query."
+            }
+        },
+        {
+            "week": 5,
+            "title": "Modifying Data and Managing Database Structures",
+            "lessons": [
+                {"day": 1, "title": "Inserting Records with INSERT Statements", "estimatedMinutes": 72},
+                {"day": 2, "title": "Updating Records with UPDATE Statements", "estimatedMinutes": 72},
+                {"day": 3, "title": "Deleting Records with DELETE Statements", "estimatedMinutes": 72},
+                {"day": 4, "title": "Modifying Tables with ALTER TABLE", "estimatedMinutes": 72},
+                {"day": 5, "title": "Understanding Constraints and Referential Integrity", "estimatedMinutes": 72}
+            ],
+            "quiz": "SQL Data Modification Quiz",
+            "assignment": {
+                "title": "Manage and Update Database Records",
+                "description": "Create SQL statements to insert, update, and delete sample records. Demonstrate how database constraints help protect data integrity."
+            }
+        },
+        {
+            "week": 6,
+            "title": "Advanced Queries and Practical SQL Project",
+            "lessons": [
+                {"day": 1, "title": "Writing Nested Queries and Subqueries", "estimatedMinutes": 72},
+                {"day": 2, "title": "Using Common Table Expressions", "estimatedMinutes": 72},
+                {"day": 3, "title": "Understanding SQL Views and Indexes", "estimatedMinutes": 72},
+                {"day": 4, "title": "Introduction to Transactions and Query Optimization", "estimatedMinutes": 72},
+                {"day": 5, "title": "Building and Presenting a Practical SQL Project", "estimatedMinutes": 72}
+            ],
+            "quiz": "Advanced SQL Queries and Database Management Quiz",
+            "assignment": {
+                "title": "Complete a Practical SQL Database Project",
+                "description": "Design a small relational database and demonstrate SQL table creation, data insertion, filtering, aggregation, joins, updates, and reporting queries."
+            }
+        }
+    ]
+},
+
+    
+{
+    "id": 27,
+    "title": "Computer Networking Fundamentals",
+    "category": "Networking Fundamentals",
+    "level": "Beginner",
+    "duration": "4 weeks",
+    "estimatedHours": 20,
+    "description": "Understand network types, network devices, IP addresses, and basic communication protocols.",
+    "modules": [
+        {
+            "week": 1,
+            "title": "Introduction to Computer Networks",
+            "lessons": [
+                {"day": 1, "title": "Understanding Computer Networks and Their Purpose", "estimatedMinutes": 60},
+                {"day": 2, "title": "Exploring LAN, WAN and Other Network Types", "estimatedMinutes": 60},
+                {"day": 3, "title": "Understanding Network Topologies", "estimatedMinutes": 60},
+                {"day": 4, "title": "Exploring Wired and Wireless Networks", "estimatedMinutes": 60},
+                {"day": 5, "title": "Understanding Network Communication Basics", "estimatedMinutes": 60}
+            ],
+            "quiz": "Introduction to Computer Networks Quiz",
+            "assignment": {
+                "title": "Identify Network Types and Topologies",
+                "description": "Research a home, school, or office network. Identify its network type, connection methods, and possible topology, then explain how its devices communicate."
+            }
+        },
+        {
+            "week": 2,
+            "title": "Network Devices and Infrastructure",
+            "lessons": [
+                {"day": 1, "title": "Understanding Network Interface Cards", "estimatedMinutes": 60},
+                {"day": 2, "title": "Exploring Routers and Their Functions", "estimatedMinutes": 60},
+                {"day": 3, "title": "Understanding Switches, Hubs and Access Points", "estimatedMinutes": 60},
+                {"day": 4, "title": "Exploring Modems, Cables and Network Connectors", "estimatedMinutes": 60},
+                {"day": 5, "title": "Understanding How Network Devices Work Together", "estimatedMinutes": 60}
+            ],
+            "quiz": "Network Devices and Infrastructure Quiz",
+            "assignment": {
+                "title": "Create a Basic Network Diagram",
+                "description": "Draw a simple home or office network diagram showing devices such as computers, a router, a switch, and an internet connection. Explain the purpose of each device."
+            }
+        },
+        {
+            "week": 3,
+            "title": "IP Addressing and Network Communication",
+            "lessons": [
+                {"day": 1, "title": "Understanding IP Addresses and Their Purpose", "estimatedMinutes": 60},
+                {"day": 2, "title": "Exploring IPv4 Address Structure", "estimatedMinutes": 60},
+                {"day": 3, "title": "Understanding Public and Private IP Addresses", "estimatedMinutes": 60},
+                {"day": 4, "title": "Introduction to Subnet Masks and Default Gateways", "estimatedMinutes": 60},
+                {"day": 5, "title": "Understanding MAC Addresses and Address Resolution", "estimatedMinutes": 60}
+            ],
+            "quiz": "IP Addressing Fundamentals Quiz",
+            "assignment": {
+                "title": "Practice Basic IP Address Identification",
+                "description": "Identify sample IPv4 addresses, distinguish public and private address ranges, and explain the roles of a subnet mask, default gateway, and MAC address."
+            }
+        },
+        {
+            "week": 4,
+            "title": "Network Protocols and Internet Connectivity",
+            "lessons": [
+                {"day": 1, "title": "Understanding Network Protocols and Standards", "estimatedMinutes": 60},
+                {"day": 2, "title": "Exploring TCP and UDP Communication", "estimatedMinutes": 60},
+                {"day": 3, "title": "Understanding DNS and DHCP Services", "estimatedMinutes": 60},
+                {"day": 4, "title": "Exploring HTTP, HTTPS and Internet Communication", "estimatedMinutes": 60},
+                {"day": 5, "title": "Basic Network Troubleshooting and Connectivity Testing", "estimatedMinutes": 60}
+            ],
+            "quiz": "Network Protocols and Internet Connectivity Quiz",
+            "assignment": {
+                "title": "Prepare a Basic Network Troubleshooting Report",
+                "description": "Investigate common network connectivity problems and describe how tools such as ping and ipconfig can help identify basic connection and addressing issues."
+            }
+        }
+    ]
+},
+
+    
+{
+    "id": 28,
+    "title": "Network Configuration and Administration",
+    "category": "Networking Fundamentals",
+    "level": "Advanced",
+    "duration": "8 weeks",
+    "estimatedHours": 48,
+    "description": "Explore network configuration, routing, administration, troubleshooting, and network monitoring.",
+    "modules": [
+        {
+            "week": 1,
+            "title": "Advanced Network Architecture and Planning",
+            "lessons": [
+                {"day": 1, "title": "Reviewing Network Architecture and Design Principles", "estimatedMinutes": 72},
+                {"day": 2, "title": "Planning Enterprise Network Infrastructure", "estimatedMinutes": 72},
+                {"day": 3, "title": "Understanding Network Segmentation and VLANs", "estimatedMinutes": 72},
+                {"day": 4, "title": "Exploring Network Topologies and Redundancy", "estimatedMinutes": 72},
+                {"day": 5, "title": "Designing Scalable and Reliable Networks", "estimatedMinutes": 72}
+            ],
+            "quiz": "Advanced Network Architecture Quiz",
+            "assignment": {
+                "title": "Design an Enterprise Network Architecture",
+                "description": "Create a network diagram for a medium-sized organization showing network segments, devices, connections, VLANs, and redundancy considerations."
+            }
+        },
+        {
+            "week": 2,
+            "title": "Advanced IP Addressing and Subnetting",
+            "lessons": [
+                {"day": 1, "title": "Reviewing IPv4 Addressing and Subnet Masks", "estimatedMinutes": 72},
+                {"day": 2, "title": "Calculating Subnets and Host Address Ranges", "estimatedMinutes": 72},
+                {"day": 3, "title": "Working with Classless Inter-Domain Routing", "estimatedMinutes": 72},
+                {"day": 4, "title": "Understanding IPv6 Addressing and Configuration", "estimatedMinutes": 72},
+                {"day": 5, "title": "Planning IP Address Allocation for Network Segments", "estimatedMinutes": 72}
+            ],
+            "quiz": "Advanced IP Addressing and Subnetting Quiz",
+            "assignment": {
+                "title": "Develop an IP Addressing Plan",
+                "description": "Prepare an IPv4 addressing and subnetting plan for an organization with multiple departments. Include subnet ranges, host requirements, gateways, and an IPv6 addressing overview."
+            }
+        },
+        {
+            "week": 3,
+            "title": "Router Configuration and Network Routing",
+            "lessons": [
+                {"day": 1, "title": "Understanding Router Configuration and Interfaces", "estimatedMinutes": 72},
+                {"day": 2, "title": "Configuring Static Routes", "estimatedMinutes": 72},
+                {"day": 3, "title": "Exploring Dynamic Routing Protocols", "estimatedMinutes": 72},
+                {"day": 4, "title": "Understanding Routing Information and Path Selection", "estimatedMinutes": 72},
+                {"day": 5, "title": "Testing and Troubleshooting Routing Configuration", "estimatedMinutes": 72}
+            ],
+            "quiz": "Router Configuration and Routing Quiz",
+            "assignment": {
+                "title": "Configure a Multi-Network Routing Scenario",
+                "description": "Use a network simulator or configuration examples to plan router interfaces and routing between multiple network segments. Document the routing decisions and connectivity tests."
+            }
+        },
+        {
+            "week": 4,
+            "title": "Switch Configuration and Network Services",
+            "lessons": [
+                {"day": 1, "title": "Configuring Managed Network Switches", "estimatedMinutes": 72},
+                {"day": 2, "title": "Creating and Managing Virtual LANs", "estimatedMinutes": 72},
+                {"day": 3, "title": "Understanding Trunking and Inter-VLAN Routing", "estimatedMinutes": 72},
+                {"day": 4, "title": "Configuring DHCP and DNS Network Services", "estimatedMinutes": 72},
+                {"day": 5, "title": "Understanding Network Address Translation", "estimatedMinutes": 72}
+            ],
+            "quiz": "Switch Configuration and Network Services Quiz",
+            "assignment": {
+                "title": "Plan a Segmented Network with Essential Services",
+                "description": "Design a network with multiple VLANs and explain how switching, inter-VLAN routing, DHCP, DNS, and network address translation support communication."
+            }
+        },
+        {
+            "week": 5,
+            "title": "Network Access Control and Administration",
+            "lessons": [
+                {"day": 1, "title": "Managing Network Devices and Administrative Access", "estimatedMinutes": 72},
+                {"day": 2, "title": "Configuring Access Control Lists", "estimatedMinutes": 72},
+                {"day": 3, "title": "Understanding Authentication and Authorization", "estimatedMinutes": 72},
+                {"day": 4, "title": "Managing Network Accounts and Permissions", "estimatedMinutes": 72},
+                {"day": 5, "title": "Documenting Network Configurations and Changes", "estimatedMinutes": 72}
+            ],
+            "quiz": "Network Access Control and Administration Quiz",
+            "assignment": {
+                "title": "Prepare a Network Administration Plan",
+                "description": "Create an administration plan covering device access, user permissions, access control rules, configuration documentation, and change management."
+            }
+        },
+        {
+            "week": 6,
+            "title": "Network Monitoring and Performance Management",
+            "lessons": [
+                {"day": 1, "title": "Understanding Network Monitoring and Performance Metrics", "estimatedMinutes": 72},
+                {"day": 2, "title": "Using Network Monitoring Tools and Dashboards", "estimatedMinutes": 72},
+                {"day": 3, "title": "Monitoring Bandwidth, Latency and Packet Loss", "estimatedMinutes": 72},
+                {"day": 4, "title": "Understanding Network Logs and Alerts", "estimatedMinutes": 72},
+                {"day": 5, "title": "Identifying Network Bottlenecks and Performance Issues", "estimatedMinutes": 72}
+            ],
+            "quiz": "Network Monitoring and Performance Management Quiz",
+            "assignment": {
+                "title": "Create a Network Monitoring Report",
+                "description": "Prepare a sample monitoring report showing important network performance metrics, possible warning signs, and recommendations for improving network reliability."
+            }
+        },
+        {
+            "week": 7,
+            "title": "Advanced Network Troubleshooting and Recovery",
+            "lessons": [
+                {"day": 1, "title": "Developing a Structured Network Troubleshooting Process", "estimatedMinutes": 72},
+                {"day": 2, "title": "Using Ping, Traceroute and Diagnostic Commands", "estimatedMinutes": 72},
+                {"day": 3, "title": "Troubleshooting Routing, Switching and DNS Issues", "estimatedMinutes": 72},
+                {"day": 4, "title": "Understanding Network Backups and Configuration Recovery", "estimatedMinutes": 72},
+                {"day": 5, "title": "Planning Network Availability and Disaster Recovery", "estimatedMinutes": 72}
+            ],
+            "quiz": "Advanced Network Troubleshooting Quiz",
+            "assignment": {
+                "title": "Develop a Network Troubleshooting and Recovery Plan",
+                "description": "Analyze sample network failures, identify their likely causes, recommend diagnostic steps, and prepare a recovery plan that includes configuration backups."
+            }
+        },
+        {
+            "week": 8,
+            "title": "Network Administration Final Project",
+            "lessons": [
+                {"day": 1, "title": "Planning the Final Network Configuration Project", "estimatedMinutes": 72},
+                {"day": 2, "title": "Building and Configuring the Network Topology", "estimatedMinutes": 72},
+                {"day": 3, "title": "Implementing Routing, Switching and Network Services", "estimatedMinutes": 72},
+                {"day": 4, "title": "Testing, Monitoring and Troubleshooting the Network", "estimatedMinutes": 72},
+                {"day": 5, "title": "Documenting and Presenting the Network Administration Project", "estimatedMinutes": 72}
+            ],
+            "quiz": "Network Configuration and Administration Final Quiz",
+            "assignment": {
+                "title": "Build and Document an Administered Network",
+                "description": "Design and configure a simulated organizational network demonstrating IP addressing, routing, switching, network services, access control, monitoring, and troubleshooting."
+            }
+        }
+    ]
+},
+
+    
+{
+    "id": 29,
+    "title": "Video Editing Fundamentals",
+    "category": "Video Editing",
+    "level": "Beginner",
+    "duration": "3 weeks",
+    "estimatedHours": 15,
+    "description": "Learn video editing basics, trimming, transitions, audio, and simple video production.",
+    "modules": [
+        {
+            "week": 1,
+            "title": "Introduction to Video Editing",
+            "lessons": [
+                {"day": 1, "title": "Understanding Video Editing and Its Applications", "estimatedMinutes": 60},
+                {"day": 2, "title": "Exploring Video Editing Software and Tools", "estimatedMinutes": 60},
+                {"day": 3, "title": "Understanding Video Formats, Resolution and Frame Rates", "estimatedMinutes": 60},
+                {"day": 4, "title": "Importing and Organizing Video and Audio Files", "estimatedMinutes": 60},
+                {"day": 5, "title": "Understanding the Editing Timeline and Workspace", "estimatedMinutes": 60}
+            ],
+            "quiz": "Introduction to Video Editing Quiz",
+            "assignment": {
+                "title": "Prepare a Basic Video Editing Project",
+                "description": "Choose a beginner-friendly video editing application, import sample video and audio files, organize the media, and prepare a project timeline."
+            }
+        },
+        {
+            "week": 2,
+            "title": "Video Editing Techniques and Audio",
+            "lessons": [
+                {"day": 1, "title": "Trimming, Splitting and Arranging Video Clips", "estimatedMinutes": 60},
+                {"day": 2, "title": "Removing Unwanted Footage and Creating Smooth Edits", "estimatedMinutes": 60},
+                {"day": 3, "title": "Applying Transitions and Basic Visual Effects", "estimatedMinutes": 60},
+                {"day": 4, "title": "Adding Background Music, Voiceovers and Sound Effects", "estimatedMinutes": 60},
+                {"day": 5, "title": "Adjusting Audio Levels and Improving Sound Quality", "estimatedMinutes": 60}
+            ],
+            "quiz": "Video Editing Techniques and Audio Quiz",
+            "assignment": {
+                "title": "Edit a Short Video Sequence",
+                "description": "Create a short video using multiple clips. Trim and arrange the footage, add suitable transitions, include background music or narration, and adjust audio levels."
+            }
+        },
+        {
+            "week": 3,
+            "title": "Titles, Exporting and Final Video Project",
+            "lessons": [
+                {"day": 1, "title": "Adding Titles, Text and Captions to Videos", "estimatedMinutes": 60},
+                {"day": 2, "title": "Applying Basic Color Correction and Visual Improvements", "estimatedMinutes": 60},
+                {"day": 3, "title": "Understanding Video Export Settings and File Formats", "estimatedMinutes": 60},
+                {"day": 4, "title": "Optimizing Videos for Social Media and Online Sharing", "estimatedMinutes": 60},
+                {"day": 5, "title": "Completing and Reviewing a Beginner Video Project", "estimatedMinutes": 60}
+            ],
+            "quiz": "Video Production and Exporting Quiz",
+            "assignment": {
+                "title": "Produce and Export a Complete Short Video",
+                "description": "Create a short finished video containing edited clips, transitions, titles, and audio. Export it in a suitable format and prepare it for online sharing."
+            }
+        }
+    ]
+},
+
+    
+{
+    "id": 30,
+    "title": "Professional Video Production and Editing",
+    "category": "Video Editing",
+    "level": "Intermediate",
+    "duration": "7 weeks",
+    "estimatedHours": 42,
+    "description": "Develop editing workflows involving storytelling, color correction, audio mixing, and video export.",
+    "modules": [
+        {
+            "week": 1,
+            "title": "Professional Video Production Planning",
+            "lessons": [
+                {"day": 1, "title": "Understanding Professional Video Production Workflows", "estimatedMinutes": 72},
+                {"day": 2, "title": "Developing Video Concepts and Creative Briefs", "estimatedMinutes": 72},
+                {"day": 3, "title": "Storyboarding and Planning Video Sequences", "estimatedMinutes": 72},
+                {"day": 4, "title": "Understanding Camera Shots, Angles and Composition", "estimatedMinutes": 72},
+                {"day": 5, "title": "Planning Production Resources and Shooting Schedules", "estimatedMinutes": 72}
+            ],
+            "quiz": "Professional Video Production Planning Quiz",
+            "assignment": {
+                "title": "Create a Professional Video Production Plan",
+                "description": "Develop a production plan for a short video, including its concept, target audience, creative brief, storyboard, shot list, and production schedule."
+            }
+        },
+        {
+            "week": 2,
+            "title": "Advanced Editing Techniques and Storytelling",
+            "lessons": [
+                {"day": 1, "title": "Applying Storytelling Principles in Video Editing", "estimatedMinutes": 72},
+                {"day": 2, "title": "Creating Continuity and Smooth Scene Transitions", "estimatedMinutes": 72},
+                {"day": 3, "title": "Working with Multiple Video and Audio Tracks", "estimatedMinutes": 72},
+                {"day": 4, "title": "Using Advanced Trimming and Timeline Editing Techniques", "estimatedMinutes": 72},
+                {"day": 5, "title": "Building Engaging Video Sequences and Pacing", "estimatedMinutes": 72}
+            ],
+            "quiz": "Advanced Video Editing and Storytelling Quiz",
+            "assignment": {
+                "title": "Edit a Story-Driven Video Sequence",
+                "description": "Edit a collection of video clips into a coherent short story. Demonstrate continuity, effective pacing, multiple tracks, and appropriate transitions."
+            }
+        },
+        {
+            "week": 3,
+            "title": "Professional Color Correction and Grading",
+            "lessons": [
+                {"day": 1, "title": "Understanding Color Correction and Color Grading", "estimatedMinutes": 72},
+                {"day": 2, "title": "Adjusting Exposure, Contrast and White Balance", "estimatedMinutes": 72},
+                {"day": 3, "title": "Working with Color Wheels and Correction Tools", "estimatedMinutes": 72},
+                {"day": 4, "title": "Creating Visual Moods with Color Grading", "estimatedMinutes": 72},
+                {"day": 5, "title": "Maintaining Consistent Colors Across Video Scenes", "estimatedMinutes": 72}
+            ],
+            "quiz": "Professional Color Correction and Grading Quiz",
+            "assignment": {
+                "title": "Complete a Video Color Correction Project",
+                "description": "Correct exposure, contrast, and white balance in a collection of clips, then apply a consistent color grade that supports the intended visual mood."
+            }
+        },
+        {
+            "week": 4,
+            "title": "Professional Audio Editing and Mixing",
+            "lessons": [
+                {"day": 1, "title": "Understanding Professional Audio Production for Video", "estimatedMinutes": 72},
+                {"day": 2, "title": "Editing Dialogue and Cleaning Audio Recordings", "estimatedMinutes": 72},
+                {"day": 3, "title": "Mixing Dialogue, Music and Sound Effects", "estimatedMinutes": 72},
+                {"day": 4, "title": "Using Equalization, Compression and Audio Effects", "estimatedMinutes": 72},
+                {"day": 5, "title": "Balancing Audio Levels and Improving Sound Quality", "estimatedMinutes": 72}
+            ],
+            "quiz": "Professional Audio Editing and Mixing Quiz",
+            "assignment": {
+                "title": "Produce a Professionally Mixed Video Soundtrack",
+                "description": "Prepare a video soundtrack containing dialogue, background music, and sound effects. Balance the audio levels and apply suitable cleanup and mixing techniques."
+            }
+        },
+        {
+            "week": 5,
+            "title": "Motion Graphics, Titles and Visual Effects",
+            "lessons": [
+                {"day": 1, "title": "Creating Professional Titles and Lower Thirds", "estimatedMinutes": 72},
+                {"day": 2, "title": "Understanding Keyframes and Motion Animation", "estimatedMinutes": 72},
+                {"day": 3, "title": "Creating Animated Text and Graphic Elements", "estimatedMinutes": 72},
+                {"day": 4, "title": "Applying Masks, Layers and Visual Effects", "estimatedMinutes": 72},
+                {"day": 5, "title": "Combining Motion Graphics with Video Footage", "estimatedMinutes": 72}
+            ],
+            "quiz": "Motion Graphics and Visual Effects Quiz",
+            "assignment": {
+                "title": "Create a Motion Graphics Video Sequence",
+                "description": "Produce a short video sequence featuring animated titles, graphic elements, keyframe animation, and appropriate visual effects."
+            }
+        },
+        {
+            "week": 6,
+            "title": "Video Exporting and Platform Optimization",
+            "lessons": [
+                {"day": 1, "title": "Understanding Professional Video Codecs and Containers", "estimatedMinutes": 72},
+                {"day": 2, "title": "Selecting Resolution, Frame Rate and Bitrate", "estimatedMinutes": 72},
+                {"day": 3, "title": "Optimizing Video Exports for Different Platforms", "estimatedMinutes": 72},
+                {"day": 4, "title": "Managing File Sizes and Export Quality", "estimatedMinutes": 72},
+                {"day": 5, "title": "Reviewing Video Quality and Preparing Final Deliverables", "estimatedMinutes": 72}
+            ],
+            "quiz": "Video Exporting and Optimization Quiz",
+            "assignment": {
+                "title": "Export Videos for Multiple Platforms",
+                "description": "Export a finished video using suitable settings for online sharing and different screen sizes. Document the resolution, frame rate, codec, and export quality decisions."
+            }
+        },
+        {
+            "week": 7,
+            "title": "Professional Video Production Final Project",
+            "lessons": [
+                {"day": 1, "title": "Planning the Final Professional Video Project", "estimatedMinutes": 72},
+                {"day": 2, "title": "Editing Footage and Developing the Video Story", "estimatedMinutes": 72},
+                {"day": 3, "title": "Applying Color Grading, Audio Mixing and Visual Effects", "estimatedMinutes": 72},
+                {"day": 4, "title": "Reviewing, Refining and Exporting the Final Video", "estimatedMinutes": 72},
+                {"day": 5, "title": "Presenting and Evaluating the Professional Video Project", "estimatedMinutes": 72}
+            ],
+            "quiz": "Professional Video Production Final Quiz",
+            "assignment": {
+                "title": "Produce a Complete Professional Video",
+                "description": "Plan, edit, and export a polished video demonstrating storytelling, advanced timeline editing, consistent color grading, professional audio mixing, motion graphics, and suitable export settings."
+            }
+        }
+    ]
+}
+
+]

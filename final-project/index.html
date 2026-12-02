@@ -16,7 +16,7 @@
 
     <title>Digital Skills Learning Hub | Home</title>
 
-    <link rel="icon" href="images/favicon.ico">
+    <link rel="icon" type="image/x-icon" href="./images/favicon.ico?v=3">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;500;600;700&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -26,24 +26,28 @@
 </head>
 <body>
     <header>
-        <a href="index.html" class="logo">Digital Skills Learning Hub</a>
+    <a href="index.html" class="logo">
+        <img src="images/favicon.ico" alt="" aria-hidden="true">
+        <span>Digital Skills Learning Hub</span>
+    </a>
 
-        <button 
-            type="button"
-            id="menu-button"
-            aria-label="Open navigation menu"
-            aria-expanded="false"
-        >
-            ☰
-        </button>
-        <nav id="nav-bar" aria-label="Main navigation">
-            <ul>
-                <li><a href="index.html" class="current" aria-current="page">Home</a></li>
-                <li><a href="resources.html">Resources</a></li>
-                <li><a href="about.html">About</a></li>
-            </ul>
-        </nav>
-    </header>
+    <button
+        type="button"
+        id="menu-button"
+        aria-label="Open navigation menu"
+        aria-expanded="false"
+    >
+        ☰
+    </button>
+
+    <nav id="nav-bar" aria-label="Main navigation">
+        <ul>
+            <li><a href="index.html" class="current" aria-current="page">Home</a></li>
+            <li><a href="resources.html">Resources</a></li>
+            <li><a href="about.html">About</a></li>
+        </ul>
+    </nav>
+</header>
 
     <main>
         
@@ -385,9 +389,29 @@
     </main>
 
     <footer>
-        <p>&copy; 2026 Digital Skills Learning Hub</p>
-        <p>Empowering learners with practical digital skills.</p>
-        <a href="attributions.html">Attributions</a>
-    </footer>
+    <div class="footer-container">
+
+        <div class="footer-about">
+            <h2>Digital Skills Learning Hub</h2>
+            <p>Empowering learners with practical digital skills.</p>
+            <a href="attributions.html">Image & Content Attributions</a>
+        </div>
+
+        <div class="footer-links">
+            <h3>Quick Links</h3>
+            <a href="index.html">Home</a>
+            <a href="resources.html">Resources</a>
+            <a href="about.html">About</a>
+        </div>
+
+        <div class="footer-details">
+            <p>&copy; <span id="current-year">2026</span> Digital Skills Learning Hub</p>
+            <p>Developed by Ahule Tertindi Donatus</p>
+            <p>WDD 231: Web Frontend Development I</p>
+            <p>Last Modified: <span id="last-modified"></span></p>
+        </div>
+
+    </div>
+</footer>
 </body>
 </html>

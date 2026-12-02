@@ -1,0 +1,164 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="Explore 30 practical digital skills courses covering web development, graphic design, cybersecurity, data analysis, and more.">
+    <meta name="author" content="Ahule Tertindi Donatus">
+
+    <meta property="og:title" content="Learning Resources | Digital Skills Learning Hub">
+    <meta property="og:description" content="Explore practical digital skills courses and develop your knowledge through structured learning.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://donatus-875.github.io/wdd231/final-project/resources.html">
+    <meta property="og:image" content="https://donatus-875.github.io/wdd231/final-project/images/og-image.webp">
+    <meta property="og:image:alt" content="Digital Skills Learning Hub — Discover, Learn, Grow.">
+
+    <title>Learning Resources | Digital Skills Learning Hub</title>
+
+    <link rel="icon" type="image/x-icon" href="./images/favicon.ico?v=3">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;500;600;700&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="styles/styles.css">
+
+    <script src="scripts/main.js" type="module"></script>
+    <script src="scripts/resources.js" type="module"></script>
+</head>
+
+<body>
+
+    <header>
+        <a href="index.html" class="logo">
+            <img src="images/favicon.ico" alt="" aria-hidden="true">
+            <span>Digital Skills Learning Hub</span>
+        </a>
+
+        <button
+            type="button"
+            id="menu-button"
+            aria-label="Open navigation menu"
+            aria-expanded="false"
+        >
+            ☰
+        </button>
+
+        <nav id="nav-bar" aria-label="Main navigation">
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="resources.html" class="current" aria-current="page">Resources</a></li>
+                <li><a href="about.html">About</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="resources-intro">
+            <h1>Explore Our Learning Resources</h1>
+            <p>
+                Discover practical digital skills courses designed to help
+                you learn, develop your abilities, and grow with technology.
+            </p>
+        </section>
+
+        <section id="course-catalog">
+            <h2>Explore Our 30 Digital Skills Courses</h2>
+
+            <p>
+                Find courses across different skill areas and learning levels.
+                Choose a learning path that matches your interests and goals.
+            </p>
+
+            <div class="course-filters">
+
+                <div class="filter-group">
+                    <label for="course-search">Search Courses</label>
+                    <input
+                        type="search"
+                        id="course-search"
+                        placeholder="Search by course title or keyword..."
+                    >
+                </div>
+
+    <div class="filter-group">
+        <label for="category-filter">Filter by Category</label>
+        <select id="category-filter">
+            <option value="">All Categories</option>
+        </select>
+    </div>
+
+    <div class="filter-group">
+        <label for="level-filter">Filter by Difficulty</label>
+        <select id="level-filter">
+            <option value="">All Levels</option>
+            <option value="Beginner">Beginner</option>
+            <option value="Intermediate">Intermediate</option>
+            <option value="Advanced">Advanced</option>
+        </select>
+    </div>
+
+</div>
+            <p id="course-count" aria-live="polite"></p>
+            
+            <div id="course-list">
+                <!-- Course cards will be generated dynamically with JavaScript. -->
+            </div>
+        </section>
+
+
+<!-- Course Details Modal Dialog -->
+<dialog id="course-dialog" aria-labelledby="dialog-title">
+
+    <div class="dialog-content">
+
+        <button
+            type="button"
+            id="close-dialog"
+            aria-label="Close course details"
+        >
+            &times;
+        </button>
+
+        <h2 id="dialog-title">Course Details</h2>
+
+        <div id="dialog-course-content">
+            <!-- Course information will be inserted here by JavaScript. -->
+        </div>
+
+    </div>
+
+</dialog>
+
+    </main>
+
+    <footer>
+        <div class="footer-container">
+
+            <div class="footer-about">
+                <h2>Digital Skills Learning Hub</h2>
+                <p>Empowering learners with practical digital skills.</p>
+                <a href="attributions.html">Image &amp; Content Attributions</a>
+            </div>
+
+            <div class="footer-links">
+                <h3>Quick Links</h3>
+                <a href="index.html">Home</a>
+                <a href="resources.html">Resources</a>
+                <a href="about.html">About</a>
+            </div>
+
+            <div class="footer-details">
+                <p>&copy; <span id="current-year">2026</span> Digital Skills Learning Hub</p>
+                <p>Developed by Ahule Tertindi Donatus</p>
+                <p>WDD 231: Web Frontend Development I</p>
+                <p>Last Modified: <span id="last-modified"></span></p>
+            </div>
+
+        </div>
+    </footer>
+
+</body>
+</html>

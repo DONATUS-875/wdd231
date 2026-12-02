@@ -17,3 +17,29 @@ menuButton.addEventListener("click", () => {
 
     navigation.classList.toggle("open");
 });
+
+// Automatically display the page's last modified date and time
+const lastModified = document.querySelector("#last-modified");
+
+if (lastModified) {
+    const modifiedDate = new Date(document.lastModified);
+
+    const formattedDate = new Intl.DateTimeFormat("en-GB", {
+        day: "numeric",
+        month: "long",
+        year: "numeric",
+        hour: "2-digit",
+        minute: "2-digit",
+        hour12: false,
+        timeZone: "Africa/Lagos"
+    }).format(modifiedDate);
+
+    lastModified.textContent = formattedDate.replace(" at ", " at ");
+}
+
+// Automatically update the copyright year
+const currentYear = document.querySelector("#current-year");
+
+if (currentYear) {
+    currentYear.textContent = new Date().getFullYear();
+}
