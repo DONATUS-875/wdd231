@@ -15,6 +15,9 @@ const closeDialogButton = document.querySelector("#close-dialog");
 // Store all courses retrieved from the JSON file
 let allCourses = [];
 
+// Store all study materials retrieved from the JSON file
+let allStudyMaterials = [];
+
 // Fetch and display courses from the JSON file
 async function fetchCourses() {
     try {
@@ -41,6 +44,27 @@ async function fetchCourses() {
                 Please refresh the page and try again.
             </p>
         `;
+    }
+}
+
+// Fetch and display study materials from the JSON file
+async function fetchStudyMaterials() {
+    try {
+        const response = await fetch("data/study-materials.json");
+
+        if (!response.ok) {
+            throw new Error(
+                `Unable to load study materials: ${response.status}`
+            );
+        }
+
+        allStudyMaterials = await response.json();
+
+        console.log("Study materials loaded successfully!");
+    } catch (error) {
+        console.error("Study materials loading error:", error);
+
+        allStudyMaterials = [];
     }
 }
 
@@ -214,6 +238,29 @@ function escapeHTML(text) {
     });
 }
 
+// Find a specific study lesson using its course, week, and day
+function getStudyLesson(courseId, weekNumber, dayNumber) {
+    const courseMaterials = allStudyMaterials.find(
+        course => Number(course.courseId) === Number(courseId)
+    );
+
+    if (!courseMaterials) {
+        return null;
+    }
+
+    const selectedWeek = courseMaterials.weeks.find(
+        week => Number(week.week) === Number(weekNumber)
+    );
+
+    if (!selectedWeek) {
+        return null;
+    }
+
+    return selectedWeek.lessons.find(
+        lesson => Number(lesson.day) === Number(dayNumber)
+    ) || null;
+}
+
 // Dynamically generate course cards
 function displayCourses(courses) {
     courseList.innerHTML = "";
@@ -332,29 +379,40 @@ detailButtons.forEach(button => {
         const savedProgress = getSavedProgress();
         const isCompleted = savedProgress[lessonKey] === true;
 
-        return `
-            <li>
-                <label class="lesson-label">
-                    <input
-                        type="checkbox"
-                        class="lesson-checkbox"
-                        data-course-id="${selectedCourse.id}"
-                        data-week="${week.week}"
-                        data-day="${lesson.day}"
-                        ${isCompleted ? "checked" : ""}
-                    >
-                    <span>
-                        Day ${lesson.day}: ${lesson.title}
-                        (${lesson.estimatedMinutes} minutes)
-                    </span>
-                </label>
-            </li>
-        `;
-    }).join("")}
-</ul>
+            return `
+                <li>
+                    <div class="lesson-item">
+                        <label class="lesson-label">
+                            <input
+                                type="checkbox"
+                                class="lesson-checkbox"
+                                data-course-id="${selectedCourse.id}"
+                                data-week="${week.week}"
+                                data-day="${lesson.day}"
+                                ${isCompleted ? "checked" : ""}
+                            >
+                            <span>
+                                Day ${lesson.day}: ${lesson.title}
+                                (${lesson.estimatedMinutes} minutes)
+                            </span>
+                        </label>
 
+                        <button
+                            type="button"
+                            class="study-lesson-button"
+                            data-course-id="${selectedCourse.id}"
+                            data-week="${week.week}"
+                            data-day="${lesson.day}"
+                        >
+                            Study Lesson
+                        </button>
+                    </div>
+                </li>
+            `;
+                }).join("")}
+            </ul>
 
-            
+                    
 <p><strong>Weekly Quiz:</strong> ${week.quiz}</p>
 
 ${week.quizQuestions ? `
@@ -422,6 +480,93 @@ lessonCheckboxes.forEach(checkbox => {
 
         document.querySelector("#course-progress-percentage").textContent =
             `${updatedProgress.percentage}% Complete`;
+    });
+});
+
+// Handle Study Lesson button clicks
+const studyLessonButtons = dialogContent.querySelectorAll(
+    ".study-lesson-button"
+);
+
+studyLessonButtons.forEach(button => {
+    button.addEventListener("click", () => {
+        const courseId = button.dataset.courseId;
+        const weekNumber = button.dataset.week;
+        const dayNumber = button.dataset.day;
+
+        // Retrieve the selected lesson
+        const lesson = getStudyLesson(
+            courseId,
+            weekNumber,
+            dayNumber
+        );
+
+        if (!lesson) {
+            alert("Study materials for this lesson are not available yet.");
+            return;
+        }
+
+        // Find the lesson's list item
+        const lessonItem = button.closest("li");
+
+        // Check whether the lesson content is already displayed
+        let lessonContent = lessonItem.querySelector(
+            ".study-lesson-content"
+        );
+
+        // Close the content if it is already open
+        if (lessonContent) {
+            lessonContent.remove();
+            button.textContent = "Study Lesson";
+            return;
+        }
+
+        // Display the detailed lesson content
+        lessonContent = document.createElement("div");
+        lessonContent.className = "study-lesson-content";
+
+        lessonContent.innerHTML = `
+            <h5>${escapeHTML(lesson.title)}</h5>
+
+            <h6>Learning Objectives</h6>
+            <ul>
+                ${lesson.objectives.map(item =>
+                    `<li>${escapeHTML(item)}</li>`
+                ).join("")}
+            </ul>
+
+            <h6>Study Notes</h6>
+            <ul>
+                ${lesson.studyNotes.map(item =>
+                    `<li>${escapeHTML(item)}</li>`
+                ).join("")}
+            </ul>
+
+            <h6>Examples</h6>
+            <ul>
+                ${lesson.examples.map(item =>
+                    `<li>${escapeHTML(item)}</li>`
+                ).join("")}
+            </ul>
+
+            <h6>Practical Activities</h6>
+            <ul>
+                ${lesson.activities.map(item =>
+                    `<li>${escapeHTML(item)}</li>`
+                ).join("")}
+            </ul>
+
+            <h6>Key Points</h6>
+            <ul>
+                ${lesson.keyPoints.map(item =>
+                    `<li>${escapeHTML(item)}</li>`
+                ).join("")}
+            </ul>
+        `;
+
+        lessonItem.appendChild(lessonContent);
+
+        button.textContent = "Close Lesson";
     });
 });
 
@@ -586,6 +731,9 @@ levelFilter.addEventListener("change", filterCourses);
 
 // Start loading the courses
 fetchCourses();
+
+// Start loading the study materials
+fetchStudyMaterials();
 
 // Close the course dialog
 closeDialogButton.addEventListener("click", () => {

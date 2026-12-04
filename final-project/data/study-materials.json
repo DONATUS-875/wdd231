@@ -1,0 +1,221 @@
+[
+    {
+        "courseId": 1,
+        "courseTitle": "HTML and CSS Fundamentals",
+        "weeks": [
+            {
+                "week": 1,
+                "title": "Introduction to HTML",
+                
+"lessons": [
+    {
+        "day": 1,
+        "title": "Introduction to Web Development",
+        "estimatedMinutes": 60,
+        "objectives": [
+            "Explain what web development means.",
+            "Identify the main technologies used to build websites.",
+            "Distinguish between frontend and backend development.",
+            "Describe how a website is accessed through a browser."
+        ],
+        "studyNotes": [
+            "Web development is the process of creating, building and maintaining websites and web applications.",
+            "A website is a collection of related web pages that users can access through the internet.",
+            "Frontend development focuses on the parts of a website that users see and interact with.",
+            "HTML structures webpage content, CSS controls its appearance, and JavaScript adds interactivity.",
+            "Backend development handles behind-the-scenes operations such as processing information, managing databases and handling user requests.",
+            "Web browsers such as Chrome, Firefox and Edge request website resources from web servers and display webpages.",
+            "Developers use code editors such as Visual Studio Code to write, organize and edit website code."
+        ],
+        "examples": [
+            "A school website uses HTML for headings and paragraphs, CSS for colors and layout, and JavaScript for interactive navigation.",
+            "An online store displays products on its frontend while its backend processes orders and retrieves product information."
+        ],
+        "activities": [
+            "Visit three websites and identify their main purposes.",
+            "Identify visible website elements such as logos, headings, navigation menus and images.",
+            "Write down three examples of websites and explain what users can do on each.",
+            "Open Visual Studio Code and identify where you can create and edit files."
+        ],
+        "keyPoints": [
+            "Web development involves creating and maintaining websites.",
+            "Frontend development focuses on what users see.",
+            "Backend development handles behind-the-scenes operations.",
+            "HTML structures content, CSS styles it and JavaScript adds interactivity.",
+            "Web browsers display webpages by requesting website resources."
+        ]
+    },
+    {
+        "day": 2,
+        "title": "HTML Document Structure",
+        "estimatedMinutes": 60,
+        "objectives": [
+            "Explain the purpose of HTML.",
+            "Identify the basic parts of an HTML document.",
+            "Understand the purpose of the head and body elements.",
+            "Create a simple HTML document."
+        ],
+        "studyNotes": [
+            "HTML stands for HyperText Markup Language. It is used to structure content on webpages.",
+            "An HTML document contains elements that organize different types of webpage content.",
+            "The DOCTYPE declaration tells the browser that the document uses HTML5.",
+            "The html element is the root element containing the entire HTML document. The lang attribute identifies the document language.",
+            "The head element contains information about the document, including its title, character encoding and links to stylesheets.",
+            "The title element specifies the webpage title displayed in the browser tab.",
+            "The body element contains visible webpage content such as headings, paragraphs, images, links and lists.",
+            "Most HTML elements have opening and closing tags. Some elements, such as img and meta, are void elements and do not have closing tags."
+        ],
+        "examples": [
+            "A page title: <title>My First Webpage</title>",
+            "A visible heading: <h1>Welcome to My Website</h1>"
+        ],
+        "activities": [
+            "Create a file named index.html.",
+            "Write the HTML5 document structure.",
+            "Add a title of My First Webpage inside the head element.",
+            "Add a heading and paragraph inside the body element.",
+            "Open the file in a browser and observe the result."
+        ],
+        "keyPoints": [
+            "HTML structures webpage content.",
+            "DOCTYPE identifies the document as HTML5.",
+            "The html element contains the entire document.",
+            "The head contains document information and metadata.",
+            "The body contains visible webpage content.",
+            "The title appears in the browser tab."
+        ]
+    },
+    {
+        "day": 3,
+        "title": "HTML Elements and Tags",
+        "estimatedMinutes": 60,
+        "objectives": [
+            "Define HTML tags and elements.",
+            "Identify opening and closing tags.",
+            "Understand HTML attributes.",
+            "Recognize common HTML elements."
+        ],
+        "studyNotes": [
+            "HTML tags are keywords written inside angle brackets. They tell the browser what type of element is being used.",
+            "An opening tag marks the beginning of an element, while a closing tag marks its end.",
+            "An HTML element generally consists of an opening tag, content and a closing tag.",
+            "Attributes provide additional information about HTML elements and are written inside opening tags.",
+            "The href attribute specifies a link destination, while src specifies an image location and alt provides alternative text.",
+            "Some HTML elements are void elements and do not have closing tags. Examples include img, br, hr and meta.",
+            "Nesting means placing one HTML element inside another. Elements should be properly nested.",
+            "Semantic HTML elements describe the meaning of content. Examples include header, nav, main, section and footer."
+        ],
+        "examples": [
+            "Paragraph: <p>Learning HTML is useful.</p>",
+            "Link: <a href=\"https://example.com\">Visit Example</a>",
+            "Image: <img src=\"photo.jpg\" alt=\"A description of the photo\">",
+            "Nested elements: <p>This is <strong>important</strong> information.</p>"
+        ],
+        "activities": [
+            "Write three paragraph elements.",
+            "Create a link using the a element and href attribute.",
+            "Add an image using the img element with alternative text.",
+            "Create a paragraph containing a strong element.",
+            "Identify the tags and attributes in your examples."
+        ],
+        "keyPoints": [
+            "Tags are written inside angle brackets.",
+            "Elements organize content in HTML documents.",
+            "Attributes provide additional information.",
+            "Void elements do not require closing tags.",
+            "Proper nesting maintains a clear document structure.",
+            "Semantic elements describe the purpose of content."
+        ]
+    },
+    {
+        "day": 4,
+        "title": "Headings, Paragraphs and Links",
+        "estimatedMinutes": 60,
+        "objectives": [
+            "Use HTML heading elements correctly.",
+            "Create paragraphs using HTML.",
+            "Create links to other webpages.",
+            "Understand meaningful link text."
+        ],
+        "studyNotes": [
+            "HTML provides six heading elements, from h1 to h6. The h1 element represents the highest-level heading and h6 the lowest.",
+            "Headings organize webpage content into sections and subsections.",
+            "Headings should follow a logical order and describe the content that follows them.",
+            "The p element creates a paragraph, which organizes related sentences into readable blocks.",
+            "The a element creates a hyperlink that allows users to navigate to another webpage or location.",
+            "The href attribute specifies the destination of a link.",
+            "Relative links connect pages within the same website, while absolute URLs contain the complete web address.",
+            "Meaningful link text explains where a link leads and helps users understand its purpose."
+        ],
+        "examples": [
+            "Main heading: <h1>Learning Web Development</h1>",
+            "Subheading: <h2>Introduction to HTML</h2>",
+            "Paragraph: <p>HTML helps developers structure webpage content.</p>",
+            "External link: <a href=\"https://developer.mozilla.org/\">Visit MDN Web Docs</a>",
+            "Internal link: <a href=\"about.html\">About Us</a>"
+        ],
+        "activities": [
+            "Create a webpage with one main heading using h1.",
+            "Add two subsection headings using h2.",
+            "Write two paragraphs about what you are learning.",
+            "Create an external link to a learning website.",
+            "Create an internal link to another HTML page.",
+            "Check that your headings and link text are meaningful."
+        ],
+        "keyPoints": [
+            "HTML has six heading levels, h1 through h6.",
+            "Headings organize content logically.",
+            "The p element creates paragraphs.",
+            "The a element creates hyperlinks.",
+            "The href attribute specifies a link destination.",
+            "Descriptive link text improves usability and accessibility."
+        ]
+    },
+    {
+        "day": 5,
+        "title": "Images and Lists in HTML",
+        "estimatedMinutes": 60,
+        "objectives": [
+            "Insert images into webpages.",
+            "Understand alternative text.",
+            "Create ordered and unordered lists.",
+            "Organize related information using lists."
+        ],
+        "studyNotes": [
+            "Images make webpages more informative and visually engaging. The img element displays images.",
+            "The src attribute specifies the path or URL of an image file.",
+            "The alt attribute provides alternative text describing an image. Screen readers can use this text to communicate image information.",
+            "Meaningful images should have appropriate alternative text. Decorative images can use an empty alt attribute.",
+            "The width and height attributes can specify image dimensions. CSS can also control image sizing.",
+            "The ul element creates an unordered list, which displays items without a numbered sequence.",
+            "The ol element creates an ordered list, which displays items in a numbered sequence.",
+            "The li element represents an individual item inside an ordered or unordered list.",
+            "Lists make related information easier to scan and understand."
+        ],
+        "examples": [
+            "Image: <img src=\"images/computer.jpg\" alt=\"A laptop computer on a desk\">",
+            "Unordered list: <ul><li>HTML</li><li>CSS</li><li>JavaScript</li></ul>",
+            "Ordered list: <ol><li>Create an HTML file</li><li>Add webpage content</li><li>Open it in a browser</li></ol>"
+        ],
+        "activities": [
+            "Create an images folder in your website project.",
+            "Place an image inside the folder and display it using the img element.",
+            "Write meaningful alternative text for the image.",
+            "Create an unordered list containing five digital skills.",
+            "Create an ordered list containing five steps for creating a webpage.",
+            "Open your webpage in a browser and check the image and lists."
+        ],
+        "keyPoints": [
+            "The img element displays images.",
+            "The src attribute specifies the image location.",
+            "The alt attribute provides alternative text.",
+            "The ul element creates an unordered list.",
+            "The ol element creates an ordered list.",
+            "The li element represents an individual list item."
+        ]
+    }
+]
+            }
+        ]
+    }
+]
