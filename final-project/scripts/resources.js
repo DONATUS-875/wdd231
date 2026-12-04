@@ -118,6 +118,8 @@ function filterCourses() {
 // Local Storage key for learner progress
 const PROGRESS_STORAGE_KEY = "digitalSkillsHubProgress";
 
+// Local Storage key for studied lessons
+const STUDIED_STORAGE_KEY = "digitalSkillsHubStudied";
 
 // Local Storage key for quiz results
 const QUIZ_RESULTS_STORAGE_KEY = "digitalSkillsHubQuizResults";
@@ -173,6 +175,36 @@ function getSavedProgress() {
     }
 }
 
+// Retrieve saved studied lessons
+function getSavedStudiedLessons() {
+    try {
+        return JSON.parse(
+            localStorage.getItem(STUDIED_STORAGE_KEY) || "{}"
+        );
+    } catch (error) {
+        console.error("Unable to retrieve studied lessons:", error);
+        return {};
+    }
+}
+
+// Save or remove a studied lesson
+function saveStudiedLesson(courseId, weekNumber, dayNumber, isStudied) {
+    const studiedLessons = getSavedStudiedLessons();
+
+    const lessonKey = `${courseId}-${weekNumber}-${dayNumber}`;
+
+    if (isStudied) {
+        studiedLessons[lessonKey] = true;
+    } else {
+        delete studiedLessons[lessonKey];
+    }
+
+    localStorage.setItem(
+        STUDIED_STORAGE_KEY,
+        JSON.stringify(studiedLessons)
+    );
+}
+
 // Save or remove a completed lesson
 function saveLessonProgress(courseId, weekNumber, dayNumber, isCompleted) {
     const progress = getSavedProgress();
@@ -219,6 +251,38 @@ function calculateCourseProgress(course) {
     return {
         totalLessons,
         completedLessons,
+        percentage
+    };
+}
+
+// Calculate a learner's study progress in a course
+function calculateCourseStudyProgress(course) {
+    const studiedLessons = getSavedStudiedLessons();
+
+    const totalLessons = course.modules.reduce(
+        (total, week) => total + week.lessons.length,
+        0
+    );
+
+    const lessonsStudied = course.modules.reduce(
+        (total, week) => {
+            return total + week.lessons.filter(lesson => {
+                const lessonKey =
+                    `${course.id}-${week.week}-${lesson.day}`;
+
+                return studiedLessons[lessonKey] === true;
+            }).length;
+        },
+        0
+    );
+
+    const percentage = totalLessons > 0
+        ? Math.round((lessonsStudied / totalLessons) * 100)
+        : 0;
+
+    return {
+        totalLessons,
+        lessonsStudied,
         percentage
     };
 }
@@ -335,6 +399,9 @@ detailButtons.forEach(button => {
             dialogTitle.textContent = selectedCourse.title;
             const courseProgress = calculateCourseProgress(selectedCourse);
 
+            const courseStudyProgress =
+                calculateCourseStudyProgress(selectedCourse);
+
             dialogContent.innerHTML = `
     <p><strong>Category:</strong> ${selectedCourse.category}</p>
     <p><strong>Level:</strong> ${selectedCourse.level}</p>
@@ -343,21 +410,40 @@ detailButtons.forEach(button => {
     <p><strong>Course Overview:</strong> ${selectedCourse.description}</p>
 
     <div class="course-progress">
-    <h3>Your Learning Progress</h3>
+        <h3>Your Learning Progress</h3>
 
-    <p id="course-progress-count">
-        ${courseProgress.completedLessons} of ${courseProgress.totalLessons} lessons completed
+        <p id="course-progress-count">
+            ${courseProgress.completedLessons} of ${courseProgress.totalLessons} lessons completed
+        </p>
+
+        <progress
+            id="course-progress-bar"
+            value="${courseProgress.percentage}"
+            max="100"
+            aria-label="Course completion progress"
+        ></progress>
+
+        <p id="course-progress-percentage">
+            ${courseProgress.percentage}% Complete
+        </p>
+    </div>
+
+<div class="course-study-progress">
+    <h3>Your Study Progress</h3>
+
+    <p id="study-progress-count">
+        ${courseStudyProgress.lessonsStudied} of ${courseStudyProgress.totalLessons} lessons studied
     </p>
 
     <progress
-        id="course-progress-bar"
-        value="${courseProgress.percentage}"
+        id="study-progress-bar"
+        value="${courseStudyProgress.percentage}"
         max="100"
-        aria-label="Course completion progress"
+        aria-label="Course study progress"
     ></progress>
 
-    <p id="course-progress-percentage">
-        ${courseProgress.percentage}% Complete
+    <p id="study-progress-percentage">
+        ${courseStudyProgress.percentage}% Studied
     </p>
 </div>
 
@@ -378,6 +464,9 @@ detailButtons.forEach(button => {
 
         const savedProgress = getSavedProgress();
         const isCompleted = savedProgress[lessonKey] === true;
+        
+        const savedStudiedLessons = getSavedStudiedLessons();
+        const isStudied = savedStudiedLessons[lessonKey] === true;
 
             return `
                 <li>
@@ -395,6 +484,18 @@ detailButtons.forEach(button => {
                                 Day ${lesson.day}: ${lesson.title}
                                 (${lesson.estimatedMinutes} minutes)
                             </span>
+                        </label>
+
+                        <label class="studied-label">
+                            <input
+                                type="checkbox"
+                                class="studied-checkbox"
+                                data-course-id="${selectedCourse.id}"
+                                data-week="${week.week}"
+                                data-day="${lesson.day}"
+                                ${isStudied ? "checked" : ""}
+                            >
+                            Studied
                         </label>
 
                         <button
@@ -480,6 +581,26 @@ lessonCheckboxes.forEach(checkbox => {
 
         document.querySelector("#course-progress-percentage").textContent =
             `${updatedProgress.percentage}% Complete`;
+    });
+});
+
+// Handle studied lesson checkbox changes
+const studiedCheckboxes = dialogContent.querySelectorAll(
+    ".studied-checkbox"
+);
+
+studiedCheckboxes.forEach(checkbox => {
+    checkbox.addEventListener("change", () => {
+        const courseId = checkbox.dataset.courseId;
+        const weekNumber = checkbox.dataset.week;
+        const dayNumber = checkbox.dataset.day;
+
+        saveStudiedLesson(
+            courseId,
+            weekNumber,
+            dayNumber,
+            checkbox.checked
+        );
     });
 });
 
