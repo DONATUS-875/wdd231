@@ -412,16 +412,7 @@ footer {
     }
 }
 
-.benefits-grid article {
-    background-color: var(--white);
-    padding: 1.5rem;
-    border-radius: 8px;
-}
 
-.benefits-grid h3 {
-    color: var(--secondary-color);
-    margin-bottom: 0.5rem;
-}
 
 /* Desktop Homepage Layout */
 @media screen and (min-width: 768px) {
