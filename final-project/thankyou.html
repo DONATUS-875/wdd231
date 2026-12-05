@@ -1,0 +1,133 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Thank You | Digital Skills Learning Hub</title>
+    <meta name="description" content="Thank you for contacting Digital Skills Learning Hub. Review the details of your submitted message.">
+    <meta name="author" content="Ahule Tertindi Donatus">
+
+    <meta property="og:title" content="Thank You | Digital Skills Learning Hub">
+    <meta property="og:description" content="Your message has been received by Digital Skills Learning Hub.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://donatus-875.github.io/wdd231/final-project/thankyou.html">
+    <meta property="og:image" content="https://donatus-875.github.io/wdd231/final-project/images/og-image.webp">
+    <meta property="og:image:alt" content="Digital Skills Learning Hub">
+
+    <link rel="icon" href="images/favicon.ico">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;500;600;700&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="styles/styles.css">
+
+    <script src="scripts/main.js" type="module"></script>
+    <script type="module">
+        const parameters = new URLSearchParams(window.location.search);
+
+        const name = parameters.get("name");
+        const email = parameters.get("email");
+        const subject = parameters.get("subject");
+        const message = parameters.get("message");
+
+        const submissionDetails = document.querySelector("#submission-details");
+        const confirmationMessage = document.querySelector("#confirmation-message");
+
+        if (name && email && subject && message) {
+            document.querySelector("#submitted-name").textContent = name;
+            document.querySelector("#submitted-email").textContent = email;
+            document.querySelector("#submitted-subject").textContent = subject;
+            document.querySelector("#submitted-message").textContent = message;
+
+            submissionDetails.hidden = false;
+            confirmationMessage.textContent =
+                `Thank you, ${name}! Your message has been received.`;
+        } else {
+            confirmationMessage.textContent =
+                "No contact form information was submitted. Please return to the About page to send us a message.";
+
+            submissionDetails.hidden = true;
+        }
+    </script>
+</head>
+
+<body>
+    <header>
+        <a href="index.html" class="logo">
+            <img src="images/favicon.ico" alt="" aria-hidden="true">
+            <span>Digital Skills Learning Hub</span>
+        </a>
+
+        <button type="button" id="menu-button"
+            aria-label="Open navigation menu" aria-expanded="false">☰</button>
+
+        <nav id="nav-bar" aria-label="Main navigation">
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="resources.html">Resources</a></li>
+                <li><a href="about.html">About</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="thankyou-section">
+            <h1>Thank You for Contacting Us!</h1>
+
+            <p id="confirmation-message" aria-live="polite">
+                Your submission is being processed.
+            </p>
+
+            <div id="submission-details" hidden>
+                <h2>Your Submitted Information</h2>
+
+                <dl>
+                    <dt>Full Name</dt>
+                    <dd id="submitted-name"></dd>
+
+                    <dt>Email Address</dt>
+                    <dd id="submitted-email"></dd>
+
+                    <dt>Subject</dt>
+                    <dd id="submitted-subject"></dd>
+
+                    <dt>Your Message</dt>
+                    <dd id="submitted-message"></dd>
+                </dl>
+            </div>
+
+            <a href="index.html" class="cta-button">
+                Return to Homepage
+            </a>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-container">
+            <div class="footer-about">
+                <h2>Digital Skills Learning Hub</h2>
+                <p>Empowering learners with practical digital skills.</p>
+                <a href="attributions.html">Image &amp; Content Attributions</a>
+            </div>
+
+            <div class="footer-links">
+                <h3>Quick Links</h3>
+                <a href="index.html">Home</a>
+                <a href="resources.html">Resources</a>
+                <a href="about.html">About</a>
+            </div>
+
+            <div class="footer-details">
+                <p>&copy; <span id="current-year">2026</span> Digital Skills Learning Hub</p>
+                <p>Developed by Ahule Tertindi Donatus</p>
+                <p>WDD 231: Web Frontend Development I</p>
+                <p>Last Modified: <span id="last-modified"></span></p>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
