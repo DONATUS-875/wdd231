@@ -380,11 +380,36 @@ footer {
     text-align: center;
 }
 
+/* BENEFITS GRID */
 .benefits-grid {
     display: grid;
     grid-template-columns: 1fr;
     gap: 1.5rem;
     margin: 2rem 0;
+}
+
+.benefits-grid article {
+    background-color: var(--white);
+    padding: 1.5rem;
+    border-radius: 8px;
+}
+
+.benefits-grid h3 {
+    color: var(--secondary-color);
+    margin-bottom: 0.5rem;
+}
+
+/* TABLET AND DESKTOP */
+@media (min-width: 768px) {
+    .course-filters {
+        grid-template-columns: 2fr 1fr 1fr;
+        align-items: end;
+    }
+
+    .learning-approach .approach-grid,
+    .why-choose-us .benefits-grid {
+        grid-template-columns: repeat(3, 1fr);
+    }
 }
 
 .benefits-grid article {
@@ -413,9 +438,6 @@ footer {
         grid-template-columns: repeat(3, 1fr);
     }
 
-    .benefits-grid {
-        grid-template-columns: repeat(3, 1fr);
-    }
 
     .about-preview,
     .popular-skills,
@@ -827,9 +849,6 @@ button:focus-visible {
         grid-template-columns: repeat(3, 1fr);
     }
 
-        .why-choose-us .benefits-grid {
-        grid-template-columns: repeat(3, 1fr);
-    }
 }
 
 
@@ -1243,12 +1262,6 @@ button:focus-visible {
     color: var(--text-color);
     line-height: 1.8;
     text-align: center;
-}
-
-.benefits-grid {
-    display: grid;
-    grid-template-columns: 1fr;
-    gap: 1.5rem;
 }
 
 .benefit-card {
