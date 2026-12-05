@@ -1,3 +1,4 @@
+import { escapeHTML } from "./utils.js";
 
 // Select the course catalogue elements
 const courseList = document.querySelector("#course-list");
@@ -330,20 +331,6 @@ function updateCourseCardProgress(course) {
     }
 }
 
-// Safely display text containing HTML tags
-function escapeHTML(text) {
-    return String(text).replace(/[&<>"']/g, character => {
-        const entities = {
-            "&": "&amp;",
-            "<": "&lt;",
-            ">": "&gt;",
-            '"': "&quot;",
-            "'": "&#39;"
-        };
-
-        return entities[character];
-    });
-}
 
 // Find a specific study lesson using its course, week, and day
 function getStudyLesson(courseId, weekNumber, dayNumber) {

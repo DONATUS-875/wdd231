@@ -1,3 +1,6 @@
+import { escapeHTML } from "./utils.js";
+
+
 // Select the navigation elements
 const menuButton = document.querySelector("#menu-button");
 const navigation = document.querySelector("#nav-bar");
@@ -34,7 +37,7 @@ if (lastModified) {
         timeZone: "Africa/Lagos"
     }).format(modifiedDate);
 
-    lastModified.textContent = formattedDate.replace(" at ", " at ");
+    lastModified.textContent = escapeHTML(formattedDate);
 }
 
 // Automatically update the copyright year
