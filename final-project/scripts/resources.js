@@ -916,7 +916,34 @@ saveQuizResult(course.id, weekNumber, {
 }
 
 
-// Listen for search and filter changes
+// Initialize course features only when the Resources page elements exist
+if (
+    courseList &&
+    courseSearch &&
+    categoryFilter &&
+    levelFilter &&
+    courseDialog &&
+    closeDialogButton
+) {
+    // Listen for search and filter changes
+    courseSearch.addEventListener("input", filterCourses);
+    categoryFilter.addEventListener("change", filterCourses);
+    levelFilter.addEventListener("change", filterCourses);
+
+    // Start loading the courses
+    fetchCourses();
+
+    // Start loading the study materials
+    fetchStudyMaterials();
+
+    // Close the course dialog
+    closeDialogButton.addEventListener("click", () => {
+        courseDialog.close();
+    });
+}
+
+
+/* // Listen for search and filter changes
 courseSearch.addEventListener("input", filterCourses);
 categoryFilter.addEventListener("change", filterCourses);
 levelFilter.addEventListener("change", filterCourses);
@@ -930,4 +957,4 @@ fetchStudyMaterials();
 // Close the course dialog
 closeDialogButton.addEventListener("click", () => {
     courseDialog.close();
-});
+}); */
