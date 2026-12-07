@@ -256,39 +256,7 @@ function calculateCourseProgress(course) {
     };
 }
 
-// Calculate a learner's study progress in a course
-function calculateCourseStudyProgress(course) {
-    const studiedLessons = getSavedStudiedLessons();
-
-    const totalLessons = course.modules.reduce(
-        (total, week) => total + week.lessons.length,
-        0
-    );
-
-    const lessonsStudied = course.modules.reduce(
-        (total, week) => {
-            return total + week.lessons.filter(lesson => {
-                const lessonKey =
-                    `${course.id}-${week.week}-${lesson.day}`;
-
-                return studiedLessons[lessonKey] === true;
-            }).length;
-        },
-        0
-    );
-
-    const percentage = totalLessons > 0
-        ? Math.round((lessonsStudied / totalLessons) * 100)
-        : 0;
-
-    return {
-        totalLessons,
-        lessonsStudied,
-        percentage
-    };
-}
-
-// Update both progress sections on a course card
+// Update learning progress on a course card
 function updateCourseCardProgress(course) {
     const courseCard = [...document.querySelectorAll(".course-card")]
         .find(card => {
@@ -313,21 +281,6 @@ function updateCourseCardProgress(course) {
 
         completionSection.querySelector("p").textContent =
             `${completion.completedLessons} of ${completion.totalLessons} lessons completed`;
-    }
-
-    // Update study progress
-    const study = calculateCourseStudyProgress(course);
-    const studySection = courseCard.querySelector(".card-study-progress");
-
-    if (studySection) {
-        studySection.querySelector("span").textContent =
-            `${study.percentage}%`;
-
-        studySection.querySelector("progress").value =
-            study.percentage;
-
-        studySection.querySelector("p").textContent =
-            `${study.lessonsStudied} of ${study.totalLessons} lessons studied`;
     }
 }
 
@@ -376,9 +329,6 @@ function displayCourses(courses) {
         const courseCard = document.createElement("article");
         courseCard.className = "course-card";
 
-        // Calculate study progress for this course
-        const studyProgress = calculateCourseStudyProgress(course);
-
         
 courseCard.innerHTML = `
     <p class="course-category">${course.category}</p>
@@ -407,25 +357,7 @@ courseCard.innerHTML = `
         </p>
     </div>
 
-    <div class="card-study-progress">
-    <div class="card-progress-heading">
-        <strong>Study Progress</strong>
-        <span>${studyProgress.percentage}%</span>
-    </div>
-
-    <progress
-        value="${studyProgress.percentage}"
-        max="100"
-        aria-label="${course.title} study progress"
-    ></progress>
-
-    <p>
-        ${studyProgress.lessonsStudied}
-        of ${studyProgress.totalLessons}
-        lessons studied
-    </p>
-</div>
-
+    
     <button type="button" class="view-course-button" data-course-id="${course.id}">
         View Course Details
     </button>
@@ -451,8 +383,6 @@ detailButtons.forEach(button => {
             dialogTitle.textContent = selectedCourse.title;
             const courseProgress = calculateCourseProgress(selectedCourse);
 
-            const courseStudyProgress =
-                calculateCourseStudyProgress(selectedCourse);
 
             dialogContent.innerHTML = `
     <p><strong>Category:</strong> ${selectedCourse.category}</p>
@@ -480,24 +410,6 @@ detailButtons.forEach(button => {
         </p>
     </div>
 
-<div class="course-study-progress">
-    <h3>Your Study Progress</h3>
-
-    <p id="study-progress-count">
-        ${courseStudyProgress.lessonsStudied} of ${courseStudyProgress.totalLessons} lessons studied
-    </p>
-
-    <progress
-        id="study-progress-bar"
-        value="${courseStudyProgress.percentage}"
-        max="100"
-        aria-label="Course study progress"
-    ></progress>
-
-    <p id="study-progress-percentage">
-        ${courseStudyProgress.percentage}% Studied
-    </p>
-</div>
 
 <h3>Weekly Learning Modules</h3>
 
@@ -661,19 +573,6 @@ studiedCheckboxes.forEach(checkbox => {
         updateCourseCardProgress(selectedCourse);
     });
 });
-
-// Update the study progress display
-const updatedStudyProgress =
-    calculateCourseStudyProgress(selectedCourse);
-
-document.querySelector("#study-progress-count").textContent =
-    `${updatedStudyProgress.lessonsStudied} of ${updatedStudyProgress.totalLessons} lessons studied`;
-
-document.querySelector("#study-progress-bar").value =
-    updatedStudyProgress.percentage;
-
-document.querySelector("#study-progress-percentage").textContent =
-    `${updatedStudyProgress.percentage}% Studied`;
 
 // Handle Study Lesson button clicks
 const studyLessonButtons = dialogContent.querySelectorAll(
