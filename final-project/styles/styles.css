@@ -407,7 +407,8 @@ footer {
     }
 
     .learning-approach .approach-grid,
-    .why-learn .benefits-grid {
+    .why-learn .benefits-grid, 
+    .why-choose-us .benefits-grid {
         grid-template-columns: repeat(3, 1fr);
     }
 }
